@@ -1,0 +1,13 @@
+evaluation_group,comparison_population,original_controls,eligible_controls,positive_controls,negative_controls
+2025 Development,Available_Controls,149,149,93,56
+2025 Development,Common_All_Strategies,149,85,63,22
+2025 Development,Common_Full_Coverage,149,149,93,56
+2026 Q1 Full,Available_Controls,103,103,75,28
+2026 Q1 Full,Common_All_Strategies,103,42,36,6
+2026 Q1 Full,Common_Full_Coverage,103,103,75,28
+2026 Q1 Seen,Available_Controls,87,87,70,17
+2026 Q1 Seen,Common_All_Strategies,87,41,35,6
+2026 Q1 Seen,Common_Full_Coverage,87,87,70,17
+2026 Q1 Unseen,Available_Controls,16,16,5,11
+2026 Q1 Unseen,Common_All_Strategies,16,1,1,0
+2026 Q1 Unseen,Common_Full_Coverage,16,16,5,11

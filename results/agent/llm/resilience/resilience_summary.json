@@ -1,0 +1,27 @@
+{
+  "experiment": "6D.4D",
+  "simulation_tests": 21,
+  "simulation_tests_passed": 21,
+  "simulated_provider_invocations": 29,
+  "offline_controls_evaluated": 103,
+  "offline_controls_passed": 103,
+  "mean_offline_execution_seconds": 0.054476620389817695,
+  "maximum_provider_attempts": 3,
+  "retry_delays_seconds": [
+    2,
+    4
+  ],
+  "actual_external_api_calls": 0,
+  "actual_llm_calls": 0,
+  "research_data_transmitted": false,
+  "clinical_accuracy_established": false,
+  "checks": {
+    "all_simulation_tests_passed": true,
+    "all_103_offline_controls_evaluated": true,
+    "all_offline_controls_passed": true,
+    "all_original_reports_reproduced": true,
+    "zero_offline_provider_invocations": true,
+    "persistent_503_fallback_verified": true
+  },
+  "validation_passed": true
+}

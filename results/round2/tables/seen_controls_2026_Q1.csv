@@ -1,0 +1,88 @@
+reference_control_key,omop_drug,omop_outcome,groundTruth,seen_in_2025
+ACYCLOVIR || ACUTE KIDNEY INJURY,Acyclovir,Acute Kidney Injury,1,True
+ALLOPURINOL || ACUTE KIDNEY INJURY,Allopurinol,Acute Kidney Injury,1,True
+ALLOPURINOL || ACUTE LIVER INJURY,Allopurinol,Acute Liver Injury,1,True
+AMLODIPINE || ACUTE MYOCARDIAL INFARCTION,Amlodipine,Acute Myocardial Infarction,1,True
+BORTEZOMIB || ACUTE LIVER INJURY,bortezomib,Acute Liver Injury,1,True
+CANDESARTAN || ACUTE KIDNEY INJURY,candesartan,Acute Kidney Injury,1,True
+CARBAMAZEPINE || ACUTE LIVER INJURY,Carbamazepine,Acute Liver Injury,1,True
+CASPOFUNGIN || ACUTE LIVER INJURY,Caspofungin,Acute Liver Injury,1,True
+CELECOXIB || ACUTE LIVER INJURY,celecoxib,Acute Liver Injury,1,True
+CIPROFLOXACIN || ACUTE LIVER INJURY,Ciprofloxacin,Acute Liver Injury,1,True
+CITALOPRAM || GI BLEED,Citalopram,GI Bleed,1,True
+CLINDAMYCIN || GI BLEED,Clindamycin,GI Bleed,1,True
+CLOPIDOGREL || GI BLEED,clopidogrel,GI Bleed,1,True
+CLOZAPINE || ACUTE KIDNEY INJURY,Clozapine,Acute Kidney Injury,0,True
+CLOZAPINE || ACUTE LIVER INJURY,Clozapine,Acute Liver Injury,1,True
+CYCLOSPORINE || ACUTE KIDNEY INJURY,Cyclosporine,Acute Kidney Injury,1,True
+CYCLOSPORINE || ACUTE LIVER INJURY,Cyclosporine,Acute Liver Injury,1,True
+DACARBAZINE || ACUTE LIVER INJURY,Dacarbazine,Acute Liver Injury,1,True
+DACARBAZINE || GI BLEED,Dacarbazine,GI Bleed,0,True
+DARBEPOETIN ALFA || ACUTE MYOCARDIAL INFARCTION,darbepoetin alfa,Acute Myocardial Infarction,1,True
+DARUNAVIR || ACUTE KIDNEY INJURY,darunavir,Acute Kidney Injury,0,True
+DILTIAZEM || ACUTE LIVER INJURY,Diltiazem,Acute Liver Injury,1,True
+DISULFIRAM || ACUTE LIVER INJURY,Disulfiram,Acute Liver Injury,1,True
+EFAVIRENZ || ACUTE LIVER INJURY,efavirenz,Acute Liver Injury,1,True
+EPOETIN ALFA || ACUTE MYOCARDIAL INFARCTION,Epoetin Alfa,Acute Myocardial Infarction,1,True
+ERYTHROMYCIN || ACUTE LIVER INJURY,Erythromycin,Acute Liver Injury,1,True
+ESCITALOPRAM || GI BLEED,Escitalopram,GI Bleed,1,True
+ETODOLAC || ACUTE KIDNEY INJURY,Etodolac,Acute Kidney Injury,1,True
+FELBAMATE || ACUTE LIVER INJURY,felbamate,Acute Liver Injury,1,True
+FERROUS GLUCONATE || ACUTE MYOCARDIAL INFARCTION,ferrous gluconate,Acute Myocardial Infarction,0,True
+FLUCONAZOLE || ACUTE LIVER INJURY,Fluconazole,Acute Liver Injury,1,True
+FLUOXETINE || GI BLEED,Fluoxetine,GI Bleed,1,True
+FLURBIPROFEN || ACUTE MYOCARDIAL INFARCTION,Flurbiprofen,Acute Myocardial Infarction,1,True
+FLUTICASONE || ACUTE LIVER INJURY,fluticasone,Acute Liver Injury,0,True
+FLUTICASONE || ACUTE MYOCARDIAL INFARCTION,fluticasone,Acute Myocardial Infarction,0,True
+GEMCITABINE || ACUTE LIVER INJURY,gemcitabine,Acute Liver Injury,1,True
+HYDROCHLOROTHIAZIDE || ACUTE KIDNEY INJURY,Hydrochlorothiazide,Acute Kidney Injury,1,True
+IBUPROFEN || ACUTE KIDNEY INJURY,Ibuprofen,Acute Kidney Injury,1,True
+IBUPROFEN || ACUTE LIVER INJURY,Ibuprofen,Acute Liver Injury,1,True
+IBUPROFEN || GI BLEED,Ibuprofen,GI Bleed,1,True
+IMATINIB || ACUTE LIVER INJURY,imatinib,Acute Liver Injury,1,True
+INDOMETHACIN || ACUTE LIVER INJURY,Indomethacin,Acute Liver Injury,1,True
+INDOMETHACIN || ACUTE MYOCARDIAL INFARCTION,Indomethacin,Acute Myocardial Infarction,1,True
+INDOMETHACIN || GI BLEED,Indomethacin,GI Bleed,1,True
+INFLIXIMAB || ACUTE KIDNEY INJURY,infliximab,Acute Kidney Injury,0,True
+INFLIXIMAB || ACUTE LIVER INJURY,infliximab,Acute Liver Injury,1,True
+ISONIAZID || ACUTE LIVER INJURY,isoniazid,Acute Liver Injury,1,True
+ITRACONAZOLE || GI BLEED,Itraconazole,GI Bleed,0,True
+KETOPROFEN || ACUTE KIDNEY INJURY,Ketoprofen,Acute Kidney Injury,1,True
+KETOPROFEN || GI BLEED,Ketoprofen,GI Bleed,1,True
+KETOROLAC || GI BLEED,Ketorolac,GI Bleed,1,True
+LACTULOSE || ACUTE KIDNEY INJURY,Lactulose,Acute Kidney Injury,0,True
+LACTULOSE || ACUTE LIVER INJURY,Lactulose,Acute Liver Injury,0,True
+LACTULOSE || ACUTE MYOCARDIAL INFARCTION,Lactulose,Acute Myocardial Infarction,0,True
+LACTULOSE || GI BLEED,Lactulose,GI Bleed,0,True
+LAMIVUDINE || ACUTE LIVER INJURY,Lamivudine,Acute Liver Injury,1,True
+LAMOTRIGINE || ACUTE LIVER INJURY,lamotrigine,Acute Liver Injury,1,True
+LEVOFLOXACIN || ACUTE LIVER INJURY,Levofloxacin,Acute Liver Injury,1,True
+LISINOPRIL || ACUTE KIDNEY INJURY,Lisinopril,Acute Kidney Injury,1,True
+LISINOPRIL || ACUTE LIVER INJURY,Lisinopril,Acute Liver Injury,1,True
+MELOXICAM || ACUTE KIDNEY INJURY,meloxicam,Acute Kidney Injury,1,True
+MELOXICAM || GI BLEED,meloxicam,GI Bleed,1,True
+METHIMAZOLE || ACUTE MYOCARDIAL INFARCTION,Methimazole,Acute Myocardial Infarction,0,True
+METHOTREXATE || ACUTE LIVER INJURY,Methotrexate,Acute Liver Injury,1,True
+METHYLDOPA || ACUTE LIVER INJURY,Methyldopa,Acute Liver Injury,1,True
+NAPROXEN || ACUTE KIDNEY INJURY,Naproxen,Acute Kidney Injury,1,True
+NAPROXEN || ACUTE LIVER INJURY,Naproxen,Acute Liver Injury,1,True
+NAPROXEN || GI BLEED,Naproxen,GI Bleed,1,True
+NIFEDIPINE || ACUTE LIVER INJURY,Nifedipine,Acute Liver Injury,1,True
+NITROFURANTOIN || ACUTE LIVER INJURY,Nitrofurantoin,Acute Liver Injury,1,True
+OLMESARTAN MEDOXOMIL || ACUTE KIDNEY INJURY,Olmesartan medoxomil,Acute Kidney Injury,1,True
+PIROXICAM || ACUTE LIVER INJURY,Piroxicam,Acute Liver Injury,1,True
+POSACONAZOLE || ACUTE LIVER INJURY,posaconazole,Acute Liver Injury,1,True
+POTASSIUM CHLORIDE || GI BLEED,Potassium Chloride,GI Bleed,1,True
+RAMIPRIL || ACUTE LIVER INJURY,Ramipril,Acute Liver Injury,1,True
+RIFAMPIN || ACUTE LIVER INJURY,Rifampin,Acute Liver Injury,1,True
+RIZATRIPTAN || ACUTE MYOCARDIAL INFARCTION,rizatriptan,Acute Myocardial Infarction,1,True
+SERTRALINE || GI BLEED,Sertraline,GI Bleed,1,True
+SODIUM PHOSPHATE MONOBASIC || ACUTE MYOCARDIAL INFARCTION,"Sodium Phosphate, Monobasic",Acute Myocardial Infarction,0,True
+SUCRALFATE || GI BLEED,Sucralfate,GI Bleed,0,True
+SUMATRIPTAN || ACUTE MYOCARDIAL INFARCTION,Sumatriptan,Acute Myocardial Infarction,1,True
+TAMOXIFEN || ACUTE LIVER INJURY,Tamoxifen,Acute Liver Injury,1,True
+TEMAZEPAM || ACUTE KIDNEY INJURY,Temazepam,Acute Kidney Injury,0,True
+TEMAZEPAM || ACUTE MYOCARDIAL INFARCTION,Temazepam,Acute Myocardial Infarction,0,True
+TERBINAFINE || ACUTE LIVER INJURY,terbinafine,Acute Liver Injury,1,True
+VALPROATE || ACUTE LIVER INJURY,Valproate,Acute Liver Injury,1,True
+VORICONAZOLE || ACUTE LIVER INJURY,voriconazole,Acute Liver Injury,1,True

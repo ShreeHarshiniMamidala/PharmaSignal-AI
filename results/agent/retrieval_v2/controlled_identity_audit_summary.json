@@ -1,0 +1,24 @@
+{
+  "identity_policy_version": 2,
+  "controls_audited": 103,
+  "document_matches": 721,
+  "verified_document_matches": 721,
+  "controls_using_controlled_aliases": 10,
+  "document_matches_using_aliases": 182,
+  "held_controls": 5,
+  "held_controls_respected": 5,
+  "candidate_excerpts": 2255,
+  "verified_excerpts": 2255,
+  "verified_source_metadata": 2255,
+  "clinical_identity_independently_validated": false,
+  "clinical_relevance_manually_validated": false,
+  "live_source_links_independently_verified": false,
+  "validation_checks": {
+    "All V2 documents match cached identity policy": true,
+    "All excerpts match cached source text": true,
+    "All source references match cached metadata": true,
+    "All formulation holds respected": true,
+    "All 103 controls audited": true,
+    "No ground-truth field in evidence packages": true
+  }
+}

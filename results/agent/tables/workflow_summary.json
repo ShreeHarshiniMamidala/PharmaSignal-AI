@@ -1,0 +1,21 @@
+{
+  "total_controls": 103,
+  "standard_reviews": 18,
+  "extended_reviews": 85,
+  "correct_routing": 103,
+  "correct_evidence": 103,
+  "verified_reports": 103,
+  "human_review_required": 103,
+  "low_support_controls": 60,
+  "model_disagreement_controls": 69,
+  "ror_interval_includes_null": 24,
+  "missing_statistics_controls": 0,
+  "unsupported_request_tests": 3,
+  "correct_abstentions": 3,
+  "corruption_tests": 6,
+  "corruptions_rejected": 6,
+  "mean_execution_seconds": 0.020028780579557915,
+  "median_execution_seconds": 0.01839410001412034,
+  "llm_calls": 0,
+  "external_api_calls": 0
+}

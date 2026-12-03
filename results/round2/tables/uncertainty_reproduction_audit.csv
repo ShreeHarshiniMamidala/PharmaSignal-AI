@@ -1,0 +1,3 @@
+metric,rows_checked,mismatches,status
+auroc,36,0,PASS
+average_precision,36,0,PASS

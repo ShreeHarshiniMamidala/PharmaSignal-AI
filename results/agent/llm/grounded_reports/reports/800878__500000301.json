@@ -1,0 +1,879 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "800878__500000301",
+  "drug": "Clozapine",
+  "outcome": "Acute Liver Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "edcfedd97b27c9a2607297f4e30025dc2dd035e39eac7b70d4f7afc15b975345",
+  "registry_sha256": "5b39a3ea4aa5762786d6362644cdc7a5c9a75fea033455aae77e9035580b2be2",
+  "action_registry_sha256": "e8ed66209d1eefbd624fe8e065960d4095ca3808da8d7bc7d8f2b0b50ac4bda2",
+  "selection_sha256": "c43be121aabf368a8e2f047110bdfa25b65c7f39ebe5aa344eedccae485932fe",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "800878__500000301",
+    "registry_sha256": "5b39a3ea4aa5762786d6362644cdc7a5c9a75fea033455aae77e9035580b2be2",
+    "action_registry_sha256": "e8ed66209d1eefbd624fe8e065960d4095ca3808da8d7bc7d8f2b0b50ac4bda2",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-800878__500000301-0001",
+      "CLM-REG-800878__500000301-0002",
+      "CLM-REG-800878__500000301-0003",
+      "CLM-REG-800878__500000301-0004",
+      "CLM-REG-800878__500000301-0005"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-LOW-SUPPORT",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-STATISTICAL-UNCERTAINTY",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is -0.3049. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.9561 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.2079 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.7620 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 2; negative model votes: 1. The model score range is 0.7482. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 0.8091. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 10. Candidate excerpts retrieved: 40. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 20 earlier-dated candidate excerpts, 20 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-800878__500000301-0001",
+        "REG-800878__500000301-0002",
+        "REG-800878__500000301-0003",
+        "REG-800878__500000301-0004",
+        "REG-800878__500000301-0005"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 2. Expected pair reports: 2.4706. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: LOW_REPORTING_SUPPORT, MODEL_DISAGREEMENT, ROR_INTERVAL_INCLUDES_NULL, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 0.8087, with confidence limits of 0.2017 and 3.2431. The confidence interval includes the null value of 1.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 990. Outcome report count: 921.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 102 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 102 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 102 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 18 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 35 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 12 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-800878__500000301-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-800878__500000301-0001 contains the matched keyword 'liver injury' in the adverse_reactions section. Label effective date: 20260313. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-800878__500000301-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-800878__500000301-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-800878__500000301-0002 contains the matched keyword 'hepatotoxicity' in the adverse_reactions section. Label effective date: 20260313. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-800878__500000301-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-800878__500000301-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-800878__500000301-0003 contains the matched keyword 'hepatotoxicity' in the adverse_reactions section. Label effective date: 20260313. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-800878__500000301-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-800878__500000301-0004",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-800878__500000301-0004 contains the matched keyword 'liver failure' in the adverse_reactions section. Label effective date: 20260313. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-800878__500000301-0004"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-800878__500000301-0005",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-800878__500000301-0005 contains the matched keyword 'liver injury' in the adverse_reactions section. Label effective date: 20260309. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-800878__500000301-0005"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-LOW-SUPPORT",
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "statement": "Investigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "action_id": "ACT-STATISTICAL-UNCERTAINTY",
+      "action_type": "REVIEW_STATISTICAL_UNCERTAINTY",
+      "statement": "Review statistical uncertainty and the availability of disproportionality evidence. Avoid interpreting uncertain estimates as confirmed signals.",
+      "evidence_ids": [
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 8
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 2,
+        "negative_model_votes": 1,
+        "models_disagree": true,
+        "minimum_model_score": 0.2079147325720619,
+        "maximum_model_score": 0.9560839535071826,
+        "score_range": 0.7481692209351207,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.9560839535071826,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.2079147325720619,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.762,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": -0.30488920566435296,
+        "rank": 102,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 0.8090898099603214,
+        "rank": 102,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 0.8087033520857472,
+        "rank": 102,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.9560839535071826,
+        "rank": 18,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.2079147325720619,
+        "rank": 35,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.762,
+        "rank": 12,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-800878__500000301-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-800878__500000301-0001",
+        "document_id": "4cedfa23-a6bd-ddf7-e063-6294a90aa994",
+        "set_id": "09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "effective_time": "20260313",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver injury",
+        "excerpt": " and intestinal ischemia, infarction, perforation, ulceration or necrosis. Hepatobiliary System Cholestasis, hepatitis, jaundice, hepatotoxicity, hepatic steatosis, hepatic necrosis, hepatic fibrosis, hepatic cirrhosis, liver injury (hepatic, cholestatic, and mixed), and liver failure. Immune System Disorders Angioedema, leukocytoclastic vasculitis. Urogenital System Acute interstitial nephritis, nocturnal enuresis, priapism, and renal failure. Ski",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-800878__500000301-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-800878__500000301-0002",
+        "document_id": "4cedfa23-a6bd-ddf7-e063-6294a90aa994",
+        "set_id": "09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "effective_time": "20260313",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "and Precautions (5.9) ] Metabolic Changes (Hyperglycemia and Diabetes Mellitus, Dyslipidemia, and Weight Gain) [see Warnings and Precautions (5.10) ] Neuroleptic Malignant Syndrome [see Warnings and Precautions (5.11) ] Hepatotoxicity [see Warnings and Precautions (5.12) ] Fever [see Warnings and Precautions (5.13) ] Pulmonary Embolism [see Warnings and Precautions (5.14) ] Anticholinergic Toxicity [see Warnings and Precautions (5.15) ] Interference ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-800878__500000301-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-800878__500000301-0003",
+        "document_id": "4cedfa23-a6bd-ddf7-e063-6294a90aa994",
+        "set_id": "09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "effective_time": "20260313",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "tem Acute pancreatitis, dysphagia, salivary gland swelling, megacolon, fecal incontinence, and intestinal ischemia, infarction, perforation, ulceration or necrosis. Hepatobiliary System Cholestasis, hepatitis, jaundice, hepatotoxicity, hepatic steatosis, hepatic necrosis, hepatic fibrosis, hepatic cirrhosis, liver injury (hepatic, cholestatic, and mixed), and liver failure. Immune System Disorders Angioedema, leukocytoclastic vasculitis. Urogenital S",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-800878__500000301-0004": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-800878__500000301-0004",
+        "document_id": "4cedfa23-a6bd-ddf7-e063-6294a90aa994",
+        "set_id": "09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "effective_time": "20260313",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver failure",
+        "excerpt": "lceration or necrosis. Hepatobiliary System Cholestasis, hepatitis, jaundice, hepatotoxicity, hepatic steatosis, hepatic necrosis, hepatic fibrosis, hepatic cirrhosis, liver injury (hepatic, cholestatic, and mixed), and liver failure. Immune System Disorders Angioedema, leukocytoclastic vasculitis. Urogenital System Acute interstitial nephritis, nocturnal enuresis, priapism, and renal failure. Skin and Subcutaneous Tissue Disorders Hypersensitivity ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09231d80-6343-4a34-bd5b-100c547fd3c9",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-800878__500000301-0005": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-800878__500000301-0005",
+        "document_id": "4c992fd8-c815-bfb3-e063-6294a90a8e6d",
+        "set_id": "0fa59238-f0a6-4d00-9d8d-df2a43718fc1",
+        "effective_time": "20260309",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver injury",
+        "excerpt": " and intestinal ischemia, infarction, perforation, ulceration or necrosis. Hepatobiliary System Cholestasis, hepatitis, jaundice, hepatotoxicity, hepatic steatosis, hepatic necrosis, hepatic fibrosis, hepatic cirrhosis, liver injury (hepatic, cholestatic, and mixed), and liver failure. Immune System Disorders Angioedema, leukocytoclastic vasculitis. Urogenital System Acute interstitial nephritis, nocturnal enuresis, priapism, renal failure, and ret",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fa59238-f0a6-4d00-9d8d-df2a43718fc1",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "CLOZAPINE",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Clozapine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 0,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:16:20.284506+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22CLOZAPINE%22+OR+openfda.substance_name%3A%22CLOZAPINE%22&limit=10",
+        "documents_examined": 10,
+        "candidate_excerpt_count": 40,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 20,
+        "post_period_excerpt_count": 20,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "ROR_INTERVAL_INCLUDES_NULL",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "ROR_INTERVAL_INCLUDES_NULL"
+        ],
+        "regulatory_review_reasons": [
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Interpret disproportionality cautiously because the ROR interval includes 1.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": -0.30488920566435296,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 0.8090898099603214,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 0.8087033520857472,
+        "ror_ci_lower": 0.2016616535912527,
+        "ror_ci_upper": 3.2430613357972184,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 2,
+        "expected_pair_count": 2.4706475291898906,
+        "total_reports": 369049,
+        "drug_report_count": 990,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 2,
+          "b": 988,
+          "c": 919,
+          "d": 367140
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 13,
+    "required_claims_selected": 13,
+    "available_actions": 8,
+    "selected_actions": 8,
+    "required_actions": 7,
+    "required_actions_selected": 7,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "55af42279597fdc8ab4d32c89bbd1c6ce382e70a88d3caa05c237d8f378bb3ca"
+}

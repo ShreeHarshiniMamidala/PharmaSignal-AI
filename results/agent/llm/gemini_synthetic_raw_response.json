@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "control_key": "SYNTHETIC_PROVIDER_TEST",
+  "synthesis_status": "INSUFFICIENT_EVIDENCE",
+  "review_type": "EXTENDED_REVIEW",
+  "executive_summary": "This pharmacovigilance safety review synthesizes available synthetic evidence for Synthetic Drug A and Synthetic Outcome B. The evaluation highlights significant model disagreement, low reporting support falling below the minimum threshold, a statistical reporting odds ratio confidence interval that includes the null, and no regulatory keyword matches. Causality has not been established, clinical relevance is not validated, and human expert review is mandatory.",
+  "observations": [
+    {
+      "category": "MODEL_DISAGREEMENT",
+      "observation": "Machine learning models show notable disagreement where Gradient Boosting predicted label 1 with a score of 0.7, while Logistic Regression and Random Forest predicted label 0 with scores of 0.2 and 0.4 respectively.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "AGREEMENT-001"
+      ]
+    },
+    {
+      "category": "REPORTING_SUPPORT",
+      "observation": "Observed pair reports count is 2, which fails to meet the minimum support threshold of 5 and triggers a low support warning.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ]
+    },
+    {
+      "category": "STATISTICAL_EVIDENCE",
+      "observation": "The reporting odds ratio is 1.2 with a confidence interval ranging from 0.3 to 4.8, indicating the interval includes the null value.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ]
+    },
+    {
+      "category": "REGULATORY_EVIDENCE",
+      "observation": "Regulatory evidence examination of available labels yielded no keyword matches and zero candidate excerpts.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ]
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "rationale": "Investigate the divergent predictions between Gradient Boosting and the other models to understand feature contributions.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "AGREEMENT-001"
+      ]
+    },
+    {
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "rationale": "Assess the implications of having only two observed reports, which falls below the mandatory minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ]
+    },
+    {
+      "action_type": "REVIEW_STATISTICAL_UNCERTAINTY",
+      "rationale": "Examine the wide reporting odds ratio confidence interval that includes the null value to address statistical uncertainty.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ]
+    },
+    {
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "rationale": "Conduct mandatory human expert review to interpret the synthesized findings and determine appropriate safety follow-up.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ]
+    }
+  ],
+  "limitations": [
+    "All evidence is synthetic.",
+    "Model scores are not patient risk.",
+    "Causality is not established.",
+    "Human review is mandatory.",
+    "No clinical validation performed."
+  ],
+  "regulatory_evidence_status": "NO_KEYWORD_MATCH",
+  "human_review_required": true,
+  "causality_established": false,
+  "clinical_relevance_validated": false
+}

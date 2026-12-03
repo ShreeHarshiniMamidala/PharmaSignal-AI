@@ -1,0 +1,896 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "1136980__500001003",
+  "drug": "Ketorolac",
+  "outcome": "GI Bleed",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "94b4d84d0145d6aaaa3343928918f310752ef329b18fb87be1e8581141689031",
+  "registry_sha256": "6a9bca99d319b2239522ec9d2a7b37d25e4be90e5facfe6a8814c810ec95873a",
+  "action_registry_sha256": "54864f6bc34c4c703fff56928451d76372a6d36e21ca131130da5b4fd8d12f0e",
+  "selection_sha256": "5a29a165beb95926938838eecfdedeb9055587f02a0b5ec9a27dd8291ec78d22",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "1136980__500001003",
+    "registry_sha256": "6a9bca99d319b2239522ec9d2a7b37d25e4be90e5facfe6a8814c810ec95873a",
+    "action_registry_sha256": "54864f6bc34c4c703fff56928451d76372a6d36e21ca131130da5b4fd8d12f0e",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-DRUG-IDENTITY",
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-REG-1136980__500001003-0001",
+      "CLM-REG-1136980__500001003-0002",
+      "CLM-REG-1136980__500001003-0003",
+      "CLM-REG-1136980__500001003-0012",
+      "CLM-REG-1136980__500001003-0014"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-LOW-SUPPORT",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-STATISTICAL-UNCERTAINTY",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-VERIFY-IDENTITY",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 24. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 1.9689. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.9870 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.0121 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.7000 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 2; negative model votes: 1. The model score range is 0.9749. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 3.9167. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 24. Candidate excerpts retrieved: 237. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 159 earlier-dated candidate excerpts, 78 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-1136980__500001003-0001",
+        "REG-1136980__500001003-0002",
+        "REG-1136980__500001003-0003",
+        "REG-1136980__500001003-0012",
+        "REG-1136980__500001003-0014"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 1. Expected pair reports: 0.2554. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: LOW_REPORTING_SUPPORT, MODEL_DISAGREEMENT, ROR_INTERVAL_INCLUDES_NULL, CONTROLLED_INGREDIENT_ALIAS_USED, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 3.9630, with confidence limits of 0.5493 and 28.5929. The confidence interval includes the null value of 1.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 64. Outcome report count: 1,473.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 76 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 76 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 76 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 5 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 100 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 21 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-1136980__500001003-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1136980__500001003-0001 contains the matched keyword 'gastrointestinal bleeding' in the boxed_warning section. Label effective date: 20221012. Administration route: INTRAMUSCULAR. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1136980__500001003-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-1136980__500001003-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1136980__500001003-0002 contains the matched keyword 'gastrointestinal bleeding' in the boxed_warning section. Label effective date: 20221012. Administration route: INTRAMUSCULAR. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1136980__500001003-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-1136980__500001003-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1136980__500001003-0003 contains the matched keyword 'gastrointestinal bleeding' in the boxed_warning section. Label effective date: 20221012. Administration route: INTRAMUSCULAR. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1136980__500001003-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-1136980__500001003-0012",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1136980__500001003-0012 contains the matched keyword 'gastrointestinal bleeding' in the boxed_warning section. Label effective date: 20210701. Administration route: INTRAMUSCULAR, INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1136980__500001003-0012"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-1136980__500001003-0014",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1136980__500001003-0014 contains the matched keyword 'gastrointestinal bleeding' in the boxed_warning section. Label effective date: 20210701. Administration route: INTRAMUSCULAR, INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1136980__500001003-0014"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-LOW-SUPPORT",
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "statement": "Investigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "action_id": "ACT-STATISTICAL-UNCERTAINTY",
+      "action_type": "REVIEW_STATISTICAL_UNCERTAINTY",
+      "statement": "Review statistical uncertainty and the availability of disproportionality evidence. Avoid interpreting uncertain estimates as confirmed signals.",
+      "evidence_ids": [
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "action_id": "ACT-VERIFY-IDENTITY",
+      "action_type": "VERIFY_DRUG_IDENTITY",
+      "statement": "Verify ingredient identity, formulation and administration route before interpreting regulatory evidence.",
+      "evidence_ids": [
+        "REG-IDENTITY",
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 9
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 2,
+        "negative_model_votes": 1,
+        "models_disagree": true,
+        "minimum_model_score": 0.012089459563516538,
+        "maximum_model_score": 0.987001646602518,
+        "score_range": 0.9749121870390014,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.987001646602518,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.012089459563516538,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.7,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 1.9689111403581052,
+        "rank": 76,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 3.9167055876358696,
+        "rank": 76,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 3.963002501725328,
+        "rank": 76,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.987001646602518,
+        "rank": 5,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.0120894595635165,
+        "rank": 100,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.7,
+        "rank": 21,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-1136980__500001003-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1136980__500001003-0001",
+        "document_id": "eada7d08-38b8-4c19-e053-2995a90ae3ac",
+        "set_id": "004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "effective_time": "20221012",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "boxed_warning",
+        "matched_keyword": "gastrointestinal bleeding",
+        "excerpt": "rolac tromethamine beyond the label recommendations will not provide better efficacy but will increase the risk of developing serious adverse events. GASTROINTESTINAL RISK Ketorolac tromethamine can cause peptic ulcers, gastrointestinal bleeding and/or perforation of the stomach or intestines, which can be fatal. These events can occur at any time during use and without warning symptoms. Therefore, ketorolac tromethamine is CONTRAINDICATED in patients with acti",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "routes": [
+          "INTRAMUSCULAR"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1136980__500001003-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1136980__500001003-0002",
+        "document_id": "eada7d08-38b8-4c19-e053-2995a90ae3ac",
+        "set_id": "004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "effective_time": "20221012",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "boxed_warning",
+        "matched_keyword": "gastrointestinal bleeding",
+        "excerpt": " which can be fatal. These events can occur at any time during use and without warning symptoms. Therefore, ketorolac tromethamine is CONTRAINDICATED in patients with active peptic ulcer disease, in patients with recent gastrointestinal bleeding or perforation, and in patients with a history of peptic ulcer disease or gastrointestinal bleeding. Elderly patients are at greater risk for serious gastrointestinal events (see WARNINGS ). CARDIOVASCULAR THROMBOTIC EV",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "routes": [
+          "INTRAMUSCULAR"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1136980__500001003-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1136980__500001003-0003",
+        "document_id": "eada7d08-38b8-4c19-e053-2995a90ae3ac",
+        "set_id": "004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "effective_time": "20221012",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "boxed_warning",
+        "matched_keyword": "gastrointestinal bleeding",
+        "excerpt": "refore, ketorolac tromethamine is CONTRAINDICATED in patients with active peptic ulcer disease, in patients with recent gastrointestinal bleeding or perforation, and in patients with a history of peptic ulcer disease or gastrointestinal bleeding. Elderly patients are at greater risk for serious gastrointestinal events (see WARNINGS ). CARDIOVASCULAR THROMBOTIC EVENTS Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004588ba-e109-4a53-9c9d-a42dea9bb848",
+        "routes": [
+          "INTRAMUSCULAR"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1136980__500001003-0012": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1136980__500001003-0012",
+        "document_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "set_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "effective_time": "20210701",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "boxed_warning",
+        "matched_keyword": "gastrointestinal bleeding",
+        "excerpt": "lac tromethamine beyond the label recommendations will not provide better efficacy but will increase the risk of developing serious adverse events. GASTROINTESTINAL RISK • Ketorolac tromethamine can cause peptic ulcers, gastrointestinal bleeding and/or perforation of the stomach or intestines, which can be fatal. These events can occur at any time during use and without warning symptoms. Therefore, ketorolac tromethamine is CONTRAINDICATED in patients with acti",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "routes": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1136980__500001003-0014": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1136980__500001003-0014",
+        "document_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "set_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "effective_time": "20210701",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "boxed_warning",
+        "matched_keyword": "gastrointestinal bleeding",
+        "excerpt": "refore, ketorolac tromethamine is CONTRAINDICATED in patients with active peptic ulcer disease, in patients with recent gastrointestinal bleeding or perforation, and in patients with a history of peptic ulcer disease or gastrointestinal bleeding. Elderly patients are at greater risk for serious gastrointestinal events (see WARNINGS ). CARDIOVASCULAR THROMBOTIC EVENTS • Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascul",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014ba8d7-7ed3-4d4a-847a-22b65161117e",
+        "routes": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "KETOROLAC TROMETHAMINE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Ketorolac",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 24,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:17:32.904530+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22KETOROLAC%22+OR+openfda.substance_name%3A%22KETOROLAC%22+OR+openfda.generic_name%3A%22KETOROLAC+TROMETHAMINE%22+OR+openfda.substance_name%3A%22KETOROLAC+TROMETHAMINE%22&limit=25",
+        "documents_examined": 24,
+        "candidate_excerpt_count": 237,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 159,
+        "post_period_excerpt_count": 78,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "ROR_INTERVAL_INCLUDES_NULL",
+          "CONTROLLED_INGREDIENT_ALIAS_USED",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "ROR_INTERVAL_INCLUDES_NULL"
+        ],
+        "regulatory_review_reasons": [
+          "CONTROLLED_INGREDIENT_ALIAS_USED",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Interpret disproportionality cautiously because the ROR interval includes 1.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Confirm ingredient, salt, formulation and administration-route equivalence with a qualified reviewer.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 1.9689111403581052,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 3.9167055876358696,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 3.963002501725328,
+        "ror_ci_lower": 0.5492753360708016,
+        "ror_ci_upper": 28.592925619104772,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 1,
+        "expected_pair_count": 0.25544575381588897,
+        "total_reports": 369049,
+        "drug_report_count": 64,
+        "outcome_report_count": 1473,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 1,
+          "b": 63,
+          "c": 1472,
+          "d": 367513
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 14,
+    "required_claims_selected": 14,
+    "available_actions": 9,
+    "selected_actions": 9,
+    "required_actions": 8,
+    "required_actions_selected": 8,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "7a7acd42e268e9fedfb02d16518f7d564c1ed2641a41f44064f91deedafa7406"
+}

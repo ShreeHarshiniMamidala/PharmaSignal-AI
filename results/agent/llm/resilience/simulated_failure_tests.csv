@@ -1,0 +1,22 @@
+test,selection_source,provider_calls,fallback_reason,retry_delays,expected_selection_source,expected_provider_calls,expected_retry_delays,expected_fallback_reason,report_verified,provider_closed,human_review_preserved,no_causal_claim,no_clinical_validation,fallback_report_reproduced,passed
+Valid full selection,LLM_VERIFIED_SELECTION,1,,[],True,True,True,True,True,True,True,True,True,True,True
+Valid minimum selection,LLM_VERIFIED_SELECTION,1,,[],True,True,True,True,True,True,True,True,True,True,True
+503 followed by success,LLM_VERIFIED_SELECTION,2,,[2],True,True,True,True,True,True,True,True,True,True,True
+Persistent 503,DETERMINISTIC_FALLBACK,3,HTTP_503,"[2, 4]",True,True,True,True,True,True,True,True,True,True,True
+429 followed by success,LLM_VERIFIED_SELECTION,2,,[2],True,True,True,True,True,True,True,True,True,True,True
+Persistent 429,DETERMINISTIC_FALLBACK,3,HTTP_429,"[2, 4]",True,True,True,True,True,True,True,True,True,True,True
+Timeout followed by success,LLM_VERIFIED_SELECTION,2,,[2],True,True,True,True,True,True,True,True,True,True,True
+Persistent timeout,DETERMINISTIC_FALLBACK,3,NETWORK_OR_TIMEOUT,"[2, 4]",True,True,True,True,True,True,True,True,True,True,True
+Permanent HTTP 400,DETERMINISTIC_FALLBACK,1,HTTP_400,[],True,True,True,True,True,True,True,True,True,True,True
+Permanent HTTP 401,DETERMINISTIC_FALLBACK,1,HTTP_401,[],True,True,True,True,True,True,True,True,True,True,True
+Permanent HTTP 403,DETERMINISTIC_FALLBACK,1,HTTP_403,[],True,True,True,True,True,True,True,True,True,True,True
+Permanent HTTP 404,DETERMINISTIC_FALLBACK,1,HTTP_404,[],True,True,True,True,True,True,True,True,True,True,True
+Invalid JSON response,DETERMINISTIC_FALLBACK,1,INVALID_PROVIDER_RESPONSE,[],True,True,True,True,True,True,True,True,True,True,True
+Fabricated claim ID,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Missing mandatory claim,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Missing mandatory action,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Injected free text,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Invalid fingerprint,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Unsupported causal claim,DETERMINISTIC_FALLBACK,1,SELECTION_VERIFICATION_FAILED,[],True,True,True,True,True,True,True,True,True,True,True
+Unexpected provider exception,DETERMINISTIC_FALLBACK,1,UNEXPECTED_PROVIDER_ERROR,[],True,True,True,True,True,True,True,True,True,True,True
+Provider initialization failure,DETERMINISTIC_FALLBACK,0,,,,,,,,,,,,,True

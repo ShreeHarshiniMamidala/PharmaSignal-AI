@@ -1,0 +1,190 @@
+{
+  "$defs": {
+    "EvidenceObservation": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "MODEL_AGREEMENT",
+            "MODEL_DISAGREEMENT",
+            "STATISTICAL_EVIDENCE",
+            "REPORTING_SUPPORT",
+            "REGULATORY_EVIDENCE",
+            "TEMPORAL_LIMITATION",
+            "EVIDENCE_UNAVAILABLE",
+            "UNCERTAINTY"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "observation": {
+          "maxLength": 1000,
+          "minLength": 10,
+          "title": "Observation",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "category",
+        "observation",
+        "evidence_ids"
+      ],
+      "title": "EvidenceObservation",
+      "type": "object"
+    },
+    "InvestigationAction": {
+      "additionalProperties": false,
+      "properties": {
+        "action_type": {
+          "enum": [
+            "REVIEW_MODEL_DISAGREEMENT",
+            "REVIEW_LOW_SUPPORT",
+            "REVIEW_STATISTICAL_UNCERTAINTY",
+            "VERIFY_DRUG_IDENTITY",
+            "REVIEW_REGULATORY_EXCERPTS",
+            "REVIEW_TEMPORAL_LIMITATION",
+            "SEEK_ADDITIONAL_EVIDENCE",
+            "HUMAN_EXPERT_REVIEW"
+          ],
+          "title": "Action Type",
+          "type": "string"
+        },
+        "rationale": {
+          "maxLength": 800,
+          "minLength": 10,
+          "title": "Rationale",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "action_type",
+        "rationale",
+        "evidence_ids"
+      ],
+      "title": "InvestigationAction",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "control_key": {
+      "maxLength": 100,
+      "minLength": 1,
+      "title": "Control Key",
+      "type": "string"
+    },
+    "synthesis_status": {
+      "enum": [
+        "SYNTHESIS_COMPLETED",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Synthesis Status",
+      "type": "string"
+    },
+    "review_type": {
+      "enum": [
+        "STANDARD_REVIEW",
+        "EXTENDED_REVIEW"
+      ],
+      "title": "Review Type",
+      "type": "string"
+    },
+    "executive_summary": {
+      "maxLength": 2000,
+      "minLength": 20,
+      "title": "Executive Summary",
+      "type": "string"
+    },
+    "observations": {
+      "items": {
+        "$ref": "#/$defs/EvidenceObservation"
+      },
+      "maxItems": 10,
+      "minItems": 1,
+      "title": "Observations",
+      "type": "array"
+    },
+    "investigation_actions": {
+      "items": {
+        "$ref": "#/$defs/InvestigationAction"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "title": "Investigation Actions",
+      "type": "array"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "minItems": 1,
+      "title": "Limitations",
+      "type": "array"
+    },
+    "regulatory_evidence_status": {
+      "enum": [
+        "KEYWORD_EVIDENCE_FOUND",
+        "NO_KEYWORD_MATCH",
+        "IDENTITY_NOT_VERIFIED",
+        "NO_LABEL_FOUND"
+      ],
+      "title": "Regulatory Evidence Status",
+      "type": "string"
+    },
+    "human_review_required": {
+      "const": true,
+      "title": "Human Review Required",
+      "type": "boolean"
+    },
+    "causality_established": {
+      "const": false,
+      "title": "Causality Established",
+      "type": "boolean"
+    },
+    "clinical_relevance_validated": {
+      "const": false,
+      "title": "Clinical Relevance Validated",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "control_key",
+    "synthesis_status",
+    "review_type",
+    "executive_summary",
+    "observations",
+    "investigation_actions",
+    "limitations",
+    "regulatory_evidence_status",
+    "human_review_required",
+    "causality_established",
+    "clinical_relevance_validated"
+  ],
+  "title": "SafetyReviewSynthesis",
+  "type": "object"
+}

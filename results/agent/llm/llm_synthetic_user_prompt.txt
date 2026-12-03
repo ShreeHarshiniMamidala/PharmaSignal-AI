@@ -1,0 +1,20 @@
+Generate a structured PharmaSignal AI safety review synthesis using only the evidence context below.
+
+Explain the available evidence, relevant disagreements, limitations, and appropriate human investigation actions.
+
+Use only evidence IDs present in the supplied context.
+
+BEGIN_EVIDENCE_CONTEXT
+{
+  "control_key": "SYNTHETIC_TEST_CONTROL",
+  "review_type": "EXTENDED_REVIEW",
+  "evidence": [
+    {
+      "evidence_id": "TEST-001",
+      "description": "Synthetic disagreement"
+    }
+  ]
+}
+END_EVIDENCE_CONTEXT
+
+Return the requested JSON object.

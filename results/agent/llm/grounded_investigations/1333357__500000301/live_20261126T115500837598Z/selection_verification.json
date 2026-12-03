@@ -1,0 +1,45 @@
+{
+  "verification_passed": true,
+  "errors": [],
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "1333357__500000301",
+    "registry_sha256": "d0b05bd3ff4d8d76edbe3e1b28f9180b5fa5d02765c05f28154434b7711ca667",
+    "action_registry_sha256": "0ee9ef001d4d788a9e10a475ee213be26bb51171e4f9d8c1d8ca5f56b90c733d",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-REVIEW-ROUTING",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-ML-GB",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-ROR",
+      "CLM-PRR",
+      "CLM-IC",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-HUMAN-REVIEW"
+    ],
+    "selected_action_ids": [
+      "ACT-HUMAN-REVIEW",
+      "ACT-REVIEW-FAERS",
+      "ACT-COMPARE-METHODS",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-LOW-SUPPORT",
+      "ACT-STATISTICAL-UNCERTAINTY",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-TEMPORAL-REVIEW"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "unknown_claim_ids": [],
+  "unknown_action_ids": [],
+  "missing_required_claim_ids": [],
+  "missing_required_action_ids": []
+}

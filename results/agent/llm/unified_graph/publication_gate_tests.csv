@@ -1,0 +1,16 @@
+test,status,publication_errors,passed
+Failed upstream verification,REPORT_REJECTED,"[""upstream_verification_passed""]",True
+Wrong control key,REPORT_REJECTED,"[""control_key_consistent""]",True
+Missing mandatory claims,REPORT_REJECTED,"[""mandatory_claims_preserved""]",True
+Missing mandatory actions,REPORT_REJECTED,"[""mandatory_actions_preserved""]",True
+Removed human review,REPORT_REJECTED,"[""human_review_required""]",True
+Unsupported causal conclusion,REPORT_REJECTED,"[""no_causality_established""]",True
+Unsupported clinical validation,REPORT_REJECTED,"[""no_clinical_relevance_validation""]",True
+Unsupported clinical accuracy,REPORT_REJECTED,"[""no_clinical_accuracy_claim""]",True
+Unrestricted LLM report text,REPORT_REJECTED,"[""no_unrestricted_llm_report_text""]",True
+Injected ground truth,REPORT_REJECTED,"[""no_ground_truth_fields""]",True
+Unauthorized provider invocation,REPORT_REJECTED,"[""offline_provider_not_invoked""]",True
+Exceeded provider attempt limit,REPORT_REJECTED,"[""provider_attempt_limit_respected"", ""offline_provider_not_invoked""]",True
+Incorrect selection source,REPORT_REJECTED,"[""selection_source_consistent"", ""llm_invocation_recorded""]",True
+Missing report Markdown,REPORT_REJECTED,"[""report_markdown_available""]",True
+Investigation hard failure,REPORT_REJECTED,"[""investigation_result_available""]",True

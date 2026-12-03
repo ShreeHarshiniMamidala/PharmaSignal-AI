@@ -1,0 +1,11 @@
+test,recomputed_fingerprint,rejected
+Modified numerical claim,False,True
+Modified claim with recomputed hash,True,True
+Fabricated evidence citation,True,True
+Removed mandatory claim,True,True
+Removed mandatory human review,True,True
+Unsupported causal conclusion,True,True
+Unsupported clinical validation,True,True
+Injected ground truth,True,True
+Changed deterministic review route,True,True
+Removed required claim ID,True,True

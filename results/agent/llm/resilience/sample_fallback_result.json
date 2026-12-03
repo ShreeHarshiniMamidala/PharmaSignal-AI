@@ -1,0 +1,977 @@
+{
+  "workflow_version": "1.0",
+  "control_key": "1333357__500000301",
+  "status": "VERIFIED_REPORT",
+  "selection_source": "DETERMINISTIC_FALLBACK",
+  "fallback_used": true,
+  "fallback_reason": "HTTP_503",
+  "external_api_authorized": true,
+  "provider_invocations": 3,
+  "attempt_log": [
+    {
+      "attempt": 1,
+      "status": "PROVIDER_FAILED",
+      "error_category": "HTTP_503",
+      "exception_type": "SimulatedAPIError",
+      "retryable": true,
+      "execution_seconds": 1.2899981811642647e-05
+    },
+    {
+      "attempt": 2,
+      "status": "PROVIDER_FAILED",
+      "error_category": "HTTP_503",
+      "exception_type": "SimulatedAPIError",
+      "retryable": true,
+      "execution_seconds": 3.100023604929447e-06
+    },
+    {
+      "attempt": 3,
+      "status": "PROVIDER_FAILED",
+      "error_category": "HTTP_503",
+      "exception_type": "SimulatedAPIError",
+      "retryable": true,
+      "execution_seconds": 2.00001522898674e-06
+    }
+  ],
+  "retry_delays_seconds": [
+    2,
+    4
+  ],
+  "provider_cleanup_failed": false,
+  "provider_metadata": null,
+  "raw_response": null,
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "1333357__500000301",
+    "registry_sha256": "d0b05bd3ff4d8d76edbe3e1b28f9180b5fa5d02765c05f28154434b7711ca667",
+    "action_registry_sha256": "0ee9ef001d4d788a9e10a475ee213be26bb51171e4f9d8c1d8ca5f56b90c733d",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-1333357__500000301-0007",
+      "CLM-REG-1333357__500000301-0008",
+      "CLM-REG-1333357__500000301-0009",
+      "CLM-REG-1333357__500000301-0010",
+      "CLM-REG-1333357__500000301-0001"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-LOW-SUPPORT",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-STATISTICAL-UNCERTAINTY",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "report": {
+    "report_version": "1.0",
+    "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "evaluation_period": "2026 Q1",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "context_sha256": "185ff9d39d0c2e1a825bf0a64c5b0c9bc45b48d1888a7ed1203f347ffa8ebfee",
+    "registry_sha256": "d0b05bd3ff4d8d76edbe3e1b28f9180b5fa5d02765c05f28154434b7711ca667",
+    "action_registry_sha256": "0ee9ef001d4d788a9e10a475ee213be26bb51171e4f9d8c1d8ca5f56b90c733d",
+    "selection_sha256": "755be714ce61ff91bfb9473508b09f7d3be9502888bc6186ac133e1acfdcadb6",
+    "selection": {
+      "schema_version": "1.0",
+      "control_key": "1333357__500000301",
+      "registry_sha256": "d0b05bd3ff4d8d76edbe3e1b28f9180b5fa5d02765c05f28154434b7711ca667",
+      "action_registry_sha256": "0ee9ef001d4d788a9e10a475ee213be26bb51171e4f9d8c1d8ca5f56b90c733d",
+      "review_type": "EXTENDED_REVIEW",
+      "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+      "selected_claim_ids": [
+        "CLM-HUMAN-REVIEW",
+        "CLM-IC",
+        "CLM-ML-GB",
+        "CLM-ML-LR",
+        "CLM-ML-RF",
+        "CLM-MODEL-AGREEMENT",
+        "CLM-PRR",
+        "CLM-REGULATORY-STATUS",
+        "CLM-REGULATORY-TEMPORAL",
+        "CLM-REPORTING-SUPPORT",
+        "CLM-RESEARCH-LIMITATIONS",
+        "CLM-REVIEW-ROUTING",
+        "CLM-ROR",
+        "CLM-REPORTING-UNIVERSE",
+        "CLM-RANK-001",
+        "CLM-RANK-002",
+        "CLM-RANK-003",
+        "CLM-RANK-004",
+        "CLM-RANK-005",
+        "CLM-RANK-006",
+        "CLM-DRUG-IDENTITY",
+        "CLM-REG-1333357__500000301-0007",
+        "CLM-REG-1333357__500000301-0008",
+        "CLM-REG-1333357__500000301-0009",
+        "CLM-REG-1333357__500000301-0010",
+        "CLM-REG-1333357__500000301-0001"
+      ],
+      "selected_action_ids": [
+        "ACT-COMPARE-METHODS",
+        "ACT-HUMAN-REVIEW",
+        "ACT-LOW-SUPPORT",
+        "ACT-MODEL-DISAGREEMENT",
+        "ACT-REGULATORY-REVIEW",
+        "ACT-STATISTICAL-UNCERTAINTY",
+        "ACT-TEMPORAL-REVIEW",
+        "ACT-REVIEW-FAERS"
+      ],
+      "human_review_required": true,
+      "causality_established": false,
+      "clinical_relevance_validated": false
+    },
+    "observations": [
+      {
+        "claim_id": "CLM-HUMAN-REVIEW",
+        "category": "HUMAN_REVIEW",
+        "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+        "evidence_ids": [
+          "LIMITATIONS-001",
+          "REVIEW-001"
+        ],
+        "required": true,
+        "display_order": 1
+      },
+      {
+        "claim_id": "CLM-IC",
+        "category": "STATISTICAL_EVIDENCE",
+        "statement": "The outcome-level IC is 0.0727. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+        "evidence_ids": [
+          "STAT-IC"
+        ],
+        "required": true,
+        "display_order": 2
+      },
+      {
+        "claim_id": "CLM-ML-GB",
+        "category": "MACHINE_LEARNING",
+        "statement": "Gradient Boosting produced a model score of 0.6015 and predicted label 1 at a classification threshold of 0.50.",
+        "evidence_ids": [
+          "ML-GB"
+        ],
+        "required": true,
+        "display_order": 3
+      },
+      {
+        "claim_id": "CLM-ML-LR",
+        "category": "MACHINE_LEARNING",
+        "statement": "Logistic Regression produced a model score of 0.0970 and predicted label 0 at a classification threshold of 0.50.",
+        "evidence_ids": [
+          "ML-LR"
+        ],
+        "required": true,
+        "display_order": 4
+      },
+      {
+        "claim_id": "CLM-ML-RF",
+        "category": "MACHINE_LEARNING",
+        "statement": "Random Forest produced a model score of 0.4240 and predicted label 0 at a classification threshold of 0.50.",
+        "evidence_ids": [
+          "ML-RF"
+        ],
+        "required": true,
+        "display_order": 5
+      },
+      {
+        "claim_id": "CLM-MODEL-AGREEMENT",
+        "category": "MODEL_AGREEMENT",
+        "statement": "The models disagree. Positive model votes: 1; negative model votes: 2. The model score range is 0.5045. Agreement or disagreement does not establish clinical safety or causality.",
+        "evidence_ids": [
+          "AGREEMENT-001",
+          "ML-LR",
+          "ML-RF",
+          "ML-GB"
+        ],
+        "required": true,
+        "display_order": 6
+      },
+      {
+        "claim_id": "CLM-PRR",
+        "category": "STATISTICAL_EVIDENCE",
+        "statement": "The outcome-level PRR is 1.0518. This is a reporting disproportionality measure, not an estimate of patient risk.",
+        "evidence_ids": [
+          "STAT-PRR"
+        ],
+        "required": true,
+        "display_order": 7
+      },
+      {
+        "claim_id": "CLM-REGULATORY-STATUS",
+        "category": "REGULATORY_EVIDENCE",
+        "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 9. Candidate excerpts retrieved: 32. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+        "evidence_ids": [
+          "REG-STATUS"
+        ],
+        "required": true,
+        "display_order": 8
+      },
+      {
+        "claim_id": "CLM-REGULATORY-TEMPORAL",
+        "category": "TEMPORAL_LIMITATION",
+        "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 29 earlier-dated candidate excerpts, 3 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+        "evidence_ids": [
+          "REG-TEMPORAL",
+          "REG-STATUS",
+          "REG-1333357__500000301-0007",
+          "REG-1333357__500000301-0008",
+          "REG-1333357__500000301-0009",
+          "REG-1333357__500000301-0010",
+          "REG-1333357__500000301-0001"
+        ],
+        "required": true,
+        "display_order": 9
+      },
+      {
+        "claim_id": "CLM-REPORTING-SUPPORT",
+        "category": "REPORTING_SUPPORT",
+        "statement": "Observed pair reports: 1. Expected pair reports: 0.9508. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.",
+        "evidence_ids": [
+          "SUPPORT-001"
+        ],
+        "required": true,
+        "display_order": 10
+      },
+      {
+        "claim_id": "CLM-RESEARCH-LIMITATIONS",
+        "category": "RESEARCH_LIMITATIONS",
+        "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+        "evidence_ids": [
+          "LIMITATIONS-001"
+        ],
+        "required": true,
+        "display_order": 11
+      },
+      {
+        "claim_id": "CLM-REVIEW-ROUTING",
+        "category": "REVIEW_ASSESSMENT",
+        "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: LOW_REPORTING_SUPPORT, MODEL_DISAGREEMENT, ROR_INTERVAL_INCLUDES_NULL, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+        "evidence_ids": [
+          "REVIEW-001"
+        ],
+        "required": true,
+        "display_order": 12
+      },
+      {
+        "claim_id": "CLM-ROR",
+        "category": "STATISTICAL_EVIDENCE",
+        "statement": "The outcome-level ROR is 1.0519, with confidence limits of 0.1476 and 7.4951. The confidence interval includes the null value of 1.",
+        "evidence_ids": [
+          "STAT-ROR"
+        ],
+        "required": true,
+        "display_order": 13
+      },
+      {
+        "claim_id": "CLM-REPORTING-UNIVERSE",
+        "category": "REPORTING_SUPPORT",
+        "statement": "The analysis universe contains 369,049 reports. Drug report count: 381. Outcome report count: 921.",
+        "evidence_ids": [
+          "SUPPORT-001"
+        ],
+        "required": false,
+        "display_order": 14
+      },
+      {
+        "claim_id": "CLM-RANK-001",
+        "category": "RANKING_EVIDENCE",
+        "statement": "IC ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-001"
+        ],
+        "required": false,
+        "display_order": 15
+      },
+      {
+        "claim_id": "CLM-RANK-002",
+        "category": "RANKING_EVIDENCE",
+        "statement": "PRR ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-002"
+        ],
+        "required": false,
+        "display_order": 16
+      },
+      {
+        "claim_id": "CLM-RANK-003",
+        "category": "RANKING_EVIDENCE",
+        "statement": "ROR ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-003"
+        ],
+        "required": false,
+        "display_order": 17
+      },
+      {
+        "claim_id": "CLM-RANK-004",
+        "category": "RANKING_EVIDENCE",
+        "statement": "Gradient Boosting ranked this drug-outcome pair 70 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-004"
+        ],
+        "required": false,
+        "display_order": 18
+      },
+      {
+        "claim_id": "CLM-RANK-005",
+        "category": "RANKING_EVIDENCE",
+        "statement": "Logistic Regression ranked this drug-outcome pair 65 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-005"
+        ],
+        "required": false,
+        "display_order": 19
+      },
+      {
+        "claim_id": "CLM-RANK-006",
+        "category": "RANKING_EVIDENCE",
+        "statement": "Random Forest ranked this drug-outcome pair 69 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+        "evidence_ids": [
+          "RANK-006"
+        ],
+        "required": false,
+        "display_order": 20
+      },
+      {
+        "claim_id": "CLM-DRUG-IDENTITY",
+        "category": "DRUG_IDENTITY",
+        "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+        "evidence_ids": [
+          "REG-IDENTITY"
+        ],
+        "required": false,
+        "display_order": 21
+      },
+      {
+        "claim_id": "CLM-REG-1333357__500000301-0007",
+        "category": "REGULATORY_EXCERPT",
+        "statement": "Candidate label passage REG-1333357__500000301-0007 contains the matched keyword 'hepatotoxicity' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+        "evidence_ids": [
+          "REG-1333357__500000301-0007"
+        ],
+        "required": false,
+        "display_order": 22
+      },
+      {
+        "claim_id": "CLM-REG-1333357__500000301-0008",
+        "category": "REGULATORY_EXCERPT",
+        "statement": "Candidate label passage REG-1333357__500000301-0008 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+        "evidence_ids": [
+          "REG-1333357__500000301-0008"
+        ],
+        "required": false,
+        "display_order": 23
+      },
+      {
+        "claim_id": "CLM-REG-1333357__500000301-0009",
+        "category": "REGULATORY_EXCERPT",
+        "statement": "Candidate label passage REG-1333357__500000301-0009 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+        "evidence_ids": [
+          "REG-1333357__500000301-0009"
+        ],
+        "required": false,
+        "display_order": 24
+      },
+      {
+        "claim_id": "CLM-REG-1333357__500000301-0010",
+        "category": "REGULATORY_EXCERPT",
+        "statement": "Candidate label passage REG-1333357__500000301-0010 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+        "evidence_ids": [
+          "REG-1333357__500000301-0010"
+        ],
+        "required": false,
+        "display_order": 25
+      },
+      {
+        "claim_id": "CLM-REG-1333357__500000301-0001",
+        "category": "REGULATORY_EXCERPT",
+        "statement": "Candidate label passage REG-1333357__500000301-0001 contains the matched keyword 'veno-occlusive disease' in the adverse_reactions section. Label effective date: 20240627. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+        "evidence_ids": [
+          "REG-1333357__500000301-0001"
+        ],
+        "required": false,
+        "display_order": 26
+      }
+    ],
+    "investigation_actions": [
+      {
+        "action_id": "ACT-COMPARE-METHODS",
+        "action_type": "COMPARE_EVIDENCE",
+        "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+        "evidence_ids": [
+          "ML-LR",
+          "ML-RF",
+          "ML-GB",
+          "STAT-ROR",
+          "STAT-PRR",
+          "STAT-IC"
+        ],
+        "required": true,
+        "display_order": 1
+      },
+      {
+        "action_id": "ACT-HUMAN-REVIEW",
+        "action_type": "HUMAN_EXPERT_REVIEW",
+        "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+        "evidence_ids": [
+          "REVIEW-001",
+          "LIMITATIONS-001"
+        ],
+        "required": true,
+        "display_order": 2
+      },
+      {
+        "action_id": "ACT-LOW-SUPPORT",
+        "action_type": "REVIEW_LOW_SUPPORT",
+        "statement": "Investigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.",
+        "evidence_ids": [
+          "SUPPORT-001"
+        ],
+        "required": true,
+        "display_order": 3
+      },
+      {
+        "action_id": "ACT-MODEL-DISAGREEMENT",
+        "action_type": "REVIEW_MODEL_DISAGREEMENT",
+        "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+        "evidence_ids": [
+          "AGREEMENT-001",
+          "ML-LR",
+          "ML-RF",
+          "ML-GB"
+        ],
+        "required": true,
+        "display_order": 4
+      },
+      {
+        "action_id": "ACT-REGULATORY-REVIEW",
+        "action_type": "REVIEW_REGULATORY_EXCERPTS",
+        "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+        "evidence_ids": [
+          "REG-STATUS",
+          "REG-IDENTITY"
+        ],
+        "required": true,
+        "display_order": 5
+      },
+      {
+        "action_id": "ACT-STATISTICAL-UNCERTAINTY",
+        "action_type": "REVIEW_STATISTICAL_UNCERTAINTY",
+        "statement": "Review statistical uncertainty and the availability of disproportionality evidence. Avoid interpreting uncertain estimates as confirmed signals.",
+        "evidence_ids": [
+          "STAT-ROR",
+          "STAT-PRR",
+          "STAT-IC"
+        ],
+        "required": true,
+        "display_order": 6
+      },
+      {
+        "action_id": "ACT-TEMPORAL-REVIEW",
+        "action_type": "REVIEW_TEMPORAL_LIMITATION",
+        "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+        "evidence_ids": [
+          "REG-TEMPORAL",
+          "REVIEW-001"
+        ],
+        "required": true,
+        "display_order": 7
+      },
+      {
+        "action_id": "ACT-REVIEW-FAERS",
+        "action_type": "REVIEW_SOURCE_REPORTS",
+        "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+        "evidence_ids": [
+          "REVIEW-001",
+          "SUPPORT-001"
+        ],
+        "required": false,
+        "display_order": 8
+      }
+    ],
+    "citations": {
+      "AGREEMENT-001": {
+        "evidence_type": "MODEL_AGREEMENT",
+        "content": {
+          "positive_model_votes": 1,
+          "negative_model_votes": 2,
+          "models_disagree": true,
+          "minimum_model_score": 0.09699697984904837,
+          "maximum_model_score": 0.6014605100930588,
+          "score_range": 0.5044635302440104,
+          "interpretation": "Model agreement does not establish clinical safety or causality."
+        }
+      },
+      "LIMITATIONS-001": {
+        "evidence_type": "RESEARCH_LIMITATIONS",
+        "content": {
+          "internal_limitations": [
+            "FAERS spontaneous reports do not establish causality.",
+            "Model scores are not patient-level risk probabilities.",
+            "Negative predictions do not establish drug safety.",
+            "Low reporting support requires cautious interpretation.",
+            "Rankings are relative to 103 evaluated reference controls.",
+            "Human pharmacovigilance review is required."
+          ],
+          "regulatory_limitations": [
+            "Keyword matches are candidate evidence, not clinical conclusions.",
+            "Missing evidence does not establish drug safety.",
+            "Ingredient identity matching does not establish formulation or route equivalence.",
+            "Label effective dates do not independently establish historical availability.",
+            "Post-period evidence must not be used to revise historical model performance.",
+            "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+            "The snapshot is not refreshed during an investigation.",
+            "Human pharmacovigilance review is mandatory."
+          ],
+          "human_review_required": true,
+          "causality_established": false,
+          "clinical_relevance_validated": false
+        }
+      },
+      "ML-GB": {
+        "evidence_type": "MACHINE_LEARNING",
+        "content": {
+          "method": "Gradient Boosting",
+          "model_score": 0.6014605100930588,
+          "predicted_label": 1,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        }
+      },
+      "ML-LR": {
+        "evidence_type": "MACHINE_LEARNING",
+        "content": {
+          "method": "Logistic Regression",
+          "model_score": 0.09699697984904837,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        }
+      },
+      "ML-RF": {
+        "evidence_type": "MACHINE_LEARNING",
+        "content": {
+          "method": "Random Forest",
+          "model_score": 0.424,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        }
+      },
+      "RANK-001": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "IC",
+          "strategy": "C_Outcome_Level",
+          "score": 0.07274832180929701,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "RANK-002": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "PRR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0517745064475634,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "RANK-003": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "ROR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0519107551487414,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "RANK-004": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "Gradient Boosting",
+          "strategy": "ML_Existing",
+          "score": 0.6014605100930588,
+          "rank": 70,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "RANK-005": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "Logistic Regression",
+          "strategy": "ML_Existing",
+          "score": 0.0969969798490483,
+          "rank": 65,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "RANK-006": {
+        "evidence_type": "RANKING_EVIDENCE",
+        "content": {
+          "method": "Random Forest",
+          "strategy": "ML_Existing",
+          "score": 0.424,
+          "rank": 69,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      },
+      "REG-1333357__500000301-0001": {
+        "evidence_type": "REGULATORY_EXCERPT",
+        "content": {
+          "citation_id": "REG-1333357__500000301-0001",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "section": "adverse_reactions",
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      },
+      "REG-1333357__500000301-0007": {
+        "evidence_type": "REGULATORY_EXCERPT",
+        "content": {
+          "citation_id": "REG-1333357__500000301-0007",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "effective_time": "20250108",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "section": "warnings",
+          "matched_keyword": "hepatotoxicity",
+          "excerpt": "and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has ",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      },
+      "REG-1333357__500000301-0008": {
+        "evidence_type": "REGULATORY_EXCERPT",
+        "content": {
+          "citation_id": "REG-1333357__500000301-0008",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "effective_time": "20250108",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "section": "warnings",
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      },
+      "REG-1333357__500000301-0009": {
+        "evidence_type": "REGULATORY_EXCERPT",
+        "content": {
+          "citation_id": "REG-1333357__500000301-0009",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "effective_time": "20250108",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "section": "warnings",
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": " has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with ",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      },
+      "REG-1333357__500000301-0010": {
+        "evidence_type": "REGULATORY_EXCERPT",
+        "content": {
+          "citation_id": "REG-1333357__500000301-0010",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "effective_time": "20250108",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "section": "warnings",
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      },
+      "REG-IDENTITY": {
+        "evidence_type": "DRUG_IDENTITY",
+        "content": {
+          "identity_policy_version": 2,
+          "alias_document_count": 0,
+          "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+          "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+        }
+      },
+      "REG-STATUS": {
+        "evidence_type": "REGULATORY_STATUS",
+        "content": {
+          "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+          "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+          "retrieval_version": 2,
+          "identity_policy_version": 2,
+          "retrieved_at": "2026-11-26T07:04:52.710321+00:00",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "documents_examined": 9,
+          "candidate_excerpt_count": 32,
+          "label_available": true,
+          "candidate_evidence_available": true,
+          "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+        }
+      },
+      "REG-TEMPORAL": {
+        "evidence_type": "TEMPORAL_LIMITATION",
+        "content": {
+          "temporal_cutoff": "2026-03-31",
+          "earlier_dated_excerpt_count": 29,
+          "post_period_excerpt_count": 3,
+          "unknown_date_excerpt_count": 0,
+          "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+        }
+      },
+      "REVIEW-001": {
+        "evidence_type": "REVIEW_ASSESSMENT",
+        "content": {
+          "review_type": "EXTENDED_REVIEW",
+          "review_reasons": [
+            "LOW_REPORTING_SUPPORT",
+            "MODEL_DISAGREEMENT",
+            "ROR_INTERVAL_INCLUDES_NULL",
+            "POST_PERIOD_REGULATORY_EVIDENCE"
+          ],
+          "internal_review_type": "EXTENDED_REVIEW",
+          "internal_review_reasons": [
+            "LOW_REPORTING_SUPPORT",
+            "MODEL_DISAGREEMENT",
+            "ROR_INTERVAL_INCLUDES_NULL"
+          ],
+          "regulatory_review_reasons": [
+            "POST_PERIOD_REGULATORY_EVIDENCE"
+          ],
+          "investigation_actions": [
+            "Review the underlying FAERS reports.",
+            "Compare ML and statistical evidence.",
+            "Obtain human pharmacovigilance assessment.",
+            "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+            "Investigate conflicting model predictions and reporting features.",
+            "Interpret disproportionality cautiously because the ROR interval includes 1.",
+            "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+            "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+          ]
+        }
+      },
+      "STAT-IC": {
+        "evidence_type": "STATISTICAL_EVIDENCE",
+        "content": {
+          "ic": 0.07274832180929701,
+          "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+          "aggregation": "Outcome-level union of unique reports",
+          "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+        }
+      },
+      "STAT-PRR": {
+        "evidence_type": "STATISTICAL_EVIDENCE",
+        "content": {
+          "prr": 1.0517745064475634,
+          "aggregation": "Outcome-level union of unique reports",
+          "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+        }
+      },
+      "STAT-ROR": {
+        "evidence_type": "STATISTICAL_EVIDENCE",
+        "content": {
+          "ror": 1.0519107551487414,
+          "ror_ci_lower": 0.14763161942344555,
+          "ror_ci_upper": 7.495116839596683,
+          "aggregation": "Outcome-level union of unique reports",
+          "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+        }
+      },
+      "SUPPORT-001": {
+        "evidence_type": "REPORTING_SUPPORT",
+        "content": {
+          "observed_pair_reports": 1,
+          "expected_pair_count": 0.9508249582033822,
+          "total_reports": 369049,
+          "drug_report_count": 381,
+          "outcome_report_count": 921,
+          "minimum_support_threshold": 5,
+          "meets_minimum_support": false,
+          "low_support_warning": true,
+          "contingency_table": {
+            "a": 1,
+            "b": 380,
+            "c": 920,
+            "d": 367748
+          },
+          "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+        }
+      }
+    },
+    "coverage": {
+      "available_claims": 26,
+      "selected_claims": 26,
+      "required_claims": 13,
+      "required_claims_selected": 13,
+      "available_actions": 8,
+      "selected_actions": 8,
+      "required_actions": 7,
+      "required_actions_selected": 7,
+      "unique_evidence_references": 24
+    },
+    "selection_verification_passed": true,
+    "clinical_relevance_validated": false,
+    "causality_established": false,
+    "human_review_required": true,
+    "clinical_accuracy_established": false,
+    "llm_generated_report_text": false,
+    "report_sha256": "f2af3b9a8d1ca4fe572d231870dd540444a15cb2e62006e26b23906279bf0ead"
+  },
+  "report_markdown": "# PharmaSignal AI\n\n## Grounded Safety Investigation\n\n**Drug:** Busulfan\n\n**Outcome:** Acute Liver Injury\n\n**Control:** `1333357__500000301`\n\n**Evaluation period:** 2026 Q1\n\n**Review route:** `EXTENDED_REVIEW`\n\n**Regulatory retrieval status:** `KEYWORD_EVIDENCE_FOUND`\n\n> Research decision-support report only. Human pharmacovigilance review is mandatory. Causality and clinical relevance have not been established.\n\n## Evidence coverage\n\n| Measure | Coverage |\n|---|---:|\n| Selected claims | 26/26 |\n| Mandatory claims | 13/13 |\n| Selected actions | 8/8 |\n| Mandatory actions | 7/7 |\n| Unique evidence references | 24 |\n\n## Selected observations\n\n### 1. HUMAN\\_REVIEW\n\n**Claim ID:** `CLM-HUMAN-REVIEW`\n\n**Requirement:** Mandatory\n\nHuman pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.\n\n**Evidence:** `LIMITATIONS-001`, `REVIEW-001`\n\n### 2. STATISTICAL\\_EVIDENCE\n\n**Claim ID:** `CLM-IC`\n\n**Requirement:** Mandatory\n\nThe outcome-level IC is 0.0727. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.\n\n**Evidence:** `STAT-IC`\n\n### 3. MACHINE\\_LEARNING\n\n**Claim ID:** `CLM-ML-GB`\n\n**Requirement:** Mandatory\n\nGradient Boosting produced a model score of 0.6015 and predicted label 1 at a classification threshold of 0.50.\n\n**Evidence:** `ML-GB`\n\n### 4. MACHINE\\_LEARNING\n\n**Claim ID:** `CLM-ML-LR`\n\n**Requirement:** Mandatory\n\nLogistic Regression produced a model score of 0.0970 and predicted label 0 at a classification threshold of 0.50.\n\n**Evidence:** `ML-LR`\n\n### 5. MACHINE\\_LEARNING\n\n**Claim ID:** `CLM-ML-RF`\n\n**Requirement:** Mandatory\n\nRandom Forest produced a model score of 0.4240 and predicted label 0 at a classification threshold of 0.50.\n\n**Evidence:** `ML-RF`\n\n### 6. MODEL\\_AGREEMENT\n\n**Claim ID:** `CLM-MODEL-AGREEMENT`\n\n**Requirement:** Mandatory\n\nThe models disagree. Positive model votes: 1; negative model votes: 2. The model score range is 0.5045. Agreement or disagreement does not establish clinical safety or causality.\n\n**Evidence:** `AGREEMENT-001`, `ML-LR`, `ML-RF`, `ML-GB`\n\n### 7. STATISTICAL\\_EVIDENCE\n\n**Claim ID:** `CLM-PRR`\n\n**Requirement:** Mandatory\n\nThe outcome-level PRR is 1.0518. This is a reporting disproportionality measure, not an estimate of patient risk.\n\n**Evidence:** `STAT-PRR`\n\n### 8. REGULATORY\\_EVIDENCE\n\n**Claim ID:** `CLM-REGULATORY-STATUS`\n\n**Requirement:** Mandatory\n\nRegulatory retrieval status: KEYWORD\\_EVIDENCE\\_FOUND. Documents examined: 9. Candidate excerpts retrieved: 32. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.\n\n**Evidence:** `REG-STATUS`\n\n### 9. TEMPORAL\\_LIMITATION\n\n**Claim ID:** `CLM-REGULATORY-TEMPORAL`\n\n**Requirement:** Mandatory\n\nThe evaluation cutoff is 2026-03-31. The complete retrieval contains 29 earlier-dated candidate excerpts, 3 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.\n\n**Evidence:** `REG-TEMPORAL`, `REG-STATUS`, `REG-1333357__500000301-0007`, `REG-1333357__500000301-0008`, `REG-1333357__500000301-0009`, `REG-1333357__500000301-0010`, `REG-1333357__500000301-0001`\n\n### 10. REPORTING\\_SUPPORT\n\n**Claim ID:** `CLM-REPORTING-SUPPORT`\n\n**Requirement:** Mandatory\n\nObserved pair reports: 1. Expected pair reports: 0.9508. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.\n\n**Evidence:** `SUPPORT-001`\n\n### 11. RESEARCH\\_LIMITATIONS\n\n**Claim ID:** `CLM-RESEARCH-LIMITATIONS`\n\n**Requirement:** Mandatory\n\nFAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.\n\n**Evidence:** `LIMITATIONS-001`\n\n### 12. REVIEW\\_ASSESSMENT\n\n**Claim ID:** `CLM-REVIEW-ROUTING`\n\n**Requirement:** Mandatory\n\nThe deterministic review route is EXTENDED\\_REVIEW. Review reasons: LOW\\_REPORTING\\_SUPPORT, MODEL\\_DISAGREEMENT, ROR\\_INTERVAL\\_INCLUDES\\_NULL, POST\\_PERIOD\\_REGULATORY\\_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.\n\n**Evidence:** `REVIEW-001`\n\n### 13. STATISTICAL\\_EVIDENCE\n\n**Claim ID:** `CLM-ROR`\n\n**Requirement:** Mandatory\n\nThe outcome-level ROR is 1.0519, with confidence limits of 0.1476 and 7.4951. The confidence interval includes the null value of 1.\n\n**Evidence:** `STAT-ROR`\n\n### 14. REPORTING\\_SUPPORT\n\n**Claim ID:** `CLM-REPORTING-UNIVERSE`\n\n**Requirement:** Optional\n\nThe analysis universe contains 369,049 reports. Drug report count: 381. Outcome report count: 921.\n\n**Evidence:** `SUPPORT-001`\n\n### 15. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-001`\n\n**Requirement:** Optional\n\nIC ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C\\_Outcome\\_Level. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-001`\n\n### 16. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-002`\n\n**Requirement:** Optional\n\nPRR ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C\\_Outcome\\_Level. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-002`\n\n### 17. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-003`\n\n**Requirement:** Optional\n\nROR ranked this drug-outcome pair 99 out of 103 evaluated reference controls using strategy C\\_Outcome\\_Level. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-003`\n\n### 18. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-004`\n\n**Requirement:** Optional\n\nGradient Boosting ranked this drug-outcome pair 70 out of 103 evaluated reference controls using strategy ML\\_Existing. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-004`\n\n### 19. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-005`\n\n**Requirement:** Optional\n\nLogistic Regression ranked this drug-outcome pair 65 out of 103 evaluated reference controls using strategy ML\\_Existing. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-005`\n\n### 20. RANKING\\_EVIDENCE\n\n**Claim ID:** `CLM-RANK-006`\n\n**Requirement:** Optional\n\nRandom Forest ranked this drug-outcome pair 69 out of 103 evaluated reference controls using strategy ML\\_Existing. This is a relative research ranking, not a clinical severity ranking.\n\n**Evidence:** `RANK-006`\n\n### 21. DRUG\\_IDENTITY\n\n**Claim ID:** `CLM-DRUG-IDENTITY`\n\n**Requirement:** Optional\n\nControlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.\n\n**Evidence:** `REG-IDENTITY`\n\n### 22. REGULATORY\\_EXCERPT\n\n**Claim ID:** `CLM-REG-1333357__500000301-0007`\n\n**Requirement:** Optional\n\nCandidate label passage REG-1333357\\_\\_500000301-0007 contains the matched keyword 'hepatotoxicity' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON\\_OR\\_BEFORE\\_CUTOFF. Clinical relevance has not been manually assessed.\n\n**Evidence:** `REG-1333357__500000301-0007`\n\n### 23. REGULATORY\\_EXCERPT\n\n**Claim ID:** `CLM-REG-1333357__500000301-0008`\n\n**Requirement:** Optional\n\nCandidate label passage REG-1333357\\_\\_500000301-0008 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON\\_OR\\_BEFORE\\_CUTOFF. Clinical relevance has not been manually assessed.\n\n**Evidence:** `REG-1333357__500000301-0008`\n\n### 24. REGULATORY\\_EXCERPT\n\n**Claim ID:** `CLM-REG-1333357__500000301-0009`\n\n**Requirement:** Optional\n\nCandidate label passage REG-1333357\\_\\_500000301-0009 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON\\_OR\\_BEFORE\\_CUTOFF. Clinical relevance has not been manually assessed.\n\n**Evidence:** `REG-1333357__500000301-0009`\n\n### 25. REGULATORY\\_EXCERPT\n\n**Claim ID:** `CLM-REG-1333357__500000301-0010`\n\n**Requirement:** Optional\n\nCandidate label passage REG-1333357\\_\\_500000301-0010 contains the matched keyword 'veno-occlusive disease' in the warnings section. Label effective date: 20250108. Administration route: ORAL. Temporal status: ON\\_OR\\_BEFORE\\_CUTOFF. Clinical relevance has not been manually assessed.\n\n**Evidence:** `REG-1333357__500000301-0010`\n\n### 26. REGULATORY\\_EXCERPT\n\n**Claim ID:** `CLM-REG-1333357__500000301-0001`\n\n**Requirement:** Optional\n\nCandidate label passage REG-1333357\\_\\_500000301-0001 contains the matched keyword 'veno-occlusive disease' in the adverse\\_reactions section. Label effective date: 20240627. Administration route: INTRAVENOUS. Temporal status: ON\\_OR\\_BEFORE\\_CUTOFF. Clinical relevance has not been manually assessed.\n\n**Evidence:** `REG-1333357__500000301-0001`\n\n## Investigation actions\n\n### 1. COMPARE\\_EVIDENCE\n\n**Action ID:** `ACT-COMPARE-METHODS`\n\n**Requirement:** Mandatory\n\nCompare machine learning predictions with reporting disproportionality measures and relative rankings.\n\n**Evidence:** `ML-LR`, `ML-RF`, `ML-GB`, `STAT-ROR`, `STAT-PRR`, `STAT-IC`\n\n### 2. HUMAN\\_EXPERT\\_REVIEW\n\n**Action ID:** `ACT-HUMAN-REVIEW`\n\n**Requirement:** Mandatory\n\nObtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.\n\n**Evidence:** `REVIEW-001`, `LIMITATIONS-001`\n\n### 3. REVIEW\\_LOW\\_SUPPORT\n\n**Action ID:** `ACT-LOW-SUPPORT`\n\n**Requirement:** Mandatory\n\nInvestigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.\n\n**Evidence:** `SUPPORT-001`\n\n### 4. REVIEW\\_MODEL\\_DISAGREEMENT\n\n**Action ID:** `ACT-MODEL-DISAGREEMENT`\n\n**Requirement:** Mandatory\n\nInvestigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.\n\n**Evidence:** `AGREEMENT-001`, `ML-LR`, `ML-RF`, `ML-GB`\n\n### 5. REVIEW\\_REGULATORY\\_EXCERPTS\n\n**Action ID:** `ACT-REGULATORY-REVIEW`\n\n**Requirement:** Mandatory\n\nReview candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.\n\n**Evidence:** `REG-STATUS`, `REG-IDENTITY`\n\n### 6. REVIEW\\_STATISTICAL\\_UNCERTAINTY\n\n**Action ID:** `ACT-STATISTICAL-UNCERTAINTY`\n\n**Requirement:** Mandatory\n\nReview statistical uncertainty and the availability of disproportionality evidence. Avoid interpreting uncertain estimates as confirmed signals.\n\n**Evidence:** `STAT-ROR`, `STAT-PRR`, `STAT-IC`\n\n### 7. REVIEW\\_TEMPORAL\\_LIMITATION\n\n**Action ID:** `ACT-TEMPORAL-REVIEW`\n\n**Requirement:** Mandatory\n\nSeparate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.\n\n**Evidence:** `REG-TEMPORAL`, `REVIEW-001`\n\n### 8. REVIEW\\_SOURCE\\_REPORTS\n\n**Action ID:** `ACT-REVIEW-FAERS`\n\n**Requirement:** Optional\n\nReview the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.\n\n**Evidence:** `REVIEW-001`, `SUPPORT-001`\n\n## Evidence source register\n\n### AGREEMENT-001\n\n**Evidence type:** MODEL\\_AGREEMENT\n\n**Evidence values:**\n\n{\"interpretation\": \"Model agreement does not establish clinical safety or causality.\", \"maximum\\_model\\_score\": 0.6014605100930588, \"minimum\\_model\\_score\": 0.09699697984904837, \"models\\_disagree\": true, \"negative\\_model\\_votes\": 2, \"positive\\_model\\_votes\": 1, \"score\\_range\": 0.5044635302440104}\n\n### LIMITATIONS-001\n\n**Evidence type:** RESEARCH\\_LIMITATIONS\n\n**Evidence values:**\n\n{\"causality\\_established\": false, \"clinical\\_relevance\\_validated\": false, \"human\\_review\\_required\": true, \"internal\\_limitations\": \\[\"FAERS spontaneous reports do not establish causality.\", \"Model scores are not patient-level risk probabilities.\", \"Negative predictions do not establish drug safety.\", \"Low reporting support requires cautious interpretation.\", \"Rankings are relative to 103 evaluated reference controls.\", \"Human pharmacovigilance review is required.\"\\], \"regulatory\\_limitations\": \\[\"Keyword matches are candidate evidence, not clinical conclusions.\", \"Missing evidence does not establish drug safety.\", \"Ingredient identity matching does not establish formulation or route equivalence.\", \"Label effective dates do not independently establish historical availability.\", \"Post-period evidence must not be used to revise historical model performance.\", \"Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.\", \"The snapshot is not refreshed during an investigation.\", \"Human pharmacovigilance review is mandatory.\"\\]}\n\n### ML-GB\n\n**Evidence type:** MACHINE\\_LEARNING\n\n**Source:** results/round2/tables/classification\\_control\\_predictions.csv\n\n**Evidence values:**\n\n{\"classification\\_threshold\": 0.5, \"method\": \"Gradient Boosting\", \"model\\_score\": 0.6014605100930588, \"predicted\\_label\": 1, \"source\": \"results/round2/tables/classification\\_control\\_predictions.csv\"}\n\n### ML-LR\n\n**Evidence type:** MACHINE\\_LEARNING\n\n**Source:** results/round2/tables/classification\\_control\\_predictions.csv\n\n**Evidence values:**\n\n{\"classification\\_threshold\": 0.5, \"method\": \"Logistic Regression\", \"model\\_score\": 0.09699697984904837, \"predicted\\_label\": 0, \"source\": \"results/round2/tables/classification\\_control\\_predictions.csv\"}\n\n### ML-RF\n\n**Evidence type:** MACHINE\\_LEARNING\n\n**Source:** results/round2/tables/classification\\_control\\_predictions.csv\n\n**Evidence values:**\n\n{\"classification\\_threshold\": 0.5, \"method\": \"Random Forest\", \"model\\_score\": 0.424, \"predicted\\_label\": 0, \"source\": \"results/round2/tables/classification\\_control\\_predictions.csv\"}\n\n### RANK-001\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"IC\", \"rank\": 99, \"ranking\\_population\": 103, \"score\": 0.07274832180929701, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"C\\_Outcome\\_Level\"}\n\n### RANK-002\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"PRR\", \"rank\": 99, \"ranking\\_population\": 103, \"score\": 1.0517745064475634, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"C\\_Outcome\\_Level\"}\n\n### RANK-003\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"ROR\", \"rank\": 99, \"ranking\\_population\": 103, \"score\": 1.0519107551487414, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"C\\_Outcome\\_Level\"}\n\n### RANK-004\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"Gradient Boosting\", \"rank\": 70, \"ranking\\_population\": 103, \"score\": 0.6014605100930588, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"ML\\_Existing\"}\n\n### RANK-005\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"Logistic Regression\", \"rank\": 65, \"ranking\\_population\": 103, \"score\": 0.0969969798490483, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"ML\\_Existing\"}\n\n### RANK-006\n\n**Evidence type:** RANKING\\_EVIDENCE\n\n**Source:** results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\n\n**Evidence values:**\n\n{\"method\": \"Random Forest\", \"rank\": 69, \"ranking\\_population\": 103, \"score\": 0.424, \"source\": \"results/round2/tables/final\\_aligned\\_ranked\\_controls.csv\", \"strategy\": \"ML\\_Existing\"}\n\n### REG-1333357__500000301-0001\n\n**Evidence type:** REGULATORY\\_EXCERPT\n\n**Source:** openFDA Drug Label API\n\n**document\\_id:** 06883ac0-4b2a-4f26-89bf-512d37b9ba7f\n\n**set\\_id:** 06883ac0-4b2a-4f26-89bf-512d37b9ba7f\n\n**effective\\_time:** 20240627\n\n**temporal\\_status:** ON\\_OR\\_BEFORE\\_CUTOFF\n\n**section:** adverse\\_reactions\n\n**matched\\_keyword:** veno-occlusive disease\n\n**routes:** \\['INTRAVENOUS'\\]\n\n**source\\_url:** https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\n\n**daily\\_med\\_url:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f\n\n**Retrieved candidate passage:**\n\nRSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression \\[see Warnings and Precautions (5.1) \\] Seizures \\[see Warnings and Precautions (5.2) \\] Hepatic Veno-Occlusive Disease (HVOD) \\[see Warnings and Precautions (5.3) \\] Embryo-fetal Toxicity \\[see Warnings and Precautions (5.4) \\] Cardiac Tamponade \\[see Warnings and Precautions (5.5) \\] Bronchopulmonary Dysplasia \\[see Warnings and Precautions (\n\nCandidate passage only. Clinical relevance requires human assessment.\n\n### REG-1333357__500000301-0007\n\n**Evidence type:** REGULATORY\\_EXCERPT\n\n**Source:** openFDA Drug Label API\n\n**document\\_id:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n**set\\_id:** 2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**effective\\_time:** 20250108\n\n**temporal\\_status:** ON\\_OR\\_BEFORE\\_CUTOFF\n\n**section:** warnings\n\n**matched\\_keyword:** hepatotoxicity\n\n**routes:** \\['ORAL'\\]\n\n**source\\_url:** https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\n\n**daily\\_med\\_url:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**Retrieved candidate passage:**\n\nand Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has \n\nCandidate passage only. Clinical relevance requires human assessment.\n\n### REG-1333357__500000301-0008\n\n**Evidence type:** REGULATORY\\_EXCERPT\n\n**Source:** openFDA Drug Label API\n\n**document\\_id:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n**set\\_id:** 2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**effective\\_time:** 20250108\n\n**temporal\\_status:** ON\\_OR\\_BEFORE\\_CUTOFF\n\n**section:** warnings\n\n**matched\\_keyword:** veno-occlusive disease\n\n**routes:** \\['ORAL'\\]\n\n**source\\_url:** https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\n\n**daily\\_med\\_url:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**Retrieved candidate passage:**\n\ng failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors\n\nCandidate passage only. Clinical relevance requires human assessment.\n\n### REG-1333357__500000301-0009\n\n**Evidence type:** REGULATORY\\_EXCERPT\n\n**Source:** openFDA Drug Label API\n\n**document\\_id:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n**set\\_id:** 2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**effective\\_time:** 20250108\n\n**temporal\\_status:** ON\\_OR\\_BEFORE\\_CUTOFF\n\n**section:** warnings\n\n**matched\\_keyword:** veno-occlusive disease\n\n**routes:** \\['ORAL'\\]\n\n**source\\_url:** https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\n\n**daily\\_med\\_url:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**Retrieved candidate passage:**\n\n has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with \n\nCandidate passage only. Clinical relevance requires human assessment.\n\n### REG-1333357__500000301-0010\n\n**Evidence type:** REGULATORY\\_EXCERPT\n\n**Source:** openFDA Drug Label API\n\n**document\\_id:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n**set\\_id:** 2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**effective\\_time:** 20250108\n\n**temporal\\_status:** ON\\_OR\\_BEFORE\\_CUTOFF\n\n**section:** warnings\n\n**matched\\_keyword:** veno-occlusive disease\n\n**routes:** \\['ORAL'\\]\n\n**source\\_url:** https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\n\n**daily\\_med\\_url:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c\n\n**Retrieved candidate passage:**\n\nt relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for &gt;24 hours after the last dose of busul\n\nCandidate passage only. Clinical relevance requires human assessment.\n\n### REG-IDENTITY\n\n**Evidence type:** DRUG\\_IDENTITY\n\n**Evidence values:**\n\n{\"alias\\_document\\_count\": 0, \"identity\\_policy\\_version\": 2, \"interpretation\": \"Controlled ingredient matching does not establish clinical interchangeability.\", \"retrieval\\_status\": \"KEYWORD\\_EVIDENCE\\_FOUND\"}\n\n### REG-STATUS\n\n**Evidence type:** REGULATORY\\_STATUS\n\n**Source:** openFDA Drug Label API\n\n**Evidence values:**\n\n{\"candidate\\_evidence\\_available\": true, \"candidate\\_excerpt\\_count\": 32, \"documents\\_examined\": 9, \"identity\\_policy\\_version\": 2, \"interpretation\": \"Candidate label passages were retrieved. Clinical relevance requires human assessment.\", \"label\\_available\": true, \"retrieval\\_mode\": \"VALIDATED\\_OFFLINE\\_SNAPSHOT\", \"retrieval\\_status\": \"KEYWORD\\_EVIDENCE\\_FOUND\", \"retrieval\\_version\": 2, \"retrieved\\_at\": \"2026-11-26T07:04:52.710321+00:00\", \"source\": \"openFDA Drug Label API\", \"source\\_url\": \"https://api.fda.gov/drug/label.json?search=openfda.generic\\_name%3A%22BUSULFAN%22+OR+openfda.substance\\_name%3A%22BUSULFAN%22&amp;limit=10\"}\n\n### REG-TEMPORAL\n\n**Evidence type:** TEMPORAL\\_LIMITATION\n\n**Evidence values:**\n\n{\"earlier\\_dated\\_excerpt\\_count\": 29, \"interpretation\": \"Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation.\", \"post\\_period\\_excerpt\\_count\": 3, \"temporal\\_cutoff\": \"2026-03-31\", \"unknown\\_date\\_excerpt\\_count\": 0}\n\n### REVIEW-001\n\n**Evidence type:** REVIEW\\_ASSESSMENT\n\n**Evidence values:**\n\n{\"internal\\_review\\_reasons\": \\[\"LOW\\_REPORTING\\_SUPPORT\", \"MODEL\\_DISAGREEMENT\", \"ROR\\_INTERVAL\\_INCLUDES\\_NULL\"\\], \"internal\\_review\\_type\": \"EXTENDED\\_REVIEW\", \"investigation\\_actions\": \\[\"Review the underlying FAERS reports.\", \"Compare ML and statistical evidence.\", \"Obtain human pharmacovigilance assessment.\", \"Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.\", \"Investigate conflicting model predictions and reporting features.\", \"Interpret disproportionality cautiously because the ROR interval includes 1.\", \"Review the retrieved candidate label passages in their complete clinical and formulation-specific context.\", \"Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels.\"\\], \"regulatory\\_review\\_reasons\": \\[\"POST\\_PERIOD\\_REGULATORY\\_EVIDENCE\"\\], \"review\\_reasons\": \\[\"LOW\\_REPORTING\\_SUPPORT\", \"MODEL\\_DISAGREEMENT\", \"ROR\\_INTERVAL\\_INCLUDES\\_NULL\", \"POST\\_PERIOD\\_REGULATORY\\_EVIDENCE\"\\], \"review\\_type\": \"EXTENDED\\_REVIEW\"}\n\n### STAT-IC\n\n**Evidence type:** STATISTICAL\\_EVIDENCE\n\n**Source:** results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\n\n**Evidence values:**\n\n{\"aggregation\": \"Outcome-level union of unique reports\", \"ic\": 0.07274832180929701, \"ic\\_definition\": \"Unshrunk log2 observed-to-expected ratio\", \"source\": \"results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\"}\n\n### STAT-PRR\n\n**Evidence type:** STATISTICAL\\_EVIDENCE\n\n**Source:** results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\n\n**Evidence values:**\n\n{\"aggregation\": \"Outcome-level union of unique reports\", \"prr\": 1.0517745064475634, \"source\": \"results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\"}\n\n### STAT-ROR\n\n**Evidence type:** STATISTICAL\\_EVIDENCE\n\n**Source:** results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\n\n**Evidence values:**\n\n{\"aggregation\": \"Outcome-level union of unique reports\", \"ror\": 1.0519107551487414, \"ror\\_ci\\_lower\": 0.14763161942344555, \"ror\\_ci\\_upper\": 7.495116839596683, \"source\": \"results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\"}\n\n### SUPPORT-001\n\n**Evidence type:** REPORTING\\_SUPPORT\n\n**Source:** results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\n\n**Evidence values:**\n\n{\"contingency\\_table\": {\"a\": 1, \"b\": 380, \"c\": 920, \"d\": 367748}, \"drug\\_report\\_count\": 381, \"expected\\_pair\\_count\": 0.9508249582033822, \"low\\_support\\_warning\": true, \"meets\\_minimum\\_support\": false, \"minimum\\_support\\_threshold\": 5, \"observed\\_pair\\_reports\": 1, \"outcome\\_report\\_count\": 921, \"source\": \"results/round2/tables/outcome\\_level\\_scores\\_2026\\_Q1.csv\", \"total\\_reports\": 369049}\n\n## Safety and governance\n\n- Human review required: Yes\n- Causality established: No\n- Clinical relevance validated: No\n- Clinical accuracy established: No\n- LLM-generated report text: No\n\n## Reproducibility\n\n- Report version: 1.0\n- Context SHA-256: `185ff9d39d0c2e1a825bf0a64c5b0c9bc45b48d1888a7ed1203f347ffa8ebfee`\n- Claim registry SHA-256: `d0b05bd3ff4d8d76edbe3e1b28f9180b5fa5d02765c05f28154434b7711ca667`\n- Action registry SHA-256: `0ee9ef001d4d788a9e10a475ee213be26bb51171e4f9d8c1d8ca5f56b90c733d`\n- Selection SHA-256: `755be714ce61ff91bfb9473508b09f7d3be9502888bc6186ac133e1acfdcadb6`\n- Report SHA-256: `f2af3b9a8d1ca4fe572d231870dd540444a15cb2e62006e26b23906279bf0ead`\n\nEnd of investigation report.\n",
+  "verification_passed": true,
+  "human_review_required": true,
+  "causality_established": false,
+  "clinical_relevance_validated": false,
+  "execution_seconds": 0.05856649996712804
+}

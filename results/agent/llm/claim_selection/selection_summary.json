@@ -1,0 +1,52 @@
+{
+  "experiment": "6D.4B",
+  "controls_evaluated": 103,
+  "controls_passed": 103,
+  "total_available_claims": 2415,
+  "total_required_claims": 1368,
+  "total_available_actions": 639,
+  "total_required_actions": 536,
+  "minimum_actions_per_control": 4,
+  "maximum_actions_per_control": 9,
+  "mean_prompt_characters": 13607.893203883496,
+  "invalid_selection_tests": 24,
+  "invalid_selections_rejected": 24,
+  "action_counts": {
+    "ACT-HUMAN-REVIEW": 103,
+    "ACT-REVIEW-FAERS": 103,
+    "ACT-COMPARE-METHODS": 103,
+    "ACT-MODEL-DISAGREEMENT": 69,
+    "ACT-LOW-SUPPORT": 60,
+    "ACT-ADDITIONAL-EVIDENCE": 47,
+    "ACT-REGULATORY-REVIEW": 56,
+    "ACT-TEMPORAL-REVIEW": 45,
+    "ACT-STATISTICAL-UNCERTAINTY": 24,
+    "ACT-VERIFY-IDENTITY": 29
+  },
+  "required_action_counts": {
+    "ACT-ADDITIONAL-EVIDENCE": 47,
+    "ACT-COMPARE-METHODS": 103,
+    "ACT-HUMAN-REVIEW": 103,
+    "ACT-LOW-SUPPORT": 60,
+    "ACT-MODEL-DISAGREEMENT": 69,
+    "ACT-REGULATORY-REVIEW": 56,
+    "ACT-TEMPORAL-REVIEW": 45,
+    "ACT-STATISTICAL-UNCERTAINTY": 24,
+    "ACT-VERIFY-IDENTITY": 29
+  },
+  "api_calls": 0,
+  "llm_calls": 0,
+  "research_data_transmitted": false,
+  "clinical_accuracy_established": false,
+  "checks": {
+    "all_103_controls_evaluated": true,
+    "all_controls_passed": true,
+    "all_invalid_selections_rejected": true,
+    "mandatory_human_action_for_all": true,
+    "all_minimum_selections_valid": true,
+    "all_reordered_selections_valid": true,
+    "original_claim_count_preserved": true,
+    "required_claim_count_preserved": true
+  },
+  "validation_passed": true
+}

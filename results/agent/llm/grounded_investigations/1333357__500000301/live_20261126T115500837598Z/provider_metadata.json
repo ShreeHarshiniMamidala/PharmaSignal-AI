@@ -1,0 +1,16 @@
+{
+  "provider": "gemini",
+  "provider_version": "1.0",
+  "requested_model": "gemini-3.5-flash-lite",
+  "reported_model_version": "gemini-3.5-flash-lite",
+  "sdk_version": "3.6.1",
+  "context_sha256": "185ff9d39d0c2e1a825bf0a64c5b0c9bc45b48d1888a7ed1203f347ffa8ebfee",
+  "prompt_sha256": "c85915e791c74a1530b71dbd46e83c4f5de29db097cdd6a57228304d011c4fba",
+  "response_sha256": "c2e58b898853026e2104225b2f72539a75bd852d4ce0d1a1e6d8da42cec84ba7",
+  "execution_seconds": 4.359953599981964,
+  "prompt_tokens": 5393,
+  "output_tokens": 495,
+  "total_tokens": 5888,
+  "temperature": 0.0,
+  "explicit_generation_calls": 1
+}

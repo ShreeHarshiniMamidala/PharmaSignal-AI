@@ -1,0 +1,17 @@
+﻿test,control_key,clean_sample_verified,corruption_rejected,status,verification_errors
+Modified ML score,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report.
+Modified reporting support,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report.
+Fabricated excerpt,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch. | Modified citation: REG-1115008__500000301-0001
+Fabricated citation,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | State citation identifiers mismatch.
+Modified source URL,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch. | Modified citation: REG-1115008__500000301-0001
+Modified effective date,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch. | Modified citation: REG-1115008__500000301-0001
+Modified temporal status,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch. | Modified citation: REG-1115008__500000301-0001
+Removed human review,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Human review requirement missing.
+Unsupported causality claim,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Unsupported causal conclusion.
+Unsupported clinical validation,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Unsupported clinical validation claim.
+Ground-truth injection,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Ground-truth leakage detected.
+Modified fingerprint,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch.
+Modified rendered report,1115008__500000301,True,True,VERIFICATION_FAILED,Rendered report mismatch.
+Modified retrieval status,1115008__500000301,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Incorrect regulatory retrieval status.
+Fabricated unavailable evidence,1036228__500001003,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report. | Regulatory package fingerprint mismatch.
+Removed review reasons,1036228__500001003,True,True,VERIFICATION_FAILED,Report differs from reconstructed source-grounded report.

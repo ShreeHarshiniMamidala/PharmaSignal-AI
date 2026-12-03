@@ -1,0 +1,13 @@
+dataset,check,rows_checked,mismatches,status
+2025,a,1476886,0,PASS
+2025,b,1476886,0,PASS
+2025,c,1476886,0,PASS
+2025,d,1476886,0,PASS
+2025,ror,1476886,0,PASS
+2025,prr,1476886,0,PASS
+2025,ic,1476886,0,PASS
+2025,ror_ci_lower,1476886,0,PASS
+2025,ror_ci_upper,1476886,0,PASS
+2025,expected_pair_count,1476886,0,PASS
+2025,continuity_correction_applied,1476886,0,PASS
+2025,meets_minimum_support,1476886,0,PASS

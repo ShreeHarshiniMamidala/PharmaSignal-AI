@@ -1,0 +1,7 @@
+configuration,ml_evidence,statistical_evidence,regulatory_evidence,grounded_claim_registry,llm_selection,independent_publication_gate,human_review_required
+Deterministic baseline,True,True,False,False,False,False,True
+Regulatory-enhanced,True,True,True,False,False,False,True
+Grounded full report,True,True,True,True,False,False,True
+Grounded minimum report,True,True,True,True,False,False,True
+Hardened unified agent,True,True,True,True,False,True,True
+Live Gemini-assisted,True,True,True,True,True,False,True

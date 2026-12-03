@@ -1,0 +1,149 @@
+[
+  {
+    "test": "Exact Busulfan identity",
+    "drug": "Busulfan",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Amlodipine salt mapping",
+    "drug": "Amlodipine",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Caspofungin salt mapping",
+    "drug": "Caspofungin",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Dicyclomine salt mapping",
+    "drug": "Dicyclomine",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Diltiazem HCL mapping",
+    "drug": "Diltiazem",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Ketorolac salt mapping",
+    "drug": "Ketorolac",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Nelfinavir salt mapping",
+    "drug": "Nelfinavir",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Nortriptyline HCL mapping",
+    "drug": "Nortriptyline",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Rizatriptan salt mapping",
+    "drug": "Rizatriptan",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Tamoxifen salt mapping",
+    "drug": "Tamoxifen",
+    "expected_acceptance": true,
+    "actual_acceptance": true,
+    "passed": true
+  },
+  {
+    "test": "Reject amlodipine combination",
+    "drug": "Amlodipine",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Reject ketorolac combination",
+    "drug": "Ketorolac",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Reject unrelated ingredient",
+    "drug": "Busulfan",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Reject brand-only match",
+    "drug": "Busulfan",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Reject missing substance metadata",
+    "drug": "Busulfan",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Reject missing generic metadata",
+    "drug": "Busulfan",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Hold fluticasone propionate",
+    "drug": "Fluticasone",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Hold fluticasone furoate",
+    "drug": "Fluticasone",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Hold clindamycin formulation",
+    "drug": "Clindamycin",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Hold valproate formulation",
+    "drug": "Valproate",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  },
+  {
+    "test": "Hold sodium phosphate identity",
+    "drug": "Sodium Phosphate, Monobasic",
+    "expected_acceptance": false,
+    "actual_acceptance": false,
+    "passed": true
+  }
+]

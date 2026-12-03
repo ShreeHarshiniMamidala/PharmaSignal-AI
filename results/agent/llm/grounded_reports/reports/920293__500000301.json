@@ -1,0 +1,833 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "920293__500000301",
+  "drug": "Nitrofurantoin",
+  "outcome": "Acute Liver Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "a3df1be74a9e261446ffb607e30d93b53f488e64985f100f1eb038dc38b163eb",
+  "registry_sha256": "de924af844fb22e04f28a9b5b97597ba020dd1e9677dc20a076d4c2855426567",
+  "action_registry_sha256": "886a8fad727f989e0d53bd1bd74e3178076d44780f5ff62e8a3213e0cdeda802",
+  "selection_sha256": "6b2f99a55da3c70cce5e87abbf620fb5045eefe46c93b4841d1268587a1d53b9",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "920293__500000301",
+    "registry_sha256": "de924af844fb22e04f28a9b5b97597ba020dd1e9677dc20a076d4c2855426567",
+    "action_registry_sha256": "886a8fad727f989e0d53bd1bd74e3178076d44780f5ff62e8a3213e0cdeda802",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-920293__500000301-0004",
+      "CLM-REG-920293__500000301-0005",
+      "CLM-REG-920293__500000301-0001",
+      "CLM-REG-920293__500000301-0002",
+      "CLM-REG-920293__500000301-0003"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 4.8390. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.9126 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.1618 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.3320 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 1; negative model votes: 2. The model score range is 0.7508. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 28.8943. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 2. Candidate excerpts retrieved: 6. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 6 earlier-dated candidate excerpts, 0 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-920293__500000301-0004",
+        "REG-920293__500000301-0005",
+        "REG-920293__500000301-0001",
+        "REG-920293__500000301-0002",
+        "REG-920293__500000301-0003"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 9. Expected pair reports: 0.3144. Minimum support threshold: 5. Reporting support meets the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: MODEL_DISAGREEMENT. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 31.0401, with confidence limits of 15.7081 and 61.3369. The confidence interval does not include the null value of 1. This does not establish causality.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 126. Outcome report count: 921.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 12 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 12 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 14 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 26 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 40 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 95 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-920293__500000301-0004",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-920293__500000301-0004 contains the matched keyword 'liver injury' in the warnings section. Label effective date: 20250901. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-920293__500000301-0004"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-920293__500000301-0005",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-920293__500000301-0005 contains the matched keyword 'hepatotoxicity' in the warnings section. Label effective date: 20250901. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-920293__500000301-0005"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-920293__500000301-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-920293__500000301-0001 contains the matched keyword 'hepatotoxicity' in the adverse_reactions section. Label effective date: 20240329. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-920293__500000301-0001"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-920293__500000301-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-920293__500000301-0002 contains the matched keyword 'hepatic dysfunction' in the contraindications section. Label effective date: 20240329. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-920293__500000301-0002"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-920293__500000301-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-920293__500000301-0003 contains the matched keyword 'hepatic dysfunction' in the contraindications section. Label effective date: 20240329. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-920293__500000301-0003"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 5
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 1,
+        "negative_model_votes": 2,
+        "models_disagree": true,
+        "minimum_model_score": 0.1617939784007603,
+        "maximum_model_score": 0.9125799114655796,
+        "score_range": 0.7507859330648193,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.9125799114655796,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.1617939784007603,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.332,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 4.839040587245015,
+        "rank": 12,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 28.894345238095234,
+        "rank": 12,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 31.040064102564102,
+        "rank": 14,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.9125799114655796,
+        "rank": 26,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.1617939784007603,
+        "rank": 40,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.332,
+        "rank": 95,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-920293__500000301-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-920293__500000301-0001",
+        "document_id": "14c9efac-c0b1-7afe-e063-6294a90a39e4",
+        "set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+        "effective_time": "20240329",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "ally significant adverse reactions are discussed in more detail in other sections of the labeling: Hypersensitivity Reactions [see Warnings and Precautions (5.1)] Pulmonary Reactions [see Warnings and Precautions (5.2)] Hepatotoxicity [see Warnings and Precautions (5.3)] Neuropathy [see Warnings and Precautions (5.4)] Hemolytic anemia [see Warnings and Precautions (5.5)] Clostridioides difficile -associated Diarrhea [see Warnings and Precautions (5.6",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04af8b73-7e15-7da8-e063-6294a90af284",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-920293__500000301-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-920293__500000301-0002",
+        "document_id": "14c9efac-c0b1-7afe-e063-6294a90a39e4",
+        "set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+        "effective_time": "20240329",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "contraindications",
+        "matched_keyword": "hepatic dysfunction",
+        "excerpt": "4 CONTRAINDICATIONS Nitrofurantoin is contraindicated in: patients with known hypersensitivity to nitrofurantoin [see Warnings and Precautions (5.1)]. patients with a previous history of cholestatic jaundice/hepatic dysfunction associated with nitrofurantoin [see Warnings and Precautions (5.3)]. patients who have anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04af8b73-7e15-7da8-e063-6294a90af284",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-920293__500000301-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-920293__500000301-0003",
+        "document_id": "14c9efac-c0b1-7afe-e063-6294a90a39e4",
+        "set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+        "effective_time": "20240329",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "contraindications",
+        "matched_keyword": "hepatic dysfunction",
+        "excerpt": "ture erythrocyte enzyme systems (glutathione instability) [see Warnings and Precautions (5.5) and Use in Specific Populations (8.1 and 8.4)]. Known hypersensitivity to nitrofurantoin. (4) History of cholestatic jaundice/hepatic dysfunction associated with nitrofurantoin. (4) Patients who have anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine). (4) ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04af8b73-7e15-7da8-e063-6294a90af284",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-920293__500000301-0004": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-920293__500000301-0004",
+        "document_id": "0819be0b-03e9-426e-a4b9-624c32958f94",
+        "set_id": "0819be0b-03e9-426e-a4b9-624c32958f94",
+        "effective_time": "20250901",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "warnings",
+        "matched_keyword": "liver injury",
+        "excerpt": "d hepatic necrosis, occur rarely. Fatalities have been reported. The onset of chronic active hepatitis may be insidious, and patients should be monitored periodically for changes in biochemical tests that would indicate liver injury. If hepatitis occurs, the drug should be withdrawn immediately and appropriate measures should be taken. Neuropathy: Peripheral neuropathy, which may become severe or irreversible, has occurred. Fatalities have been rep",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0819be0b-03e9-426e-a4b9-624c32958f94",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-920293__500000301-0005": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-920293__500000301-0005",
+        "document_id": "0819be0b-03e9-426e-a4b9-624c32958f94",
+        "set_id": "0819be0b-03e9-426e-a4b9-624c32958f94",
+        "effective_time": "20250901",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "warnings",
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "ONTHS OR LONGER. CLOSE MONITORING OF THE PULMONARY CONDITION OF PATIENTS RECEIVING LONG-TERM THERAPY IS WARRANTED AND REQUIRES THAT THE BENEFITS OF THERAPY BE WEIGHED AGAINST POTENTIAL RISKS (SEE RESPIRATORY REACTIONS). Hepatotoxicity: Hepatic reactions, including hepatitis, cholestatic jaundice, chronic active hepatitis, and hepatic necrosis, occur rarely. Fatalities have been reported. The onset of chronic active hepatitis may be insidious, and pat",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0819be0b-03e9-426e-a4b9-624c32958f94",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NITROFURANTOIN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Nitrofurantoin",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 0,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:18:06.004760+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NITROFURANTOIN%22+OR+openfda.substance_name%3A%22NITROFURANTOIN%22&limit=10",
+        "documents_examined": 2,
+        "candidate_excerpt_count": 6,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 6,
+        "post_period_excerpt_count": 0,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "MODEL_DISAGREEMENT"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "MODEL_DISAGREEMENT"
+        ],
+        "regulatory_review_reasons": [],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 4.839040587245015,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 28.894345238095234,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 31.040064102564102,
+        "ror_ci_lower": 15.708087699504492,
+        "ror_ci_upper": 61.3369111455675,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 9,
+        "expected_pair_count": 0.3144460491696225,
+        "total_reports": 369049,
+        "drug_report_count": 126,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": true,
+        "low_support_warning": false,
+        "contingency_table": {
+          "a": 9,
+          "b": 117,
+          "c": 912,
+          "d": 368011
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 13,
+    "required_claims_selected": 13,
+    "available_actions": 5,
+    "selected_actions": 5,
+    "required_actions": 4,
+    "required_actions_selected": 4,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "1c4d08172eda08772c9e2af2d0154e5bae5183c9a1a50686d8e44867cd9b073b"
+}

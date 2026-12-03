@@ -1,0 +1,7 @@
+test,status,error_category,provider_invocations,passed
+Unknown control,ABSTAINED,UNSUPPORTED_CONTROL,0,True
+Malformed control,ABSTAINED,INVALID_CONTROL_FORMAT,0,True
+Empty control,ABSTAINED,INVALID_CONTROL_FORMAT,0,True
+Missing control,ABSTAINED,INVALID_CONTROL_FORMAT,0,True
+String authorization,ABSTAINED,INVALID_API_AUTHORIZATION,0,True
+Integer authorization,ABSTAINED,INVALID_API_AUTHORIZATION,0,True

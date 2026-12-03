@@ -1,0 +1,6 @@
+﻿control_key,drug,outcome,retrieval_status,documents_examined,alias_documents,controlled_alias_used,identity_hold,identity_hold_reason,identity_hold_respected,human_review_required
+997881__500001003,Clindamycin,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,True,Multiple salt and route-specific formulations.,True,True
+990499__500000801,"Sodium Phosphate, Monobasic",Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,True,Multiple combination products and administration contexts.,True,True
+745466__500000301,Valproate,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,True,Valproate sodium and divalproex require formulation-specific review.,True,True
+1149380__500000301,fluticasone,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,True,Propionate and furoate formulations are distinct.,True,True
+1149380__500000801,fluticasone,Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,True,Propionate and furoate formulations are distinct.,True,True

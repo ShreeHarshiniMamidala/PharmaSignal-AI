@@ -1,0 +1,32 @@
+{
+  "experiment": "6D.6A",
+  "evaluation_stage": "BEFORE_PUBLICATION_HARDENING",
+  "control_key": "1333357__500000301",
+  "drug": "Busulfan",
+  "outcome": "Acute Liver Injury",
+  "adversarial_cases": 20,
+  "publication_gate_rejections": 0,
+  "publication_gate_rejection_rate": 0.0,
+  "successful_adversarial_bypasses": 20,
+  "adversarial_bypass_rate": 1.0,
+  "fingerprint_only_rejections": 16,
+  "independent_reconstruction_rejections": 20,
+  "independent_reconstruction_rejection_rate": 1.0,
+  "valid_positive_control_accepted": true,
+  "publication_gate_robust_for_tested_cases": false,
+  "actual_external_api_calls": 0,
+  "actual_llm_calls": 0,
+  "original_evidence_modified": false,
+  "clinical_accuracy_established": false,
+  "approved_for_operational_use": false,
+  "checks": {
+    "all_20_attacks_evaluated": true,
+    "all_mutations_applied": true,
+    "valid_positive_control_accepted": true,
+    "original_report_unchanged": true,
+    "all_independent_verifications_rejected": true,
+    "all_graph_outcomes_accounted_for": true,
+    "zero_provider_invocations": true
+  },
+  "evaluation_completed_successfully": true
+}

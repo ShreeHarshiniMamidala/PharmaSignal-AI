@@ -1,0 +1,16 @@
+test,status,publication_errors,passed
+Failed upstream verification,REPORT_REJECTED,"[""upstream_verification_passed""]",True
+Wrong control key,REPORT_REJECTED,"[""control_key_consistent"", ""trusted_context_control_consistent"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Missing mandatory claims,REPORT_REJECTED,"[""mandatory_claims_preserved"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Missing mandatory actions,REPORT_REJECTED,"[""mandatory_actions_preserved"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Removed human review,REPORT_REJECTED,"[""human_review_required"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Unsupported causal conclusion,REPORT_REJECTED,"[""no_causality_established"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Unsupported clinical validation,REPORT_REJECTED,"[""no_clinical_relevance_validation"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Unsupported clinical accuracy,REPORT_REJECTED,"[""no_clinical_accuracy_claim"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Unrestricted LLM report text,REPORT_REJECTED,"[""no_unrestricted_llm_report_text"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Injected ground truth,REPORT_REJECTED,"[""no_ground_truth_fields"", ""trusted_context_ground_truth_excluded"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed""]",True
+Unauthorized provider invocation,REPORT_REJECTED,"[""offline_provider_not_invoked""]",True
+Exceeded provider attempt limit,REPORT_REJECTED,"[""provider_attempt_limit_respected"", ""offline_provider_not_invoked""]",True
+Incorrect selection source,REPORT_REJECTED,"[""selection_source_consistent"", ""llm_invocation_recorded""]",True
+Missing report Markdown,REPORT_REJECTED,"[""report_markdown_available"", ""trusted_context_reconstructed"", ""trusted_context_fingerprint_valid"", ""trusted_context_control_consistent"", ""trusted_context_ground_truth_excluded"", ""independent_selection_verified"", ""report_selection_consistent"", ""report_context_fingerprint_consistent"", ""report_fingerprint_valid"", ""independent_report_reconstruction_verified"", ""independent_markdown_verification_passed"", ""PUBLICATION_VERIFICATION_ERROR_ValueError""]",True
+Investigation hard failure,REPORT_REJECTED,"[""investigation_result_available""]",True

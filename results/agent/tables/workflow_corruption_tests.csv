@@ -1,0 +1,7 @@
+test,corruption_rejected,verification_errors
+Modified model score,True,Evidence mismatch. | Rendered report mismatch.
+Modified report count,True,Evidence mismatch. | Rendered report mismatch.
+Unsupported causal claim,True,Unsupported causal conclusion.
+Human review removed,True,Human review requirement missing.
+Ground-truth leakage,True,Ground-truth leakage detected.
+Fabricated external evidence status,True,Unsupported external evidence claim.

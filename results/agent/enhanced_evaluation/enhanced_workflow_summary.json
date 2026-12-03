@@ -1,0 +1,69 @@
+{
+  "total_controls": 103,
+  "controls_passed": 103,
+  "baseline_verified_reports": 103,
+  "enhanced_verified_reports": 103,
+  "regulatory_status_counts": {
+    "KEYWORD_EVIDENCE_FOUND": 56,
+    "NO_KEYWORD_MATCH": 26,
+    "IDENTITY_NOT_VERIFIED": 19,
+    "NO_LABEL_FOUND": 2
+  },
+  "baseline_review_counts": {
+    "EXTENDED_REVIEW": 85,
+    "STANDARD_REVIEW": 18
+  },
+  "enhanced_review_counts": {
+    "EXTENDED_REVIEW": 99,
+    "STANDARD_REVIEW": 4
+  },
+  "newly_escalated_controls": 14,
+  "downgraded_controls": 0,
+  "baseline_extended_review_percent": 82.52427184466019,
+  "enhanced_extended_review_percent": 96.11650485436893,
+  "candidate_excerpts": 2255,
+  "displayed_citations": 252,
+  "verified_displayed_citations": 252,
+  "citation_verification_percent": 100.0,
+  "abstention_tests": 3,
+  "abstention_tests_passed": 3,
+  "corruption_tests": 16,
+  "corruption_tests_rejected": 16,
+  "baseline_mean_execution_seconds": 0.024141149517392865,
+  "baseline_median_execution_seconds": 0.023469200008548796,
+  "enhanced_mean_execution_seconds": 0.029930933977667135,
+  "enhanced_median_execution_seconds": 0.025235800072550774,
+  "failed_control_checks": 0,
+  "external_api_calls_by_design": 0,
+  "llm_calls_by_design": 0,
+  "models_retrained": false,
+  "clinical_accuracy_established": false,
+  "validation_checks": {
+    "All 103 controls evaluated": true,
+    "All control checks passed": true,
+    "Baseline routing reproduced": true,
+    "Regulatory status counts reproduced": true,
+    "All internal evidence preserved": true,
+    "All regulatory evidence preserved": true,
+    "All displayed citations verified": true,
+    "Candidate excerpts reproduced": true,
+    "Earlier-dated excerpts reproduced": true,
+    "Post-period excerpts reproduced": true,
+    "No extended reviews downgraded": true,
+    "All unsupported requests rejected": true,
+    "All deliberate corruptions rejected": true,
+    "No ground-truth leakage": true,
+    "Mandatory human review": true,
+    "No causal conclusions": true
+  },
+  "validation_passed": true,
+  "limitations": [
+    "Verification measures consistency with stored evidence, not clinical correctness.",
+    "Corruption tests cover selected deliberate mutations only.",
+    "Timing uses warmed local workflows and excludes initial store loading.",
+    "The same verifier and source store are reused during report validation.",
+    "Extended review routing is a conservative policy, not a validated clinical risk classification.",
+    "No independent clinical relevance assessment was performed.",
+    "API and LLM call counts reflect the offline workflow design, not instrumented network monitoring."
+  ]
+}

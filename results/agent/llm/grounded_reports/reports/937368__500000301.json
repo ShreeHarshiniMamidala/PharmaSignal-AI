@@ -1,0 +1,831 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "937368__500000301",
+  "drug": "infliximab",
+  "outcome": "Acute Liver Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "3f2e284163a638a0b4e0febfc784b90fa592a17f71b00c5ccc982c019be67139",
+  "registry_sha256": "fe0f8480cd93ace0f2b29472803b59bdd4442f7a825f90a321315cc27328acfb",
+  "action_registry_sha256": "c4ee12068b65784b07b0e4ecf6cbd35b554322858f6b8dacb8ac0a53c07eecfc",
+  "selection_sha256": "4803d26bd5906647991b711facbb0eaa95d8ab8d498918a6f0b215cd5189c52a",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "937368__500000301",
+    "registry_sha256": "fe0f8480cd93ace0f2b29472803b59bdd4442f7a825f90a321315cc27328acfb",
+    "action_registry_sha256": "c4ee12068b65784b07b0e4ecf6cbd35b554322858f6b8dacb8ac0a53c07eecfc",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-937368__500000301-0001",
+      "CLM-REG-937368__500000301-0002",
+      "CLM-REG-937368__500000301-0003",
+      "CLM-REG-937368__500000301-0004",
+      "CLM-REG-937368__500000301-0005"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 3.1212. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.9915 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.9788 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.8220 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models agree on the predicted label. Positive model votes: 3; negative model votes: 0. The model score range is 0.1695. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 9.2188. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 3. Candidate excerpts retrieved: 12. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 8 earlier-dated candidate excerpts, 4 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-937368__500000301-0001",
+        "REG-937368__500000301-0002",
+        "REG-937368__500000301-0003",
+        "REG-937368__500000301-0004",
+        "REG-937368__500000301-0005"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 58. Expected pair reports: 6.6658. Minimum support threshold: 5. Reporting support meets the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 9.4012, with confidence limits of 7.1865 and 12.2985. The confidence interval does not include the null value of 1. This does not establish causality.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 2,671. Outcome report count: 921.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 43 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 42 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 42 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 2 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 2 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 6 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-937368__500000301-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-937368__500000301-0001 contains the matched keyword 'liver injury' in the adverse_reactions section. Label effective date: 20250603. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-937368__500000301-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-937368__500000301-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-937368__500000301-0002 contains the matched keyword 'hepatotoxicity' in the adverse_reactions section. Label effective date: 20250603. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-937368__500000301-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-937368__500000301-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-937368__500000301-0003 contains the matched keyword 'liver failure' in the adverse_reactions section. Label effective date: 20250603. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-937368__500000301-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-937368__500000301-0004",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-937368__500000301-0004 contains the matched keyword 'liver failure' in the adverse_reactions section. Label effective date: 20250603. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-937368__500000301-0004"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-937368__500000301-0005",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-937368__500000301-0005 contains the matched keyword 'liver injury' in the adverse_reactions section. Label effective date: 20260211. Administration route: INTRAVENOUS. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-937368__500000301-0005"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 5
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 3,
+        "negative_model_votes": 0,
+        "models_disagree": false,
+        "minimum_model_score": 0.822,
+        "maximum_model_score": 0.9914982878553975,
+        "score_range": 0.16949828785539756,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.9914982878553975,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.9787931740761668,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.822,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 3.1212122437950813,
+        "rank": 43,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 9.218764004437169,
+        "rank": 42,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 9.401193515442664,
+        "rank": 42,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.9914982878553976,
+        "rank": 2,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.9787931740761668,
+        "rank": 2,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.822,
+        "rank": 6,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-937368__500000301-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-937368__500000301-0001",
+        "document_id": "36afec96-dd29-9328-e063-6294a90af8e4",
+        "set_id": "a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "effective_time": "20250603",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver injury",
+        "excerpt": "g/kg REMICADE treatment groups, versus placebo. REMICADE has not been studied in patients with mild heart failure (NYHA Class I/II) [see Contraindications (4) and Warnings and Precautions (5.5) ] . Hepatotoxicity Severe liver injury, including acute liver failure and autoimmune hepatitis, has been reported in patients receiving REMICADE [see Warnings and Precautions (5.4) ] . Reactivation of hepatitis B virus has occurred in patients receiving TNF ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-937368__500000301-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-937368__500000301-0002",
+        "document_id": "36afec96-dd29-9328-e063-6294a90af8e4",
+        "set_id": "a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "effective_time": "20250603",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "h the 10 mg/kg and 5 mg/kg REMICADE treatment groups, versus placebo. REMICADE has not been studied in patients with mild heart failure (NYHA Class I/II) [see Contraindications (4) and Warnings and Precautions (5.5) ] . Hepatotoxicity Severe liver injury, including acute liver failure and autoimmune hepatitis, has been reported in patients receiving REMICADE [see Warnings and Precautions (5.4) ] . Reactivation of hepatitis B virus has occurred in pat",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-937368__500000301-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-937368__500000301-0003",
+        "document_id": "36afec96-dd29-9328-e063-6294a90af8e4",
+        "set_id": "a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "effective_time": "20250603",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver failure",
+        "excerpt": ", versus placebo. REMICADE has not been studied in patients with mild heart failure (NYHA Class I/II) [see Contraindications (4) and Warnings and Precautions (5.5) ] . Hepatotoxicity Severe liver injury, including acute liver failure and autoimmune hepatitis, has been reported in patients receiving REMICADE [see Warnings and Precautions (5.4) ] . Reactivation of hepatitis B virus has occurred in patients receiving TNF blockers, including REMICADE, w",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-937368__500000301-0004": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-937368__500000301-0004",
+        "document_id": "36afec96-dd29-9328-e063-6294a90af8e4",
+        "set_id": "a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "effective_time": "20250603",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver failure",
+        "excerpt": "c inflammatory demyelinating polyneuropathy, and multifocal motor neuropathy) transverse myelitis, and neuropathies (additional neurologic reactions have also been observed) [see Warnings and Precautions (5.9) ] . Acute liver failure, jaundice, hepatitis, and cholestasis [see Warnings and Precautions (5.4) ] . Serious infections [see Warnings and Precautions (5.1) ] and vaccine breakthrough infection including bovine tuberculosis (disseminated BCG i",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-937368__500000301-0005": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-937368__500000301-0005",
+        "document_id": "3bfeaa57-8d95-4bc9-8bb5-274271688470",
+        "set_id": "b05c174f-832c-4321-b34f-2c4ad3742269",
+        "effective_time": "20260211",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "liver injury",
+        "excerpt": " Infliximab treatment groups, versus placebo. Infliximab has not been studied in patients with mild heart failure (NYHA Class I/II) [see Contraindications (4) and Warnings and Precautions (5.5) ] . Hepatotoxicity Severe liver injury, including acute liver failure and autoimmune hepatitis, has been reported in patients receiving Infliximab [see Warnings and Precautions (5.4) ] . Reactivation of hepatitis B virus has occurred in patients receiving TN",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b05c174f-832c-4321-b34f-2c4ad3742269",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "INFLIXIMAB",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "infliximab",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 0,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:19:15.989587+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22INFLIXIMAB%22+OR+openfda.substance_name%3A%22INFLIXIMAB%22&limit=10",
+        "documents_examined": 3,
+        "candidate_excerpt_count": 12,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 8,
+        "post_period_excerpt_count": 4,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "STANDARD_REVIEW",
+        "internal_review_reasons": [],
+        "regulatory_review_reasons": [
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 3.1212122437950813,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 9.218764004437169,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 9.401193515442664,
+        "ror_ci_lower": 7.186456253005629,
+        "ror_ci_upper": 12.298473183891788,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 58,
+        "expected_pair_count": 6.665757121683028,
+        "total_reports": 369049,
+        "drug_report_count": 2671,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": true,
+        "low_support_warning": false,
+        "contingency_table": {
+          "a": 58,
+          "b": 2613,
+          "c": 863,
+          "d": 365515
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 13,
+    "required_claims_selected": 13,
+    "available_actions": 5,
+    "selected_actions": 5,
+    "required_actions": 4,
+    "required_actions_selected": 4,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "7648e12bf41fad221bb0bcbe51527a52a6f533b387ce18d818c5dea4be164809"
+}

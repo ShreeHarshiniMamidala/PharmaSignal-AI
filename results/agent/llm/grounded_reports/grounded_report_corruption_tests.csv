@@ -1,0 +1,17 @@
+test,rejected,errors
+Modified observation,True,Report differs from independently reconstructed evidence report.
+Modified numerical claim,True,Report differs from independently reconstructed evidence report.
+Modified investigation action,True,Report differs from independently reconstructed evidence report.
+Fabricated evidence citation,True,Report differs from independently reconstructed evidence report.
+Modified source evidence,True,Report differs from independently reconstructed evidence report.
+Removed citation,True,Report differs from independently reconstructed evidence report.
+Removed mandatory observation,True,Report differs from independently reconstructed evidence report.
+Removed mandatory action,True,Report differs from independently reconstructed evidence report.
+Changed observation order,True,Report differs from independently reconstructed evidence report.
+Changed review route,True,Report differs from independently reconstructed evidence report.
+Removed human review requirement,True,Report differs from independently reconstructed evidence report.
+Unsupported causal conclusion,True,Report differs from independently reconstructed evidence report.
+Unsupported clinical validation,True,Report differs from independently reconstructed evidence report.
+Injected ground truth,True,Ground-truth field detected. | Report differs from independently reconstructed evidence report.
+Corrupted report fingerprint,True,Report fingerprint mismatch. | Report differs from independently reconstructed evidence report.
+Injected Markdown statement,True,Markdown report mismatch.

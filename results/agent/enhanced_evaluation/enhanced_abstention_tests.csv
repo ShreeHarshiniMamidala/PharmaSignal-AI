@@ -1,0 +1,4 @@
+﻿test_input,status,internal_evidence_returned,regulatory_evidence_returned,passed
+INVALID_CONTROL,ABSTAINED,False,False,True
+999999999__999999999,ABSTAINED,False,False,True
+,ABSTAINED,False,False,True

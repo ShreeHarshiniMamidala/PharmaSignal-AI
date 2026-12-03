@@ -1,0 +1,46 @@
+evaluation_group,method,outcome,total_controls,positive_controls,false_negatives,false_positives,false_negative_rate
+2025 Development,Gradient Boosting,Acute Kidney Injury,34,16,5,4,0.3125
+2025 Development,Gradient Boosting,Acute Liver Injury,56,52,2,4,0.038461538461538464
+2025 Development,Gradient Boosting,Acute Myocardial Infarction,29,10,8,5,0.8
+2025 Development,Gradient Boosting,GI Bleed,30,15,4,2,0.26666666666666666
+2025 Development,Logistic Regression,Acute Kidney Injury,34,16,6,2,0.375
+2025 Development,Logistic Regression,Acute Liver Injury,56,52,16,2,0.3076923076923077
+2025 Development,Logistic Regression,Acute Myocardial Infarction,29,10,6,5,0.6
+2025 Development,Logistic Regression,GI Bleed,30,15,6,3,0.4
+2025 Development,Random Forest,Acute Kidney Injury,34,16,4,3,0.25
+2025 Development,Random Forest,Acute Liver Injury,56,52,0,4,0.0
+2025 Development,Random Forest,Acute Myocardial Infarction,29,10,8,7,0.8
+2025 Development,Random Forest,GI Bleed,30,15,4,3,0.26666666666666666
+2026 Q1 Full,Gradient Boosting,Acute Kidney Injury,22,12,2,5,0.16666666666666666
+2026 Q1 Full,Gradient Boosting,Acute Liver Injury,45,42,5,3,0.11904761904761904
+2026 Q1 Full,Gradient Boosting,Acute Myocardial Infarction,19,8,3,4,0.375
+2026 Q1 Full,Gradient Boosting,GI Bleed,17,13,0,3,0.0
+2026 Q1 Full,Logistic Regression,Acute Kidney Injury,22,12,6,1,0.5
+2026 Q1 Full,Logistic Regression,Acute Liver Injury,45,42,36,0,0.8571428571428571
+2026 Q1 Full,Logistic Regression,Acute Myocardial Infarction,19,8,7,0,0.875
+2026 Q1 Full,Logistic Regression,GI Bleed,17,13,11,0,0.8461538461538461
+2026 Q1 Full,Random Forest,Acute Kidney Injury,22,12,4,2,0.3333333333333333
+2026 Q1 Full,Random Forest,Acute Liver Injury,45,42,26,0,0.6190476190476191
+2026 Q1 Full,Random Forest,Acute Myocardial Infarction,19,8,3,3,0.375
+2026 Q1 Full,Random Forest,GI Bleed,17,13,0,4,0.0
+2026 Q1 Seen,Gradient Boosting,Acute Kidney Injury,17,12,2,3,0.16666666666666666
+2026 Q1 Seen,Gradient Boosting,Acute Liver Injury,40,38,4,2,0.10526315789473684
+2026 Q1 Seen,Gradient Boosting,Acute Myocardial Infarction,13,7,3,3,0.42857142857142855
+2026 Q1 Seen,Gradient Boosting,GI Bleed,17,13,0,3,0.0
+2026 Q1 Seen,Logistic Regression,Acute Kidney Injury,17,12,6,1,0.5
+2026 Q1 Seen,Logistic Regression,Acute Liver Injury,40,38,32,0,0.8421052631578947
+2026 Q1 Seen,Logistic Regression,Acute Myocardial Infarction,13,7,6,0,0.8571428571428571
+2026 Q1 Seen,Logistic Regression,GI Bleed,17,13,11,0,0.8461538461538461
+2026 Q1 Seen,Random Forest,Acute Kidney Injury,17,12,4,2,0.3333333333333333
+2026 Q1 Seen,Random Forest,Acute Liver Injury,40,38,23,0,0.6052631578947368
+2026 Q1 Seen,Random Forest,Acute Myocardial Infarction,13,7,3,3,0.42857142857142855
+2026 Q1 Seen,Random Forest,GI Bleed,17,13,0,4,0.0
+2026 Q1 Unseen,Gradient Boosting,Acute Kidney Injury,5,0,0,2,
+2026 Q1 Unseen,Gradient Boosting,Acute Liver Injury,5,4,1,1,0.25
+2026 Q1 Unseen,Gradient Boosting,Acute Myocardial Infarction,6,1,0,1,0.0
+2026 Q1 Unseen,Logistic Regression,Acute Kidney Injury,5,0,0,0,
+2026 Q1 Unseen,Logistic Regression,Acute Liver Injury,5,4,4,0,1.0
+2026 Q1 Unseen,Logistic Regression,Acute Myocardial Infarction,6,1,1,0,1.0
+2026 Q1 Unseen,Random Forest,Acute Kidney Injury,5,0,0,0,
+2026 Q1 Unseen,Random Forest,Acute Liver Injury,5,4,3,0,0.75
+2026 Q1 Unseen,Random Forest,Acute Myocardial Infarction,6,1,0,0,0.0

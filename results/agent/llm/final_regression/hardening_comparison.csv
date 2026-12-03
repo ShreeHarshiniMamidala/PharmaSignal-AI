@@ -1,0 +1,2 @@
+"Baseline_Controls_Passed","Hardened_Controls_Passed","Baseline_Publication_Checks","Hardened_Publication_Checks","Baseline_Mean_Latency_ms","Hardened_Mean_Latency_ms","Additional_Latency_ms","Latency_Change_Percent","Validation_Passed"
+"103","103","19","29","78.7965","201.445","122.6485","155.65","True"

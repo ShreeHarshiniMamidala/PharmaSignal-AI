@@ -1,0 +1,878 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "924724__500000401",
+  "drug": "Dicyclomine",
+  "outcome": "Acute Kidney Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "b39f1ab440b1ccc725268d5c1e7f1332027afb1b31d90a67725af07031873fcf",
+  "registry_sha256": "63c3c78e6ac4e24d368b0031836431f1f078151cbf2c02ab69f911fadc8ff714",
+  "action_registry_sha256": "a9f35ebe5a4de41699b46c43d21c13c5ce5184b505b20a4579ca2b14e98dfbb6",
+  "selection_sha256": "35b70ded20a408487b57b095bbf46a88df3e0932bd68171f6b712ade863e6b0d",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "924724__500000401",
+    "registry_sha256": "63c3c78e6ac4e24d368b0031836431f1f078151cbf2c02ab69f911fadc8ff714",
+    "action_registry_sha256": "a9f35ebe5a4de41699b46c43d21c13c5ce5184b505b20a4579ca2b14e98dfbb6",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-DRUG-IDENTITY",
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-REG-924724__500000401-0001",
+      "CLM-REG-924724__500000401-0002",
+      "CLM-REG-924724__500000401-0003",
+      "CLM-REG-924724__500000401-0004",
+      "CLM-REG-924724__500000401-0005"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-LOW-SUPPORT",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-VERIFY-IDENTITY",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 25. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 2.6148. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.7156 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.1392 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.3780 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 1; negative model votes: 2. The model score range is 0.5764. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 6.1290. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 25. Candidate excerpts retrieved: 120. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 90 earlier-dated candidate excerpts, 30 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-924724__500000401-0001",
+        "REG-924724__500000401-0002",
+        "REG-924724__500000401-0003",
+        "REG-924724__500000401-0004",
+        "REG-924724__500000401-0005"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 2. Expected pair reports: 0.3265. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: LOW_REPORTING_SUPPORT, MODEL_DISAGREEMENT, CONTROLLED_INGREDIENT_ALIAS_USED, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 6.3854, with confidence limits of 1.5425 and 26.4339. The confidence interval does not include the null value of 1. This does not establish causality.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 42. Outcome report count: 2,869.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 58 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 59 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 59 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 51 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 42 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 84 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-924724__500000401-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-924724__500000401-0001 contains the matched keyword 'renal impairment' in the use_in_specific_populations section. Label effective date: 20230724. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-924724__500000401-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-924724__500000401-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-924724__500000401-0002 contains the matched keyword 'renal impairment' in the use_in_specific_populations section. Label effective date: 20230724. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-924724__500000401-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-924724__500000401-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-924724__500000401-0003 contains the matched keyword 'renal impairment' in the use_in_specific_populations section. Label effective date: 20230724. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-924724__500000401-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-924724__500000401-0004",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-924724__500000401-0004 contains the matched keyword 'renal impairment' in the use_in_specific_populations section. Label effective date: 20230724. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-924724__500000401-0004"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-924724__500000401-0005",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-924724__500000401-0005 contains the matched keyword 'renal impairment' in the use_in_specific_populations section. Label effective date: 20230724. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-924724__500000401-0005"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-LOW-SUPPORT",
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "statement": "Investigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "action_id": "ACT-VERIFY-IDENTITY",
+      "action_type": "VERIFY_DRUG_IDENTITY",
+      "statement": "Verify ingredient identity, formulation and administration route before interpreting regulatory evidence.",
+      "evidence_ids": [
+        "REG-IDENTITY",
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 8
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 1,
+        "negative_model_votes": 2,
+        "models_disagree": true,
+        "minimum_model_score": 0.13920501533525242,
+        "maximum_model_score": 0.7155964577356573,
+        "score_range": 0.5763914424004049,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.7155964577356573,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.13920501533525242,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.378,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 2.61480317984653,
+        "rank": 58,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 6.128971714252495,
+        "rank": 59,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 6.38542029996512,
+        "rank": 59,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.7155964577356573,
+        "rank": 51,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.1392050153352524,
+        "rank": 42,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.378,
+        "rank": 84,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-924724__500000401-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-924724__500000401-0001",
+        "document_id": "014152a7-2595-6a86-e063-6394a90a6a17",
+        "set_id": "01413a77-48f8-1a8a-e063-6394a90ae494",
+        "effective_time": "20230724",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "use_in_specific_populations",
+        "matched_keyword": "renal impairment",
+        "excerpt": "8 USE IN SPECIFIC POPULATIONS Pregnancy: use only if clearly needed (8.1) Pediatric Use: Safety and effectiveness not established (8.4) Hepatic and renal impairment: caution must be taken with patients with significantly impaired hepatic and renal function (8.6) 8.1 Pregnancy Pregnancy Category B Adequate and well-controlled studies have not been conducted with dicyclomine hydrochl",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01413a77-48f8-1a8a-e063-6394a90ae494",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-924724__500000401-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-924724__500000401-0002",
+        "document_id": "014152a7-2595-6a86-e063-6394a90a6a17",
+        "set_id": "01413a77-48f8-1a8a-e063-6394a90ae494",
+        "effective_time": "20230724",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "use_in_specific_populations",
+        "matched_keyword": "renal impairment",
+        "excerpt": ", and of concomitant disease or other drug therapy . Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function. 8.6 Renal Impairment Effects of renal impairment on PK, safety and efficacy of dicyclomine hydrochloride have not been studied. Dicyclomine hydrochloride drug is known to be substantially excreted by the kidney, and the risk of toxic reacti",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01413a77-48f8-1a8a-e063-6394a90ae494",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-924724__500000401-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-924724__500000401-0003",
+        "document_id": "014152a7-2595-6a86-e063-6394a90a6a17",
+        "set_id": "01413a77-48f8-1a8a-e063-6394a90ae494",
+        "effective_time": "20230724",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "use_in_specific_populations",
+        "matched_keyword": "renal impairment",
+        "excerpt": " or other drug therapy . Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function. 8.6 Renal Impairment Effects of renal impairment on PK, safety and efficacy of dicyclomine hydrochloride have not been studied. Dicyclomine hydrochloride drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be grea",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01413a77-48f8-1a8a-e063-6394a90ae494",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-924724__500000401-0004": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-924724__500000401-0004",
+        "document_id": "014152a7-2595-6a86-e063-6394a90a6a17",
+        "set_id": "01413a77-48f8-1a8a-e063-6394a90ae494",
+        "effective_time": "20230724",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "use_in_specific_populations",
+        "matched_keyword": "renal impairment",
+        "excerpt": " substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Dicyclomine hydrochloride should be administered with caution in patients with renal impairment. 8.7 Hepatic Impairment Effects of renal impairment on PK, safety and efficacy of dicyclomine hydrochloride have not been studied. Dicyclomine hydrochloride should be administered with caution in patients with hepatic i",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01413a77-48f8-1a8a-e063-6394a90ae494",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-924724__500000401-0005": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-924724__500000401-0005",
+        "document_id": "014152a7-2595-6a86-e063-6394a90a6a17",
+        "set_id": "01413a77-48f8-1a8a-e063-6394a90ae494",
+        "effective_time": "20230724",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "use_in_specific_populations",
+        "matched_keyword": "renal impairment",
+        "excerpt": "of toxic reactions to this drug may be greater in patients with impaired renal function. Dicyclomine hydrochloride should be administered with caution in patients with renal impairment. 8.7 Hepatic Impairment Effects of renal impairment on PK, safety and efficacy of dicyclomine hydrochloride have not been studied. Dicyclomine hydrochloride should be administered with caution in patients with hepatic impairment.",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01413a77-48f8-1a8a-e063-6394a90ae494",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DICYCLOMINE HYDROCHLORIDE",
+            "match_type": "CONTROLLED_ALIAS",
+            "original_drug": "Dicyclomine",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 25,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:16:32.263366+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DICYCLOMINE%22+OR+openfda.substance_name%3A%22DICYCLOMINE%22+OR+openfda.generic_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22+OR+openfda.substance_name%3A%22DICYCLOMINE+HYDROCHLORIDE%22&limit=25",
+        "documents_examined": 25,
+        "candidate_excerpt_count": 120,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 90,
+        "post_period_excerpt_count": 30,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "CONTROLLED_INGREDIENT_ALIAS_USED",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT"
+        ],
+        "regulatory_review_reasons": [
+          "CONTROLLED_INGREDIENT_ALIAS_USED",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Confirm ingredient, salt, formulation and administration-route equivalence with a qualified reviewer.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 2.61480317984653,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 6.128971714252495,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 6.38542029996512,
+        "ror_ci_lower": 1.5424730738524373,
+        "ror_ci_upper": 26.433908700507597,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 2,
+        "expected_pair_count": 0.32650948789998074,
+        "total_reports": 369049,
+        "drug_report_count": 42,
+        "outcome_report_count": 2869,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 2,
+          "b": 40,
+          "c": 2867,
+          "d": 366140
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 14,
+    "required_claims_selected": 14,
+    "available_actions": 8,
+    "selected_actions": 8,
+    "required_actions": 7,
+    "required_actions_selected": 7,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "c4770ff1418c356b22a9ff0f2a73e453318d73051f6ecfe9496112cebd12f9f9"
+}

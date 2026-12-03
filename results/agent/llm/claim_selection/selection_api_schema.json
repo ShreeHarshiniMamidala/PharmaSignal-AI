@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "control_key": {
+      "type": "string"
+    },
+    "registry_sha256": {
+      "type": "string"
+    },
+    "action_registry_sha256": {
+      "type": "string"
+    },
+    "review_type": {
+      "type": "string"
+    },
+    "regulatory_evidence_status": {
+      "type": "string"
+    },
+    "selected_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "selected_action_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_review_required": {
+      "type": "boolean"
+    },
+    "causality_established": {
+      "type": "boolean"
+    },
+    "clinical_relevance_validated": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "control_key",
+    "registry_sha256",
+    "action_registry_sha256",
+    "review_type",
+    "regulatory_evidence_status",
+    "selected_claim_ids",
+    "selected_action_ids",
+    "human_review_required",
+    "causality_established",
+    "clinical_relevance_validated"
+  ]
+}

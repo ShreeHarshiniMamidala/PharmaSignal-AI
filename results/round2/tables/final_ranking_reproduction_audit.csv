@@ -1,0 +1,9 @@
+comparison_population,metric,rows_checked,mismatches,status
+Available_Controls,evaluated_controls,48,0,PASS
+Available_Controls,coverage,48,0,PASS
+Available_Controls,auroc,48,0,PASS
+Available_Controls,average_precision,48,0,PASS
+Common_All_Strategies,evaluated_controls,48,0,PASS
+Common_All_Strategies,coverage,48,0,PASS
+Common_All_Strategies,auroc,48,0,PASS
+Common_All_Strategies,average_precision,48,0,PASS

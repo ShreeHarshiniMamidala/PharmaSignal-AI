@@ -1,0 +1,44 @@
+{
+  "experiment": "6D.3A",
+  "context_version": "1.0",
+  "total_controls": 103,
+  "controls_passed": 103,
+  "failed_controls": 0,
+  "regulatory_status_counts": {
+    "NO_KEYWORD_MATCH": 26,
+    "KEYWORD_EVIDENCE_FOUND": 56,
+    "IDENTITY_NOT_VERIFIED": 19,
+    "NO_LABEL_FOUND": 2
+  },
+  "review_counts": {
+    "EXTENDED_REVIEW": 99,
+    "STANDARD_REVIEW": 4
+  },
+  "total_evidence_items": 2209,
+  "total_regulatory_excerpts": 252,
+  "mean_evidence_items": 21.446601941747574,
+  "mean_context_characters": 11359.932038834952,
+  "median_context_characters": 10813,
+  "maximum_context_characters": 16686,
+  "mean_prompt_characters": 14387.271844660194,
+  "ground_truth_detector_tests": 4,
+  "ground_truth_detector_tests_passed": 4,
+  "api_calls": 0,
+  "llm_calls": 0,
+  "research_data_transmitted": false,
+  "semantic_grounding_validated": false,
+  "clinical_accuracy_established": false,
+  "validation_checks": {
+    "All 103 controls evaluated": true,
+    "All control validations passed": true,
+    "Regulatory status counts reproduced": true,
+    "Enhanced routing reproduced": true,
+    "All 252 displayed excerpts preserved": true,
+    "All context fingerprints unique": true,
+    "Fingerprint corruption rejected": true,
+    "Unsupported control rejected": true,
+    "Ground-truth detector tests passed": true,
+    "No ground-truth fields detected": true
+  },
+  "validation_passed": true
+}

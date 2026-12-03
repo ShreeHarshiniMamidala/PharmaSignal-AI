@@ -1,0 +1,308 @@
+{
+  "control_key": "1333357__500000301",
+  "valid_request": true,
+  "error": "",
+  "evidence": {
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "evaluation_period": "2026 Q1",
+    "model_evidence": [
+      {
+        "method": "Logistic Regression",
+        "model_score": 0.09699697984904837,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      },
+      {
+        "method": "Random Forest",
+        "model_score": 0.424,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      },
+      {
+        "method": "Gradient Boosting",
+        "model_score": 0.6014605100930588,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    ],
+    "statistical_evidence": {
+      "ror": 1.0519107551487414,
+      "prr": 1.0517745064475634,
+      "ic": 0.07274832180929701,
+      "ror_ci_lower": 0.14763161942344555,
+      "ror_ci_upper": 7.495116839596683,
+      "aggregation": "Outcome-level union of unique reports",
+      "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+      "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    },
+    "reporting_support": {
+      "observed_pair_reports": 1,
+      "expected_pair_count": 0.9508249582033822,
+      "total_reports": 369049,
+      "drug_report_count": 381,
+      "outcome_report_count": 921,
+      "minimum_support_threshold": 5,
+      "meets_minimum_support": false,
+      "low_support_warning": true,
+      "contingency_table": {
+        "a": 1,
+        "b": 380,
+        "c": 920,
+        "d": 367748
+      },
+      "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    },
+    "ranking_evidence": [
+      {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.0969969798490483,
+        "rank": 65,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.424,
+        "rank": 69,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.6014605100930588,
+        "rank": 70,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 1.0519107551487414,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 1.0517745064475634,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 0.07274832180929701,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    ],
+    "model_disagreement": {
+      "positive_model_votes": 1,
+      "negative_model_votes": 2,
+      "models_disagree": true,
+      "minimum_model_score": 0.09699697984904837,
+      "maximum_model_score": 0.6014605100930588,
+      "score_range": 0.5044635302440104,
+      "interpretation": "Model agreement does not establish clinical safety or causality."
+    },
+    "limitations": [
+      "FAERS spontaneous reports do not establish causality.",
+      "Model scores are not patient-level risk probabilities.",
+      "Negative predictions do not establish drug safety.",
+      "Low reporting support requires cautious interpretation.",
+      "Rankings are relative to 103 evaluated reference controls.",
+      "Human pharmacovigilance review is required."
+    ]
+  },
+  "review_type": "EXTENDED_REVIEW",
+  "review_reasons": [
+    "LOW_REPORTING_SUPPORT",
+    "MODEL_DISAGREEMENT",
+    "ROR_INTERVAL_INCLUDES_NULL"
+  ],
+  "investigation_actions": [
+    "Review the underlying FAERS reports.",
+    "Compare ML and statistical evidence.",
+    "Obtain human pharmacovigilance assessment.",
+    "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+    "Investigate conflicting model predictions and reporting features.",
+    "Interpret disproportionality cautiously because the ROR interval includes 1.",
+    "Retrieve relevant official drug-label evidence in a subsequent review stage."
+  ],
+  "report": {
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "evaluation_period": "2026 Q1",
+    "review_type": "EXTENDED_REVIEW",
+    "review_reasons": [
+      "LOW_REPORTING_SUPPORT",
+      "MODEL_DISAGREEMENT",
+      "ROR_INTERVAL_INCLUDES_NULL"
+    ],
+    "investigation_actions": [
+      "Review the underlying FAERS reports.",
+      "Compare ML and statistical evidence.",
+      "Obtain human pharmacovigilance assessment.",
+      "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+      "Investigate conflicting model predictions and reporting features.",
+      "Interpret disproportionality cautiously because the ROR interval includes 1.",
+      "Retrieve relevant official drug-label evidence in a subsequent review stage."
+    ],
+    "evidence": {
+      "control_key": "1333357__500000301",
+      "drug": "Busulfan",
+      "outcome": "Acute Liver Injury",
+      "evaluation_period": "2026 Q1",
+      "model_evidence": [
+        {
+          "method": "Logistic Regression",
+          "model_score": 0.09699697984904837,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        },
+        {
+          "method": "Random Forest",
+          "model_score": 0.424,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        },
+        {
+          "method": "Gradient Boosting",
+          "model_score": 0.6014605100930588,
+          "predicted_label": 1,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        }
+      ],
+      "statistical_evidence": {
+        "ror": 1.0519107551487414,
+        "prr": 1.0517745064475634,
+        "ic": 0.07274832180929701,
+        "ror_ci_lower": 0.14763161942344555,
+        "ror_ci_upper": 7.495116839596683,
+        "aggregation": "Outcome-level union of unique reports",
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      },
+      "reporting_support": {
+        "observed_pair_reports": 1,
+        "expected_pair_count": 0.9508249582033822,
+        "total_reports": 369049,
+        "drug_report_count": 381,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 1,
+          "b": 380,
+          "c": 920,
+          "d": 367748
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      },
+      "ranking_evidence": [
+        {
+          "method": "Logistic Regression",
+          "strategy": "ML_Existing",
+          "score": 0.0969969798490483,
+          "rank": 65,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "Random Forest",
+          "strategy": "ML_Existing",
+          "score": 0.424,
+          "rank": 69,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "Gradient Boosting",
+          "strategy": "ML_Existing",
+          "score": 0.6014605100930588,
+          "rank": 70,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "ROR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0519107551487414,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "PRR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0517745064475634,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "IC",
+          "strategy": "C_Outcome_Level",
+          "score": 0.07274832180929701,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      ],
+      "model_disagreement": {
+        "positive_model_votes": 1,
+        "negative_model_votes": 2,
+        "models_disagree": true,
+        "minimum_model_score": 0.09699697984904837,
+        "maximum_model_score": 0.6014605100930588,
+        "score_range": 0.5044635302440104,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      },
+      "limitations": [
+        "FAERS spontaneous reports do not establish causality.",
+        "Model scores are not patient-level risk probabilities.",
+        "Negative predictions do not establish drug safety.",
+        "Low reporting support requires cautious interpretation.",
+        "Rankings are relative to 103 evaluated reference controls.",
+        "Human pharmacovigilance review is required."
+      ]
+    },
+    "sources": [
+      "results/round2/tables/classification_control_predictions.csv",
+      "results/round2/tables/final_aligned_ranked_controls.csv",
+      "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    ],
+    "external_evidence_status": "NOT_RETRIEVED",
+    "generation_method": "DETERMINISTIC_BASELINE",
+    "human_review_required": true,
+    "causality_established": false
+  },
+  "report_markdown": "# PharmaSignal AI - Safety Review\n\n**Drug:** Busulfan\n**Outcome:** Acute Liver Injury\n**Period:** 2026 Q1\n**Control:** 1333357__500000301\n**Review type:** EXTENDED_REVIEW\n\n## Machine Learning Evidence\n\n| Model | Score | Prediction |\n|---|---:|---|\n| Logistic Regression | 0.0970 | Negative |\n| Random Forest | 0.4240 | Negative |\n| Gradient Boosting | 0.6015 | Positive |\n\n## Statistical Evidence\n\n- ROR: 1.0519\n- PRR: 1.0518\n- IC: 0.0727\n- ROR 95% confidence interval: 0.1476 to 7.4951\n- Aggregation: Outcome-level union of unique reports\n- IC definition: Unshrunk log2 observed-to-expected ratio\n\n## Reporting Support\n\n- Observed reports: 1\n- Expected reports: 0.9508\n- Total reports: 369049\n- Minimum support: 5\n- Low support: True\n\n## Signal Rankings\n\n| Method | Rank | Population |\n|---|---:|---:|\n| Logistic Regression | 65 | 103 |\n| Random Forest | 69 | 103 |\n| Gradient Boosting | 70 | 103 |\n| ROR | 99 | 103 |\n| PRR | 99 | 103 |\n| IC | 99 | 103 |\n\n## Model Agreement\n\n- Positive model votes: 1/3\n- Negative model votes: 2/3\n- Models disagree: True\n\n## Investigation Reasons\n\n- Low Reporting Support\n- Model Disagreement\n- Ror Interval Includes Null\n\n## Recommended Investigation Actions\n\n- Review the underlying FAERS reports.\n- Compare ML and statistical evidence.\n- Obtain human pharmacovigilance assessment.\n- Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.\n- Investigate conflicting model predictions and reporting features.\n- Interpret disproportionality cautiously because the ROR interval includes 1.\n- Retrieve relevant official drug-label evidence in a subsequent review stage.\n\n## External Evidence\n\nOfficial drug-label retrieval has not been performed in this experiment.\n\n## Limitations\n\n- FAERS spontaneous reports do not establish causality.\n- Model scores are not patient-level risk probabilities.\n- Negative predictions do not establish drug safety.\n- Low reporting support requires cautious interpretation.\n- Rankings are relative to 103 evaluated reference controls.\n- Human pharmacovigilance review is required.\n\n## Evidence Sources\n\n- `results/round2/tables/classification_control_predictions.csv`\n- `results/round2/tables/final_aligned_ranked_controls.csv`\n- `results/round2/tables/outcome_level_scores_2026_Q1.csv`\n\n## Final Review Status\n\n**Human review required.**\n\nThis report supports signal investigation. It does not establish or exclude a causal drug-outcome relationship.",
+  "verification_passed": true,
+  "verification_errors": [],
+  "execution_trace": [
+    "validate_request",
+    "retrieve_evidence",
+    "assess_evidence",
+    "extended_review",
+    "generate_report",
+    "verify_report"
+  ],
+  "status": "HUMAN_REVIEW_REQUIRED"
+}

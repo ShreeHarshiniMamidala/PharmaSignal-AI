@@ -1,0 +1,63 @@
+reference_control_key,omop_drug,omop_outcome,groundTruth
+ABACAVIR || ACUTE LIVER INJURY,abacavir,Acute Liver Injury,1
+ACARBOSE || GI BLEED,Acarbose,GI Bleed,0
+ACETAZOLAMIDE || ACUTE LIVER INJURY,Acetazolamide,Acute Liver Injury,1
+ADENOSINE || ACUTE KIDNEY INJURY,Adenosine,Acute Kidney Injury,0
+ADENOSINE || GI BLEED,Adenosine,GI Bleed,0
+BENZONATATE || ACUTE MYOCARDIAL INFARCTION,benzonatate,Acute Myocardial Infarction,0
+BOSENTAN || ACUTE LIVER INJURY,bosentan,Acute Liver Injury,1
+CHLORAMBUCIL || ACUTE KIDNEY INJURY,Chlorambucil,Acute Kidney Injury,0
+CLINDAMYCIN || ACUTE MYOCARDIAL INFARCTION,Clindamycin,Acute Myocardial Infarction,0
+DACARBAZINE || ACUTE KIDNEY INJURY,Dacarbazine,Acute Kidney Injury,0
+DARBEPOETIN ALFA || ACUTE KIDNEY INJURY,darbepoetin alfa,Acute Kidney Injury,0
+DARUNAVIR || ACUTE LIVER INJURY,darunavir,Acute Liver Injury,1
+DICYCLOMINE || GI BLEED,Dicyclomine,GI Bleed,0
+DIDANOSINE || ACUTE LIVER INJURY,Didanosine,Acute Liver Injury,1
+DIFLUNISAL || ACUTE KIDNEY INJURY,Diflunisal,Acute Kidney Injury,1
+DISULFIRAM || ACUTE KIDNEY INJURY,Disulfiram,Acute Kidney Injury,0
+DROPERIDOL || ACUTE MYOCARDIAL INFARCTION,Droperidol,Acute Myocardial Infarction,0
+ELETRIPTAN || ACUTE MYOCARDIAL INFARCTION,eletriptan,Acute Myocardial Infarction,1
+ENTECAVIR || ACUTE KIDNEY INJURY,entecavir,Acute Kidney Injury,0
+ENTECAVIR || ACUTE MYOCARDIAL INFARCTION,entecavir,Acute Myocardial Infarction,0
+ENTECAVIR || GI BLEED,entecavir,GI Bleed,0
+EPOETIN ALFA || GI BLEED,Epoetin Alfa,GI Bleed,0
+ESTRADIOL || ACUTE MYOCARDIAL INFARCTION,Estradiol,Acute Myocardial Infarction,1
+ETODOLAC || ACUTE LIVER INJURY,Etodolac,Acute Liver Injury,1
+ETODOLAC || GI BLEED,Etodolac,GI Bleed,1
+GATIFLOXACIN || ACUTE LIVER INJURY,gatifloxacin,Acute Liver Injury,0
+ITRACONAZOLE || ACUTE LIVER INJURY,Itraconazole,Acute Liver Injury,1
+KETOROLAC || ACUTE KIDNEY INJURY,Ketorolac,Acute Kidney Injury,1
+KETOTIFEN || ACUTE MYOCARDIAL INFARCTION,Ketotifen,Acute Myocardial Infarction,0
+LAMIVUDINE || GI BLEED,Lamivudine,GI Bleed,0
+LITHIUM CITRATE || ACUTE MYOCARDIAL INFARCTION,lithium citrate,Acute Myocardial Infarction,0
+LORATADINE || ACUTE KIDNEY INJURY,Loratadine,Acute Kidney Injury,0
+LORATADINE || ACUTE MYOCARDIAL INFARCTION,Loratadine,Acute Myocardial Infarction,0
+LORATADINE || GI BLEED,Loratadine,GI Bleed,0
+METHIMAZOLE || ACUTE LIVER INJURY,Methimazole,Acute Liver Injury,1
+METHOCARBAMOL || ACUTE KIDNEY INJURY,Methocarbamol,Acute Kidney Injury,0
+METHOCARBAMOL || ACUTE MYOCARDIAL INFARCTION,Methocarbamol,Acute Myocardial Infarction,0
+METHOCARBAMOL || GI BLEED,Methocarbamol,GI Bleed,0
+NEVIRAPINE || ACUTE LIVER INJURY,Nevirapine,Acute Liver Injury,1
+NORTRIPTYLINE || ACUTE KIDNEY INJURY,Nortriptyline,Acute Kidney Injury,0
+NORTRIPTYLINE || ACUTE MYOCARDIAL INFARCTION,Nortriptyline,Acute Myocardial Infarction,1
+ORLISTAT || ACUTE KIDNEY INJURY,orlistat,Acute Kidney Injury,0
+PENICILLIN V || ACUTE KIDNEY INJURY,Penicillin V,Acute Kidney Injury,0
+PENICILLIN V || ACUTE MYOCARDIAL INFARCTION,Penicillin V,Acute Myocardial Infarction,0
+PHENTERMINE || ACUTE KIDNEY INJURY,Phentermine,Acute Kidney Injury,0
+PHENTERMINE || ACUTE LIVER INJURY,Phentermine,Acute Liver Injury,0
+PIOGLITAZONE || GI BLEED,pioglitazone,GI Bleed,0
+PIROXICAM || ACUTE KIDNEY INJURY,Piroxicam,Acute Kidney Injury,1
+PIROXICAM || GI BLEED,Piroxicam,GI Bleed,1
+POSACONAZOLE || ACUTE MYOCARDIAL INFARCTION,posaconazole,Acute Myocardial Infarction,0
+PROCHLORPERAZINE || ACUTE KIDNEY INJURY,Prochlorperazine,Acute Kidney Injury,0
+PROPYLTHIOURACIL || ACUTE LIVER INJURY,Propylthiouracil,Acute Liver Injury,1
+SITAGLIPTIN || ACUTE MYOCARDIAL INFARCTION,sitagliptin,Acute Myocardial Infarction,0
+SITAGLIPTIN || GI BLEED,sitagliptin,GI Bleed,0
+STAVUDINE || ACUTE LIVER INJURY,Stavudine,Acute Liver Injury,1
+STAVUDINE || GI BLEED,Stavudine,GI Bleed,0
+SUCRALFATE || ACUTE MYOCARDIAL INFARCTION,Sucralfate,Acute Myocardial Infarction,0
+SULFASALAZINE || ACUTE MYOCARDIAL INFARCTION,Sulfasalazine,Acute Myocardial Infarction,0
+TELMISARTAN || ACUTE KIDNEY INJURY,telmisartan,Acute Kidney Injury,1
+TENOFOVIR || ACUTE LIVER INJURY,Tenofovir,Acute Liver Injury,1
+THIOGUANINE || ACUTE LIVER INJURY,Thioguanine,Acute Liver Injury,1
+ZIDOVUDINE || ACUTE LIVER INJURY,Zidovudine,Acute Liver Injury,1

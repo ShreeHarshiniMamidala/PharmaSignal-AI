@@ -1,0 +1,6 @@
+test,selection_source,provider_invocations,retry_delays,fallback_used,passed
+Valid Gemini selection,LLM_VERIFIED_SELECTION,1,[],False,True
+Temporary 503 recovery,LLM_VERIFIED_SELECTION,2,[2],False,True
+Persistent 503 fallback,DETERMINISTIC_FALLBACK,3,"[2, 4]",True,True
+Invalid claim selection fallback,DETERMINISTIC_FALLBACK,1,[],True,True
+Permanent authentication error,DETERMINISTIC_FALLBACK,1,[],True,True

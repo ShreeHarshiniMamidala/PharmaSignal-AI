@@ -1,0 +1,104 @@
+control_key,drug,outcome,review_type,report_reproduced,markdown_reproduced,trace_correct,publication_gate_passed,provider_invocations,execution_seconds,passed
+1036228__500001003,Sucralfate,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.9456286000786349,True
+1115008__500000301,Naproxen,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.11385680001694709,True
+1115008__500000401,Naproxen,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.14267759991344064,True
+1115008__500001003,Naproxen,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.11692049994599074,True
+1118084__500000301,celecoxib,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.12021299998741597,True
+1136601__500000401,benzonatate,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.11542169994208962,True
+1136980__500001003,Ketorolac,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.22570329997688532,True
+1140643__500000801,Sumatriptan,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.09330539999064058,True
+1146810__500000301,Piroxicam,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.13525170006323606,True
+1149380__500000301,fluticasone,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.10406090004835278,True
+1149380__500000801,fluticasone,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.10148429998662323,True
+1150345__500000401,meloxicam,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.16991719999350607,True
+1150345__500001003,meloxicam,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.1286878000246361,True
+1154077__500000801,rizatriptan,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.14706879993900657,True
+1156378__500000801,Flurbiprofen,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.12268470006529242,True
+1167322__500000301,Allopurinol,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.12745020003058016,True
+1167322__500000401,Allopurinol,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.1306032999418676,True
+1177480__500000301,Ibuprofen,Acute Liver Injury,STANDARD_REVIEW,True,True,True,True,0,0.11819730000570416,True
+1177480__500000401,Ibuprofen,Acute Kidney Injury,STANDARD_REVIEW,True,True,True,True,0,0.12423089996445924,True
+1177480__500001003,Ibuprofen,GI Bleed,STANDARD_REVIEW,True,True,True,True,0,0.11356399999931455,True
+1178663__500000301,Indomethacin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.12325599999167025,True
+1178663__500000801,Indomethacin,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.12552430003415793,True
+1178663__500001003,Indomethacin,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.15012860007118434,True
+1185922__500000401,Ketoprofen,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.14034280006308109,True
+1185922__500001003,Ketoprofen,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.12821160000748932,True
+1195492__500000401,Etodolac,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.15534709999337792,True
+1301125__500000801,Epoetin Alfa,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.1030848000664264,True
+1304107__500000301,imatinib,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.11283580004237592,True
+1304643__500000801,darbepoetin alfa,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.11313039995729923,True
+1305058__500000301,Methotrexate,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.11084869992919266,True
+1305447__500000301,Methyldopa,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.1186401000013575,True
+1308216__500000301,Lisinopril,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.1997422999702394,True
+1308216__500000401,Lisinopril,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2972461999161169,True
+1311409__500000301,Dacarbazine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.1917881000554189,True
+1311409__500001003,Dacarbazine,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.19706559996120632,True
+1312742__500000401,Olmesartan medoxomil,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.26605810003820807,True
+1314924__500000301,gemcitabine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2041175999911502,True
+1318853__500000301,Nifedipine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.197658900055103,True
+1318853__500000801,Nifedipine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.2565916000166908,True
+1322184__500001003,clopidogrel,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.1977341000456363,True
+1328165__500000301,Diltiazem,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.27572749997489154,True
+1332418__500000801,Amlodipine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.19886400003451854,True
+1333357__500000301,Busulfan,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.22760780004318804,True
+1334456__500000301,Ramipril,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.24513819999992847,True
+1336825__500000301,bortezomib,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.21086260001175106,True
+1351557__500000401,candesartan,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.20867660001385957,True
+1396012__500000801,ferrous gluconate,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.19226100004743785,True
+1436678__500000301,Tamoxifen,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.21445309999398887,True
+1504620__500000801,Methimazole,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.19835750001948327,True
+1580747__500000301,sitagliptin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.17166089999955148,True
+1703653__500001003,Itraconazole,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.2125442000105977,True
+1703687__500000401,Acyclovir,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2456430000020191,True
+1704139__500000301,posaconazole,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.20177779998630285,True
+1704183__500000301,Lamivudine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.15837269998155534,True
+1714277__500000301,voriconazole,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.16577950003556907,True
+1715472__500000801,Nelfinavir,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.1252514999359846,True
+1718054__500000301,Caspofungin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.14104959997348487,True
+1724869__500000801,Didanosine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.09813449997454882,True
+1738135__500000301,efavirenz,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.13388890004716814,True
+1741309__500000301,terbinafine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.11576559999957681,True
+1742253__500000301,Levofloxacin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.14972869993653148,True
+1746940__500000301,Erythromycin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.13707820000126958,True
+1754994__500000301,Fluconazole,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.16544809995684773,True
+1756831__500000401,darunavir,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.12729159998707473,True
+1763204__500000301,Rifampin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.43258289992809296,True
+1763779__500000401,Griseofulvin,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.20575910003390163,True
+1769389__500000801,Nevirapine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.23354779998771846,True
+1781406__500000801,Stavudine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.21116259996779263,True
+1782521__500000301,isoniazid,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.25924309995025396,True
+1797513__500000301,Ciprofloxacin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.21470729995053262,True
+19008009__500000401,Cosyntropin,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2052040999988094,True
+19010482__500000301,Cyclosporine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.29103820002637804,True
+19010482__500000401,Cyclosporine,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.3180198000045493,True
+19028050__500000301,Penicillamine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.42835910001304,True
+19049105__500001003,Potassium Chloride,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.21778379997704178,True
+705103__500000301,lamotrigine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.19718829996418208,True
+715939__500001003,Escitalopram,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.19682910002302378,True
+721724__500000301,Nortriptyline,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.23388849990442395,True
+735850__500000301,Disulfiram,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2633552000625059,True
+739138__500001003,Sertraline,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.20703470008447766,True
+740275__500000301,Carbamazepine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.27725020004436374,True
+741530__500000301,orlistat,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.23346769995987415,True
+745466__500000301,Valproate,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.21447969996370375,True
+755695__500001003,Fluoxetine,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.20609009999316186,True
+795661__500000301,felbamate,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.4257051000604406,True
+797617__500001003,Citalopram,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.19682599999941885,True
+800878__500000301,Clozapine,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.276962700067088,True
+800878__500000401,Clozapine,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.23559900000691414,True
+836715__500000401,Temazepam,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.22198239993304014,True
+836715__500000801,Temazepam,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.21765259990934283,True
+920293__500000301,Nitrofurantoin,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.23554010002408177,True
+924724__500000401,Dicyclomine,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.3366822999669239,True
+924724__500000801,Dicyclomine,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.2341485999058932,True
+937368__500000301,infliximab,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.24919790006242692,True
+937368__500000401,infliximab,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.22907529992517084,True
+974166__500000401,Hydrochlorothiazide,Acute Kidney Injury,STANDARD_REVIEW,True,True,True,True,0,0.23657349997665733,True
+985708__500000401,Ketoconazole,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.2261325999861583,True
+987245__500000301,Lactulose,Acute Liver Injury,EXTENDED_REVIEW,True,True,True,True,0,0.20647610002197325,True
+987245__500000401,Lactulose,Acute Kidney Injury,EXTENDED_REVIEW,True,True,True,True,0,0.22144660004414618,True
+987245__500000801,Lactulose,Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.20916999992914498,True
+987245__500001003,Lactulose,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.21934970002621412,True
+990499__500000801,"Sodium Phosphate, Monobasic",Acute Myocardial Infarction,EXTENDED_REVIEW,True,True,True,True,0,0.20974900003056973,True
+997881__500001003,Clindamycin,GI Bleed,EXTENDED_REVIEW,True,True,True,True,0,0.20593010005541146,True

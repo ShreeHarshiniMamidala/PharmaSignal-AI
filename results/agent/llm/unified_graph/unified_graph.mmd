@@ -1,0 +1,31 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	validate_request(validate_request)
+	determine_mode(determine_mode)
+	offline_investigation(offline_investigation)
+	ai_assisted_investigation(ai_assisted_investigation)
+	publication_gate(publication_gate)
+	publish_report(publish_report)
+	reject_report(reject_report)
+	abstain(abstain)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> validate_request;
+	abstain --> __end__;
+	ai_assisted_investigation --> publication_gate;
+	offline_investigation --> publication_gate;
+	publish_report --> __end__;
+	reject_report --> __end__;
+	validate_request -.-> determine_mode;
+	validate_request -.-> abstain;
+	determine_mode -.-> offline_investigation;
+	determine_mode -.-> ai_assisted_investigation;
+	publication_gate -.-> publish_report;
+	publication_gate -.-> reject_report;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,104 @@
+control_key,drug,outcome,report_reproduced,provider_invocations,execution_seconds,passed
+1036228__500001003,Sucralfate,GI Bleed,True,0,0.05069880001246929,True
+1115008__500000301,Naproxen,Acute Liver Injury,True,0,0.046665300033055246,True
+1115008__500000401,Naproxen,Acute Kidney Injury,True,0,0.05798589996993542,True
+1115008__500001003,Naproxen,GI Bleed,True,0,0.05208539997693151,True
+1118084__500000301,celecoxib,Acute Liver Injury,True,0,0.05561230005696416,True
+1136601__500000401,benzonatate,Acute Kidney Injury,True,0,0.0587392000015825,True
+1136980__500001003,Ketorolac,GI Bleed,True,0,0.09303360001649708,True
+1140643__500000801,Sumatriptan,Acute Myocardial Infarction,True,0,0.04041030001826584,True
+1146810__500000301,Piroxicam,Acute Liver Injury,True,0,0.06559789995662868,True
+1149380__500000301,fluticasone,Acute Liver Injury,True,0,0.047599000041373074,True
+1149380__500000801,fluticasone,Acute Myocardial Infarction,True,0,0.039754799916408956,True
+1150345__500000401,meloxicam,Acute Kidney Injury,True,0,0.07701080001424998,True
+1150345__500001003,meloxicam,GI Bleed,True,0,0.05716510000638664,True
+1154077__500000801,rizatriptan,Acute Myocardial Infarction,True,0,0.06478469993453473,True
+1156378__500000801,Flurbiprofen,Acute Myocardial Infarction,True,0,0.05021879996638745,True
+1167322__500000301,Allopurinol,Acute Liver Injury,True,0,0.0475872999522835,True
+1167322__500000401,Allopurinol,Acute Kidney Injury,True,0,0.06620709993876517,True
+1177480__500000301,Ibuprofen,Acute Liver Injury,True,0,0.05042049998883158,True
+1177480__500000401,Ibuprofen,Acute Kidney Injury,True,0,0.051992999971844256,True
+1177480__500001003,Ibuprofen,GI Bleed,True,0,0.0484324999852106,True
+1178663__500000301,Indomethacin,Acute Liver Injury,True,0,0.06753900006879121,True
+1178663__500000801,Indomethacin,Acute Myocardial Infarction,True,0,0.053879200015217066,True
+1178663__500001003,Indomethacin,GI Bleed,True,0,0.059037899947725236,True
+1185922__500000401,Ketoprofen,Acute Kidney Injury,True,0,0.070487100048922,True
+1185922__500001003,Ketoprofen,GI Bleed,True,0,0.05702559999190271,True
+1195492__500000401,Etodolac,Acute Kidney Injury,True,0,0.06329610000830144,True
+1301125__500000801,Epoetin Alfa,Acute Myocardial Infarction,True,0,0.04438709991518408,True
+1304107__500000301,imatinib,Acute Liver Injury,True,0,0.04168479994405061,True
+1304643__500000801,darbepoetin alfa,Acute Myocardial Infarction,True,0,0.05073909997008741,True
+1305058__500000301,Methotrexate,Acute Liver Injury,True,0,0.04500430007465184,True
+1305447__500000301,Methyldopa,Acute Liver Injury,True,0,0.04892969992943108,True
+1308216__500000301,Lisinopril,Acute Liver Injury,True,0,0.045872800052165985,True
+1308216__500000401,Lisinopril,Acute Kidney Injury,True,0,0.06911310006398708,True
+1311409__500000301,Dacarbazine,Acute Liver Injury,True,0,0.04479810001794249,True
+1311409__500001003,Dacarbazine,GI Bleed,True,0,0.04461690003518015,True
+1312742__500000401,Olmesartan medoxomil,Acute Kidney Injury,True,0,0.06284989998675883,True
+1314924__500000301,gemcitabine,Acute Liver Injury,True,0,0.05467540002427995,True
+1318853__500000301,Nifedipine,Acute Liver Injury,True,0,0.05411310005001724,True
+1318853__500000801,Nifedipine,Acute Myocardial Infarction,True,0,0.060515600023791194,True
+1322184__500001003,clopidogrel,GI Bleed,True,0,0.049656899995170534,True
+1328165__500000301,Diltiazem,Acute Liver Injury,True,0,0.07890169997699559,True
+1332418__500000801,Amlodipine,Acute Myocardial Infarction,True,0,0.04749909997917712,True
+1333357__500000301,Busulfan,Acute Liver Injury,True,0,0.05768059997353703,True
+1334456__500000301,Ramipril,Acute Liver Injury,True,0,0.05925069993827492,True
+1336825__500000301,bortezomib,Acute Liver Injury,True,0,0.055842499947175384,True
+1351557__500000401,candesartan,Acute Kidney Injury,True,0,0.04848140000831336,True
+1396012__500000801,ferrous gluconate,Acute Myocardial Infarction,True,0,0.04530930006876588,True
+1436678__500000301,Tamoxifen,Acute Liver Injury,True,0,0.05676429998129606,True
+1504620__500000801,Methimazole,Acute Myocardial Infarction,True,0,0.05741329991724342,True
+1580747__500000301,sitagliptin,Acute Liver Injury,True,0,0.0515737000387162,True
+1703653__500001003,Itraconazole,GI Bleed,True,0,0.049662299919873476,True
+1703687__500000401,Acyclovir,Acute Kidney Injury,True,0,0.05967190000228584,True
+1704139__500000301,posaconazole,Acute Liver Injury,True,0,0.04876460006926209,True
+1704183__500000301,Lamivudine,Acute Liver Injury,True,0,0.048452100018039346,True
+1714277__500000301,voriconazole,Acute Liver Injury,True,0,0.05724520003423095,True
+1715472__500000801,Nelfinavir,Acute Myocardial Infarction,True,0,0.04434989998117089,True
+1718054__500000301,Caspofungin,Acute Liver Injury,True,0,0.0507482000393793,True
+1724869__500000801,Didanosine,Acute Myocardial Infarction,True,0,0.04624359996523708,True
+1738135__500000301,efavirenz,Acute Liver Injury,True,0,0.054061600007116795,True
+1741309__500000301,terbinafine,Acute Liver Injury,True,0,0.041698899934999645,True
+1742253__500000301,Levofloxacin,Acute Liver Injury,True,0,0.05431109992787242,True
+1746940__500000301,Erythromycin,Acute Liver Injury,True,0,0.05646580003667623,True
+1754994__500000301,Fluconazole,Acute Liver Injury,True,0,0.06856010004412383,True
+1756831__500000401,darunavir,Acute Kidney Injury,True,0,0.053120800061151385,True
+1763204__500000301,Rifampin,Acute Liver Injury,True,0,0.06392660003621131,True
+1763779__500000401,Griseofulvin,Acute Kidney Injury,True,0,0.04535200004465878,True
+1769389__500000801,Nevirapine,Acute Myocardial Infarction,True,0,0.048920600092969835,True
+1781406__500000801,Stavudine,Acute Myocardial Infarction,True,0,0.04302430001553148,True
+1782521__500000301,isoniazid,Acute Liver Injury,True,0,0.05219700001180172,True
+1797513__500000301,Ciprofloxacin,Acute Liver Injury,True,0,0.041574700037017465,True
+19008009__500000401,Cosyntropin,Acute Kidney Injury,True,0,0.06531289999838918,True
+19010482__500000301,Cyclosporine,Acute Liver Injury,True,0,0.0660621999995783,True
+19010482__500000401,Cyclosporine,Acute Kidney Injury,True,0,0.06800149998161942,True
+19028050__500000301,Penicillamine,Acute Liver Injury,True,0,0.0523364000255242,True
+19049105__500001003,Potassium Chloride,GI Bleed,True,0,0.04899209993891418,True
+705103__500000301,lamotrigine,Acute Liver Injury,True,0,0.04839050001464784,True
+715939__500001003,Escitalopram,GI Bleed,True,0,0.040900700027123094,True
+721724__500000301,Nortriptyline,Acute Liver Injury,True,0,0.04634760005865246,True
+735850__500000301,Disulfiram,Acute Liver Injury,True,0,0.06688129995018244,True
+739138__500001003,Sertraline,GI Bleed,True,0,0.04919229994993657,True
+740275__500000301,Carbamazepine,Acute Liver Injury,True,0,0.06390579999424517,True
+741530__500000301,orlistat,Acute Liver Injury,True,0,0.05734470009338111,True
+745466__500000301,Valproate,Acute Liver Injury,True,0,0.05605650006327778,True
+755695__500001003,Fluoxetine,GI Bleed,True,0,0.04749679996166378,True
+795661__500000301,felbamate,Acute Liver Injury,True,0,0.10220480000134557,True
+797617__500001003,Citalopram,GI Bleed,True,0,0.048223599907942116,True
+800878__500000301,Clozapine,Acute Liver Injury,True,0,0.06690800003707409,True
+800878__500000401,Clozapine,Acute Kidney Injury,True,0,0.051403600024059415,True
+836715__500000401,Temazepam,Acute Kidney Injury,True,0,0.045495100086554885,True
+836715__500000801,Temazepam,Acute Myocardial Infarction,True,0,0.04479800001718104,True
+920293__500000301,Nitrofurantoin,Acute Liver Injury,True,0,0.04928290005773306,True
+924724__500000401,Dicyclomine,Acute Kidney Injury,True,0,0.07284879998769611,True
+924724__500000801,Dicyclomine,Acute Myocardial Infarction,True,0,0.044389500049874187,True
+937368__500000301,infliximab,Acute Liver Injury,True,0,0.06381109997164458,True
+937368__500000401,infliximab,Acute Kidney Injury,True,0,0.042280100053176284,True
+974166__500000401,Hydrochlorothiazide,Acute Kidney Injury,True,0,0.04749709996394813,True
+985708__500000401,Ketoconazole,Acute Kidney Injury,True,0,0.04854629992041737,True
+987245__500000301,Lactulose,Acute Liver Injury,True,0,0.04240100004244596,True
+987245__500000401,Lactulose,Acute Kidney Injury,True,0,0.05310180003289133,True
+987245__500000801,Lactulose,Acute Myocardial Infarction,True,0,0.0523288999684155,True
+987245__500001003,Lactulose,GI Bleed,True,0,0.05220759997610003,True
+990499__500000801,"Sodium Phosphate, Monobasic",Acute Myocardial Infarction,True,0,0.05234199995175004,True
+997881__500001003,Clindamycin,GI Bleed,True,0,0.05650850001256913,True

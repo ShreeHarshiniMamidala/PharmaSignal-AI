@@ -1,0 +1,39 @@
+{
+  "experiment": "6D.4A",
+  "controls_evaluated": 103,
+  "controls_passed": 103,
+  "total_claims": 2415,
+  "total_required_claims": 1368,
+  "mean_claims_per_control": 23.446601941747574,
+  "minimum_claims_per_control": 21,
+  "maximum_claims_per_control": 26,
+  "corruption_tests": 10,
+  "corruption_tests_rejected": 10,
+  "claim_categories": {
+    "MACHINE_LEARNING": 309,
+    "MODEL_AGREEMENT": 103,
+    "REPORTING_SUPPORT": 206,
+    "STATISTICAL_EVIDENCE": 309,
+    "RANKING_EVIDENCE": 618,
+    "REGULATORY_EVIDENCE": 103,
+    "TEMPORAL_LIMITATION": 103,
+    "DRUG_IDENTITY": 103,
+    "REVIEW_ASSESSMENT": 103,
+    "RESEARCH_LIMITATIONS": 103,
+    "HUMAN_REVIEW": 103,
+    "REGULATORY_EXCERPT": 252
+  },
+  "api_calls": 0,
+  "llm_calls": 0,
+  "research_data_transmitted": false,
+  "deterministic_claim_construction": true,
+  "clinical_accuracy_established": false,
+  "checks": {
+    "all_103_controls_evaluated": true,
+    "all_controls_passed": true,
+    "all_corruptions_rejected": true,
+    "unique_registry_fingerprints": true,
+    "no_failed_control_checks": true
+  },
+  "validation_passed": true
+}

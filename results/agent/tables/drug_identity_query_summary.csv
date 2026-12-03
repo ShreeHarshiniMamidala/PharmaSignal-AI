@@ -1,0 +1,16 @@
+﻿drug,status,records_returned,total_api_matches
+Amlodipine,RECORDS_RETURNED,25,249
+Caspofungin,RECORDS_RETURNED,7,7
+Clindamycin,RECORDS_RETURNED,25,220
+Dicyclomine,RECORDS_RETURNED,25,118
+Didanosine,NO_RECORDS,0,0
+Diltiazem,RECORDS_RETURNED,25,120
+fluticasone,RECORDS_RETURNED,25,182
+Ketorolac,RECORDS_RETURNED,25,150
+Nelfinavir,RECORDS_RETURNED,1,1
+Nortriptyline,RECORDS_RETURNED,25,59
+rizatriptan,RECORDS_RETURNED,25,50
+"Sodium Phosphate, Monobasic",RECORDS_RETURNED,25,77
+Stavudine,NO_RECORDS,0,0
+Tamoxifen,RECORDS_RETURNED,14,14
+Valproate,RECORDS_RETURNED,7,7

@@ -1,0 +1,27 @@
+feature,feature_category,matched_controls,mean_paired_change,median_paired_change,controls_increased,controls_decreased,controls_unchanged,fraction_decreased
+mapped_event_count,Mapping,87,-0.16091954022988506,0.0,3,16,68,0.1839080459770115
+mapped_pair_row_count,Mapping,87,-0.16091954022988506,0.0,3,16,68,0.1839080459770115
+pair_count_sum,Absolute Count,87,-37.252873563218394,-12.0,6,75,6,0.8620689655172413
+pair_count_max,Absolute Count,87,-31.919540229885058,-11.0,5,75,7,0.8620689655172413
+pair_count_mean,Absolute Count,87,-25.378735632183908,-8.0,5,76,6,0.8735632183908046
+pair_count_median,Absolute Count,87,-25.20689655172414,-8.0,7,74,6,0.8505747126436781
+pair_count_min,Absolute Count,87,-18.770114942528735,-4.0,12,62,13,0.7126436781609196
+drug_report_count,Absolute Count,87,-1340.8850574712644,-550.0,0,87,0,1.0
+event_report_count_sum,Absolute Count,87,-4370.827586206897,-3085.0,0,87,0,1.0
+event_report_count_max,Absolute Count,87,-3908.0114942528735,-3085.0,0,87,0,1.0
+event_report_count_mean,Absolute Count,87,-3140.28601532567,-3085.0,0,87,0,1.0
+expected_pair_count_sum,Absolute Count,87,-6.203602450116926,-2.1073790584197356,0,87,0,1.0
+expected_pair_count_max,Absolute Count,87,-5.518743686961798,-1.6971210973441426,0,87,0,1.0
+expected_pair_count_mean,Absolute Count,87,-3.991868573774517,-1.5797428539259042,0,87,0,1.0
+total_reports,Absolute Count,87,-1021199.0,-1021199.0,0,87,0,1.0
+pair_support_rate,Normalized Rate,87,-2.957149427134402e-06,4.922723606853979e-08,44,43,0,0.4942528735632184
+drug_reporting_rate,Normalized Rate,87,-9.623404679856863e-05,-6.532810123405222e-05,28,59,0,0.6781609195402298
+event_reporting_rate,Normalized Rate,87,-0.0004928593598756137,-0.0003858967142486231,8,79,0,0.9080459770114943
+log1p_pair_count_sum,Log-Transformed Count,87,-1.0898266350253456,-1.2321436812926325,6,75,6,0.8620689655172413
+log1p_pair_count_max,Log-Transformed Count,87,-1.060429130350837,-1.2039728043259361,5,75,7,0.8620689655172413
+log1p_pair_count_mean,Log-Transformed Count,87,-0.9847900144421271,-1.0116009116784799,5,76,6,0.8735632183908046
+log1p_drug_report_count,Log-Transformed Count,87,-1.4435407447706894,-1.442383827770934,0,87,0,1.0
+log1p_event_report_count_sum,Log-Transformed Count,87,-1.4928104203509895,-1.4692528870795512,0,87,0,1.0
+log1p_event_report_count_max,Log-Transformed Count,87,-1.4581665901500562,-1.4692528870795512,0,87,0,1.0
+log1p_expected_pair_count_sum,Log-Transformed Count,87,-0.8646996057124049,-0.8983595005573807,0,87,0,1.0
+log1p_expected_pair_count_max,Log-Transformed Count,87,-0.8209498583889615,-0.7959193476976922,0,87,0,1.0

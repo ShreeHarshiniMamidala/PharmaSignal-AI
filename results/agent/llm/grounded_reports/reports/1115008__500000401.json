@@ -1,0 +1,849 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "1115008__500000401",
+  "drug": "Naproxen",
+  "outcome": "Acute Kidney Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "5a32bd2973c396e377f453dc0572d610e558d6f585f3b0785c97ab8de565d399",
+  "registry_sha256": "ac0ee6d740c54faa2d99a82add9705095a78e6f99ff0e84043cb579dac3bf85e",
+  "action_registry_sha256": "c7b819dfbffa5c9b1eb1a63f2d4e79d99f718519feef16c5dd929860e14a5cfd",
+  "selection_sha256": "33b919b36cccd984df4e090ebedd6329e4bff9fb91992a38e0fa9e99f1e0746f",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "1115008__500000401",
+    "registry_sha256": "ac0ee6d740c54faa2d99a82add9705095a78e6f99ff0e84043cb579dac3bf85e",
+    "action_registry_sha256": "c7b819dfbffa5c9b1eb1a63f2d4e79d99f718519feef16c5dd929860e14a5cfd",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-1115008__500000401-0001",
+      "CLM-REG-1115008__500000401-0002",
+      "CLM-REG-1115008__500000401-0003",
+      "CLM-REG-1115008__500000401-0004",
+      "CLM-REG-1115008__500000401-0005"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 1.0222. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.8644 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.4341 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.6880 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 2; negative model votes: 1. The model score range is 0.4303. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 2.0343. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 3. Candidate excerpts retrieved: 51. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 17 earlier-dated candidate excerpts, 34 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 5 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-1115008__500000401-0001",
+        "REG-1115008__500000401-0002",
+        "REG-1115008__500000401-0003",
+        "REG-1115008__500000401-0004",
+        "REG-1115008__500000401-0005"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 9. Expected pair reports: 4.4312. Minimum support threshold: 5. Reporting support meets the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: MODEL_DISAGREEMENT, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 2.0509, with confidence limits of 1.0605 and 3.9664. The confidence interval does not include the null value of 1. This does not establish causality.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 570. Outcome report count: 2,869.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 91 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 91 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 91 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 32 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 20 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 22 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-1115008__500000401-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1115008__500000401-0001 contains the matched keyword 'renal failure' in the adverse_reactions section. Label effective date: 20260129. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1115008__500000401-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-1115008__500000401-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1115008__500000401-0002 contains the matched keyword 'acute renal failure' in the drug_interactions section. Label effective date: 20260129. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1115008__500000401-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-1115008__500000401-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1115008__500000401-0003 contains the matched keyword 'renal failure' in the drug_interactions section. Label effective date: 20260129. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1115008__500000401-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-1115008__500000401-0004",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1115008__500000401-0004 contains the matched keyword 'renal impairment' in the drug_interactions section. Label effective date: 20260129. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1115008__500000401-0004"
+      ],
+      "required": false,
+      "display_order": 25
+    },
+    {
+      "claim_id": "CLM-REG-1115008__500000401-0005",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-1115008__500000401-0005 contains the matched keyword 'renal impairment' in the drug_interactions section. Label effective date: 20260129. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-1115008__500000401-0005"
+      ],
+      "required": false,
+      "display_order": 26
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 6
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 2,
+        "negative_model_votes": 1,
+        "models_disagree": true,
+        "minimum_model_score": 0.43413436931100413,
+        "maximum_model_score": 0.8644379986864448,
+        "score_range": 0.43030362937544064,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.8644379986864448,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.43413436931100413,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.688,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 1.0222274950154986,
+        "rank": 91,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 2.0342970187707032,
+        "rank": 91,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 2.0508900190718373,
+        "rank": 91,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.8644379986864448,
+        "rank": 32,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.4341343693110041,
+        "rank": 20,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.688,
+        "rank": 22,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-1115008__500000401-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1115008__500000401-0001",
+        "document_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+        "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "effective_time": "20260129",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "renal failure",
+        "excerpt": "cial Senses: hearing impairment, corneal opacity, papillitis, retrobulbar optic neuritis, papilledema Urogenital: glomerular nephritis, hematuria, hyperkalemia, interstitial nephritis, nephrotic syndrome, renal disease, renal failure, renal papillary necrosis, raised serum creatinine Reproduction (female): infertility In patients taking NSAIDs, the following adverse experiences have also been reported in <1% of patients. Body as a Whole: fever, infe",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1115008__500000401-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1115008__500000401-0002",
+        "document_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+        "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "effective_time": "20260129",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "drug_interactions",
+        "matched_keyword": "acute renal failure",
+        "excerpt": "o are elderly, volume-depleted (including those on diuretic therapy), or have renal impairment, co-administration of an NSAID with ACE inhibitors or ARBs may result in deterioration of renal function, including possible acute renal failure. These effects are usually reversible. Intervention: • During concomitant use of naproxen tablets or naproxen sodium tablets and ACE-inhibitors, ARBs, or beta-blockers, monitor blood pressure to ensure that the desired ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1115008__500000401-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1115008__500000401-0003",
+        "document_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+        "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "effective_time": "20260129",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "drug_interactions",
+        "matched_keyword": "renal failure",
+        "excerpt": "elderly, volume-depleted (including those on diuretic therapy), or have renal impairment, co-administration of an NSAID with ACE inhibitors or ARBs may result in deterioration of renal function, including possible acute renal failure. These effects are usually reversible. Intervention: • During concomitant use of naproxen tablets or naproxen sodium tablets and ACE-inhibitors, ARBs, or beta-blockers, monitor blood pressure to ensure that the desired ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1115008__500000401-0004": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1115008__500000401-0004",
+        "document_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+        "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "effective_time": "20260129",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "drug_interactions",
+        "matched_keyword": "renal impairment",
+        "excerpt": "giotensin converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), or beta-blockers (including propranolol). • In patients who are elderly, volume-depleted (including those on diuretic therapy), or have renal impairment, co-administration of an NSAID with ACE inhibitors or ARBs may result in deterioration of renal function, including possible acute renal failure. These effects are usually reversible. Intervention: • During concomitant ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-1115008__500000401-0005": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-1115008__500000401-0005",
+        "document_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+        "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "effective_time": "20260129",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "drug_interactions",
+        "matched_keyword": "renal impairment",
+        "excerpt": "xed-associated myelosuppression, renal, and GI toxicity (see the pemetrexed prescribing information). Intervention: During concomitant use of naproxen tablets and naproxen sodium tablets and pemetrexed, in patients with renal impairment whose creatinine clearance ranges from 45 to 79 mL/min, monitor for myelosuppression, renal and GI toxicity. NSAIDs with short elimination half-lives (e.g., diclofenac, indomethacin) should be avoided for a period of tw",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "NAPROXEN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Naproxen",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 0,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:17:55.647573+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NAPROXEN%22+OR+openfda.substance_name%3A%22NAPROXEN%22&limit=10",
+        "documents_examined": 3,
+        "candidate_excerpt_count": 51,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 17,
+        "post_period_excerpt_count": 34,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "MODEL_DISAGREEMENT",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "MODEL_DISAGREEMENT"
+        ],
+        "regulatory_review_reasons": [
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 1.0222274950154986,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 2.0342970187707032,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 2.0508900190718373,
+        "ror_ci_lower": 1.060450407303741,
+        "ror_ci_upper": 3.9663805505274587,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 9,
+        "expected_pair_count": 4.43120019292831,
+        "total_reports": 369049,
+        "drug_report_count": 570,
+        "outcome_report_count": 2869,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": true,
+        "low_support_warning": false,
+        "contingency_table": {
+          "a": 9,
+          "b": 561,
+          "c": 2860,
+          "d": 365619
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 26,
+    "selected_claims": 26,
+    "required_claims": 13,
+    "required_claims_selected": 13,
+    "available_actions": 6,
+    "selected_actions": 6,
+    "required_actions": 5,
+    "required_actions_selected": 5,
+    "unique_evidence_references": 24
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "ee268ca57630f900d9577b2f2f5d9a31161da17421d20bbc03dcb8c17727ebaa"
+}

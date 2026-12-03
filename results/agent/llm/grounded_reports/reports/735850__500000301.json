@@ -1,0 +1,815 @@
+{
+  "report_version": "1.0",
+  "generation_method": "DETERMINISTIC_GROUNDED_RENDERING",
+  "control_key": "735850__500000301",
+  "drug": "Disulfiram",
+  "outcome": "Acute Liver Injury",
+  "evaluation_period": "2026 Q1",
+  "review_type": "EXTENDED_REVIEW",
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "context_sha256": "3cc474b981aad29399f7a539d60e4343b490f10aff8511fbf9829aa7dfd12dcf",
+  "registry_sha256": "bd16d37ab7eb49986f568efd0bd0bcfe0ea538a236a217fb68cc54d3d62287de",
+  "action_registry_sha256": "5601806c253d9a2e60ce13cd67ffe340278ed648ddcfe4a3617e5598c180dbd5",
+  "selection_sha256": "19c3a0bcac1e3569f347229c5fb97f314ab1051b5af692ba06acd2fc8d528f4f",
+  "selection": {
+    "schema_version": "1.0",
+    "control_key": "735850__500000301",
+    "registry_sha256": "bd16d37ab7eb49986f568efd0bd0bcfe0ea538a236a217fb68cc54d3d62287de",
+    "action_registry_sha256": "5601806c253d9a2e60ce13cd67ffe340278ed648ddcfe4a3617e5598c180dbd5",
+    "review_type": "EXTENDED_REVIEW",
+    "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "selected_claim_ids": [
+      "CLM-HUMAN-REVIEW",
+      "CLM-IC",
+      "CLM-ML-GB",
+      "CLM-ML-LR",
+      "CLM-ML-RF",
+      "CLM-MODEL-AGREEMENT",
+      "CLM-PRR",
+      "CLM-REGULATORY-STATUS",
+      "CLM-REGULATORY-TEMPORAL",
+      "CLM-REPORTING-SUPPORT",
+      "CLM-RESEARCH-LIMITATIONS",
+      "CLM-REVIEW-ROUTING",
+      "CLM-ROR",
+      "CLM-REPORTING-UNIVERSE",
+      "CLM-RANK-001",
+      "CLM-RANK-002",
+      "CLM-RANK-003",
+      "CLM-RANK-004",
+      "CLM-RANK-005",
+      "CLM-RANK-006",
+      "CLM-DRUG-IDENTITY",
+      "CLM-REG-735850__500000301-0001",
+      "CLM-REG-735850__500000301-0002",
+      "CLM-REG-735850__500000301-0003",
+      "CLM-REG-735850__500000301-0006"
+    ],
+    "selected_action_ids": [
+      "ACT-COMPARE-METHODS",
+      "ACT-HUMAN-REVIEW",
+      "ACT-LOW-SUPPORT",
+      "ACT-MODEL-DISAGREEMENT",
+      "ACT-REGULATORY-REVIEW",
+      "ACT-TEMPORAL-REVIEW",
+      "ACT-REVIEW-FAERS"
+    ],
+    "human_review_required": true,
+    "causality_established": false,
+    "clinical_relevance_validated": false
+  },
+  "observations": [
+    {
+      "claim_id": "CLM-HUMAN-REVIEW",
+      "category": "HUMAN_REVIEW",
+      "statement": "Human pharmacovigilance review is mandatory. Causality has not been established. Clinical relevance has not been validated.",
+      "evidence_ids": [
+        "LIMITATIONS-001",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "claim_id": "CLM-IC",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level IC is 3.8390. The implemented IC definition is: Unshrunk log2 observed-to-expected ratio.",
+      "evidence_ids": [
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "claim_id": "CLM-ML-GB",
+      "category": "MACHINE_LEARNING",
+      "statement": "Gradient Boosting produced a model score of 0.9872 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "claim_id": "CLM-ML-LR",
+      "category": "MACHINE_LEARNING",
+      "statement": "Logistic Regression produced a model score of 0.0600 and predicted label 0 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-LR"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "claim_id": "CLM-ML-RF",
+      "category": "MACHINE_LEARNING",
+      "statement": "Random Forest produced a model score of 0.5480 and predicted label 1 at a classification threshold of 0.50.",
+      "evidence_ids": [
+        "ML-RF"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "claim_id": "CLM-MODEL-AGREEMENT",
+      "category": "MODEL_AGREEMENT",
+      "statement": "The models disagree. Positive model votes: 2; negative model votes: 1. The model score range is 0.9272. Agreement or disagreement does not establish clinical safety or causality.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "claim_id": "CLM-PRR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level PRR is 14.3253. This is a reporting disproportionality measure, not an estimate of patient risk.",
+      "evidence_ids": [
+        "STAT-PRR"
+      ],
+      "required": true,
+      "display_order": 7
+    },
+    {
+      "claim_id": "CLM-REGULATORY-STATUS",
+      "category": "REGULATORY_EVIDENCE",
+      "statement": "Regulatory retrieval status: KEYWORD_EVIDENCE_FOUND. Documents examined: 5. Candidate excerpts retrieved: 15. Candidate regulatory keyword matches were retrieved. Clinical relevance requires human assessment.",
+      "evidence_ids": [
+        "REG-STATUS"
+      ],
+      "required": true,
+      "display_order": 8
+    },
+    {
+      "claim_id": "CLM-REGULATORY-TEMPORAL",
+      "category": "TEMPORAL_LIMITATION",
+      "statement": "The evaluation cutoff is 2026-03-31. The complete retrieval contains 12 earlier-dated candidate excerpts, 3 post-period candidate excerpts and 0 excerpts with unknown dates. Of the 4 selected excerpts, 0 are dated after the evaluation period. Earlier effective dates do not establish historical availability. Post-period evidence must not validate historical model performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REG-STATUS",
+        "REG-735850__500000301-0001",
+        "REG-735850__500000301-0002",
+        "REG-735850__500000301-0003",
+        "REG-735850__500000301-0006"
+      ],
+      "required": true,
+      "display_order": 9
+    },
+    {
+      "claim_id": "CLM-REPORTING-SUPPORT",
+      "category": "REPORTING_SUPPORT",
+      "statement": "Observed pair reports: 1. Expected pair reports: 0.0699. Minimum support threshold: 5. Reporting support is below the study's minimum support threshold.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 10
+    },
+    {
+      "claim_id": "CLM-RESEARCH-LIMITATIONS",
+      "category": "RESEARCH_LIMITATIONS",
+      "statement": "FAERS spontaneous reports do not establish causality. Model scores are not patient-level risk probabilities. Negative predictions do not establish drug safety. Low reporting support requires cautious interpretation. Rankings are relative to 103 evaluated reference controls. Human pharmacovigilance review is required. Keyword matches are candidate evidence, not clinical conclusions. Missing evidence does not establish drug safety. Ingredient identity matching does not establish formulation or route equivalence. Label effective dates do not independently establish historical availability. Post-period evidence must not be used to revise historical model performance. Displayed excerpts are selected by deterministic rules, not clinical relevance scoring. The snapshot is not refreshed during an investigation. Human pharmacovigilance review is mandatory.",
+      "evidence_ids": [
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 11
+    },
+    {
+      "claim_id": "CLM-REVIEW-ROUTING",
+      "category": "REVIEW_ASSESSMENT",
+      "statement": "The deterministic review route is EXTENDED_REVIEW. Review reasons: LOW_REPORTING_SUPPORT, MODEL_DISAGREEMENT, POST_PERIOD_REGULATORY_EVIDENCE. This route is a research workflow decision, not a clinical diagnosis.",
+      "evidence_ids": [
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 12
+    },
+    {
+      "claim_id": "CLM-ROR",
+      "category": "STATISTICAL_EVIDENCE",
+      "statement": "The outcome-level ROR is 14.8189, with confidence limits of 2.0115 and 109.1711. The confidence interval does not include the null value of 1. This does not establish causality.",
+      "evidence_ids": [
+        "STAT-ROR"
+      ],
+      "required": true,
+      "display_order": 13
+    },
+    {
+      "claim_id": "CLM-REPORTING-UNIVERSE",
+      "category": "REPORTING_SUPPORT",
+      "statement": "The analysis universe contains 369,049 reports. Drug report count: 28. Outcome report count: 921.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 14
+    },
+    {
+      "claim_id": "CLM-RANK-001",
+      "category": "RANKING_EVIDENCE",
+      "statement": "IC ranked this drug-outcome pair 29 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-001"
+      ],
+      "required": false,
+      "display_order": 15
+    },
+    {
+      "claim_id": "CLM-RANK-002",
+      "category": "RANKING_EVIDENCE",
+      "statement": "PRR ranked this drug-outcome pair 29 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-002"
+      ],
+      "required": false,
+      "display_order": 16
+    },
+    {
+      "claim_id": "CLM-RANK-003",
+      "category": "RANKING_EVIDENCE",
+      "statement": "ROR ranked this drug-outcome pair 30 out of 103 evaluated reference controls using strategy C_Outcome_Level. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-003"
+      ],
+      "required": false,
+      "display_order": 17
+    },
+    {
+      "claim_id": "CLM-RANK-004",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Gradient Boosting ranked this drug-outcome pair 4 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-004"
+      ],
+      "required": false,
+      "display_order": 18
+    },
+    {
+      "claim_id": "CLM-RANK-005",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Logistic Regression ranked this drug-outcome pair 91 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-005"
+      ],
+      "required": false,
+      "display_order": 19
+    },
+    {
+      "claim_id": "CLM-RANK-006",
+      "category": "RANKING_EVIDENCE",
+      "statement": "Random Forest ranked this drug-outcome pair 44 out of 103 evaluated reference controls using strategy ML_Existing. This is a relative research ranking, not a clinical severity ranking.",
+      "evidence_ids": [
+        "RANK-006"
+      ],
+      "required": false,
+      "display_order": 20
+    },
+    {
+      "claim_id": "CLM-DRUG-IDENTITY",
+      "category": "DRUG_IDENTITY",
+      "statement": "Controlled identity policy version: 2. Documents matched through approved ingredient aliases: 0. Ingredient matching does not establish formulation or administration-route equivalence.",
+      "evidence_ids": [
+        "REG-IDENTITY"
+      ],
+      "required": false,
+      "display_order": 21
+    },
+    {
+      "claim_id": "CLM-REG-735850__500000301-0001",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-735850__500000301-0001 contains the matched keyword 'hepatic failure' in the adverse_reactions section. Label effective date: 20231005. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-735850__500000301-0001"
+      ],
+      "required": false,
+      "display_order": 22
+    },
+    {
+      "claim_id": "CLM-REG-735850__500000301-0002",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-735850__500000301-0002 contains the matched keyword 'hepatic failure' in the precautions section. Label effective date: 20231005. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-735850__500000301-0002"
+      ],
+      "required": false,
+      "display_order": 23
+    },
+    {
+      "claim_id": "CLM-REG-735850__500000301-0003",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-735850__500000301-0003 contains the matched keyword 'hepatic dysfunction' in the precautions section. Label effective date: 20231005. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-735850__500000301-0003"
+      ],
+      "required": false,
+      "display_order": 24
+    },
+    {
+      "claim_id": "CLM-REG-735850__500000301-0006",
+      "category": "REGULATORY_EXCERPT",
+      "statement": "Candidate label passage REG-735850__500000301-0006 contains the matched keyword 'hepatic dysfunction' in the precautions section. Label effective date: 20240820. Administration route: ORAL. Temporal status: ON_OR_BEFORE_CUTOFF. Clinical relevance has not been manually assessed.",
+      "evidence_ids": [
+        "REG-735850__500000301-0006"
+      ],
+      "required": false,
+      "display_order": 25
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_id": "ACT-COMPARE-METHODS",
+      "action_type": "COMPARE_EVIDENCE",
+      "statement": "Compare machine learning predictions with reporting disproportionality measures and relative rankings.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ],
+      "required": true,
+      "display_order": 1
+    },
+    {
+      "action_id": "ACT-HUMAN-REVIEW",
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "statement": "Obtain human pharmacovigilance assessment before making any clinical or regulatory conclusion.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ],
+      "required": true,
+      "display_order": 2
+    },
+    {
+      "action_id": "ACT-LOW-SUPPORT",
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "statement": "Investigate sparse reporting. Do not dismiss the candidate signal solely because the study's minimum support threshold was not met.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ],
+      "required": true,
+      "display_order": 3
+    },
+    {
+      "action_id": "ACT-MODEL-DISAGREEMENT",
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "statement": "Investigate conflicting model predictions and reporting features. Do not infer feature attribution without additional analysis.",
+      "evidence_ids": [
+        "AGREEMENT-001",
+        "ML-LR",
+        "ML-RF",
+        "ML-GB"
+      ],
+      "required": true,
+      "display_order": 4
+    },
+    {
+      "action_id": "ACT-REGULATORY-REVIEW",
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "statement": "Review candidate label passages in their complete clinical and formulation-specific context. Do not equate keyword matches with validated outcome evidence.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-IDENTITY"
+      ],
+      "required": true,
+      "display_order": 5
+    },
+    {
+      "action_id": "ACT-TEMPORAL-REVIEW",
+      "action_type": "REVIEW_TEMPORAL_LIMITATION",
+      "statement": "Separate post-period and unknown-date regulatory evidence from historical model evaluation. Do not use later labels to revise historical performance.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ],
+      "required": true,
+      "display_order": 6
+    },
+    {
+      "action_id": "ACT-REVIEW-FAERS",
+      "action_type": "REVIEW_SOURCE_REPORTS",
+      "statement": "Review the underlying FAERS reports and assess reporting quality, duplication and relevant context where available.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "SUPPORT-001"
+      ],
+      "required": false,
+      "display_order": 7
+    }
+  ],
+  "citations": {
+    "AGREEMENT-001": {
+      "evidence_type": "MODEL_AGREEMENT",
+      "content": {
+        "positive_model_votes": 2,
+        "negative_model_votes": 1,
+        "models_disagree": true,
+        "minimum_model_score": 0.06002061645980182,
+        "maximum_model_score": 0.9872080674588275,
+        "score_range": 0.9271874509990257,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      }
+    },
+    "LIMITATIONS-001": {
+      "evidence_type": "RESEARCH_LIMITATIONS",
+      "content": {
+        "internal_limitations": [
+          "FAERS spontaneous reports do not establish causality.",
+          "Model scores are not patient-level risk probabilities.",
+          "Negative predictions do not establish drug safety.",
+          "Low reporting support requires cautious interpretation.",
+          "Rankings are relative to 103 evaluated reference controls.",
+          "Human pharmacovigilance review is required."
+        ],
+        "regulatory_limitations": [
+          "Keyword matches are candidate evidence, not clinical conclusions.",
+          "Missing evidence does not establish drug safety.",
+          "Ingredient identity matching does not establish formulation or route equivalence.",
+          "Label effective dates do not independently establish historical availability.",
+          "Post-period evidence must not be used to revise historical model performance.",
+          "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+          "The snapshot is not refreshed during an investigation.",
+          "Human pharmacovigilance review is mandatory."
+        ],
+        "human_review_required": true,
+        "causality_established": false,
+        "clinical_relevance_validated": false
+      }
+    },
+    "ML-GB": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Gradient Boosting",
+        "model_score": 0.9872080674588275,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-LR": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Logistic Regression",
+        "model_score": 0.06002061645980182,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "ML-RF": {
+      "evidence_type": "MACHINE_LEARNING",
+      "content": {
+        "method": "Random Forest",
+        "model_score": 0.548,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    },
+    "RANK-001": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 3.839040587245015,
+        "rank": 29,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-002": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 14.325349378881986,
+        "rank": 29,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-003": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 14.818880837359098,
+        "rank": 30,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-004": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.9872080674588276,
+        "rank": 4,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-005": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.0600206164598018,
+        "rank": 91,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "RANK-006": {
+      "evidence_type": "RANKING_EVIDENCE",
+      "content": {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.548,
+        "rank": 44,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    },
+    "REG-735850__500000301-0001": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-735850__500000301-0001",
+        "document_id": "06fe77f7-a1e1-f066-e063-6294a90a7653",
+        "set_id": "07abe950-3565-418c-8086-b804406a8c87",
+        "effective_time": "20231005",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "adverse_reactions",
+        "matched_keyword": "hepatic failure",
+        "excerpt": " OPTIC NEURITIS, PERIPHERAL NEURITIS, POLYNEURITIS, AND PERIPHERAL NEUROPATHY MAY OCCUR FOLLOWING ADMINISTRATION OF DISULFIRAM. Multiple cases of hepatitis, including both cholestatic and fulminant hepatitis, as well as hepatic failure resulting in transplantation or death, have been reported with administration of disulfiram. Occasional skin eruptions are, as a rule, readily controlled by concomitant administration of an antihistaminic drug. In a sma",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DISULFIRAM%22+OR+openfda.substance_name%3A%22DISULFIRAM%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07abe950-3565-418c-8086-b804406a8c87",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-735850__500000301-0002": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-735850__500000301-0002",
+        "document_id": "06fe77f7-a1e1-f066-e063-6294a90a7653",
+        "set_id": "07abe950-3565-418c-8086-b804406a8c87",
+        "effective_time": "20231005",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "precautions",
+        "matched_keyword": "hepatic failure",
+        "excerpt": " dependence on narcotics or sedatives. Barbiturates and disulfiram have been administered concurrently without untoward effects; the possibility of initiating a new abuse should be considered. Hepatic toxicity including hepatic failure resulting in transplantation or death have been reported. Severe and sometimes fatal hepatitis associated with disulfiram therapy may develop even after many months of therapy. Hepatic toxicity has occurred in patients ",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DISULFIRAM%22+OR+openfda.substance_name%3A%22DISULFIRAM%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07abe950-3565-418c-8086-b804406a8c87",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-735850__500000301-0003": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-735850__500000301-0003",
+        "document_id": "06fe77f7-a1e1-f066-e063-6294a90a7653",
+        "set_id": "07abe950-3565-418c-8086-b804406a8c87",
+        "effective_time": "20231005",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "precautions",
+        "matched_keyword": "hepatic dysfunction",
+        "excerpt": "sician of any early symptoms of hepatitis, such as fatigue, weakness, malaise, anorexia, nausea, vomiting, jaundice, or dark urine. Baseline and follow-up liver function tests (10 to 14 days) are suggested to detect any hepatic dysfunction that may result with disulfiram therapy. In addition, a complete blood count and serum chemistries, including liver function tests, should be monitored. Patients taking disulfiram tablets should not be exposed to ethyle",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DISULFIRAM%22+OR+openfda.substance_name%3A%22DISULFIRAM%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07abe950-3565-418c-8086-b804406a8c87",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-735850__500000301-0006": {
+      "evidence_type": "REGULATORY_EXCERPT",
+      "content": {
+        "citation_id": "REG-735850__500000301-0006",
+        "document_id": "20208d67-134d-2cc1-e063-6394a90a59be",
+        "set_id": "40f5497f-fe84-43b2-8ff4-32d59edf3917",
+        "effective_time": "20240820",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "section": "precautions",
+        "matched_keyword": "hepatic dysfunction",
+        "excerpt": "physician of any early symptoms of hepatitis, such as fatigue, weakness, malaise, anorexia, nausea, vomiting, jaundice, or dark urine. Baseline and follow-up liver function tests (10-14 days) are suggested to detect any hepatic dysfunction that may result with disulfiram therapy. In addition, a complete blood count and serum chemistries, including liver function tests, should be monitored. Patients taking disulfiram tablets should not be exposed to ethyle",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DISULFIRAM%22+OR+openfda.substance_name%3A%22DISULFIRAM%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "DISULFIRAM",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Disulfiram",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    },
+    "REG-IDENTITY": {
+      "evidence_type": "DRUG_IDENTITY",
+      "content": {
+        "identity_policy_version": 2,
+        "alias_document_count": 0,
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "interpretation": "Controlled ingredient matching does not establish clinical interchangeability."
+      }
+    },
+    "REG-STATUS": {
+      "evidence_type": "REGULATORY_STATUS",
+      "content": {
+        "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+        "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+        "retrieval_version": 2,
+        "identity_policy_version": 2,
+        "retrieved_at": "2026-11-26T07:16:41.049961+00:00",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DISULFIRAM%22+OR+openfda.substance_name%3A%22DISULFIRAM%22&limit=10",
+        "documents_examined": 5,
+        "candidate_excerpt_count": 15,
+        "label_available": true,
+        "candidate_evidence_available": true,
+        "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment."
+      }
+    },
+    "REG-TEMPORAL": {
+      "evidence_type": "TEMPORAL_LIMITATION",
+      "content": {
+        "temporal_cutoff": "2026-03-31",
+        "earlier_dated_excerpt_count": 12,
+        "post_period_excerpt_count": 3,
+        "unknown_date_excerpt_count": 0,
+        "interpretation": "Earlier-dated excerpts do not prove historical availability. Post-period evidence must not be represented as contemporaneous validation."
+      }
+    },
+    "REVIEW-001": {
+      "evidence_type": "REVIEW_ASSESSMENT",
+      "content": {
+        "review_type": "EXTENDED_REVIEW",
+        "review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT",
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "internal_review_type": "EXTENDED_REVIEW",
+        "internal_review_reasons": [
+          "LOW_REPORTING_SUPPORT",
+          "MODEL_DISAGREEMENT"
+        ],
+        "regulatory_review_reasons": [
+          "POST_PERIOD_REGULATORY_EVIDENCE"
+        ],
+        "investigation_actions": [
+          "Review the underlying FAERS reports.",
+          "Compare ML and statistical evidence.",
+          "Obtain human pharmacovigilance assessment.",
+          "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+          "Investigate conflicting model predictions and reporting features.",
+          "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+          "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+        ]
+      }
+    },
+    "STAT-IC": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ic": 3.839040587245015,
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-PRR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "prr": 14.325349378881986,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "STAT-ROR": {
+      "evidence_type": "STATISTICAL_EVIDENCE",
+      "content": {
+        "ror": 14.818880837359098,
+        "ror_ci_lower": 2.011513523637807,
+        "ror_ci_upper": 109.17114237179229,
+        "aggregation": "Outcome-level union of unique reports",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    },
+    "SUPPORT-001": {
+      "evidence_type": "REPORTING_SUPPORT",
+      "content": {
+        "observed_pair_reports": 1,
+        "expected_pair_count": 0.06987689981547165,
+        "total_reports": 369049,
+        "drug_report_count": 28,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 1,
+          "b": 27,
+          "c": 920,
+          "d": 368101
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      }
+    }
+  },
+  "coverage": {
+    "available_claims": 25,
+    "selected_claims": 25,
+    "required_claims": 13,
+    "required_claims_selected": 13,
+    "available_actions": 7,
+    "selected_actions": 7,
+    "required_actions": 6,
+    "required_actions_selected": 6,
+    "unique_evidence_references": 23
+  },
+  "selection_verification_passed": true,
+  "clinical_relevance_validated": false,
+  "causality_established": false,
+  "human_review_required": true,
+  "clinical_accuracy_established": false,
+  "llm_generated_report_text": false,
+  "report_sha256": "7d5487e73c1e111c9d3b6b13fbbd1be3dbc841e15f6f82cda4e90e0471ffa7b4"
+}

@@ -1,0 +1,8 @@
+canonical_control_key,omop_drug,omop_outcome,groundTruth,seen_in_2025,gradient_boosting_label,logistic_regression_label,random_forest_label,gradient_boosting_probability,logistic_regression_probability,random_forest_probability,positive_model_votes,models_disagree,probability_range,all_models_missed_positive,all_models_detected_positive
+1167322__500000301,Allopurinol,Acute Liver Injury,1,True,0,0,0,0.4841496048532106,0.11086034306261888,0.398,0,False,0.37328926179059174,True,False
+1301125__500000801,Epoetin Alfa,Acute Myocardial Infarction,1,True,0,0,0,0.026179663692433706,0.08106056206307595,0.388,0,False,0.3618203363075663,True,False
+1195492__500000401,Etodolac,Acute Kidney Injury,1,True,0,0,0,0.42621267812061353,0.1287148079683903,0.438,0,False,0.3092851920316097,True,False
+1436678__500000301,Tamoxifen,Acute Liver Injury,1,True,0,0,0,0.38665467050519914,0.09141225740321325,0.244,0,False,0.2952424131019859,True,False
+1178663__500000801,Indomethacin,Acute Myocardial Infarction,1,True,0,0,0,0.39626417421243804,0.14902797986535962,0.336,0,False,0.24723619434707841,True,False
+1714277__500000301,voriconazole,Acute Liver Injury,1,True,0,0,0,0.34405541805475165,0.1123122188803581,0.32,0,False,0.23174319917439357,True,False
+1150345__500000401,meloxicam,Acute Kidney Injury,1,True,0,0,0,0.43171793117224344,0.2275613920788432,0.444,0,False,0.2164386079211568,True,False

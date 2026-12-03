@@ -1,0 +1,11 @@
+﻿control_key,drug,outcome,retrieval_status,documents_examined,alias_documents,controlled_alias_used,identity_hold,identity_hold_reason,identity_hold_respected,human_review_required
+1332418__500000801,Amlodipine,Acute Myocardial Infarction,NO_KEYWORD_MATCH,12,12,True,False,,True,True
+1718054__500000301,Caspofungin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,7,7,True,False,,True,True
+924724__500000401,Dicyclomine,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,25,25,True,False,,True,True
+924724__500000801,Dicyclomine,Acute Myocardial Infarction,NO_KEYWORD_MATCH,25,25,True,False,,True,True
+1328165__500000301,Diltiazem,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,25,25,True,False,,True,True
+1136980__500001003,Ketorolac,GI Bleed,KEYWORD_EVIDENCE_FOUND,24,24,True,False,,True,True
+1715472__500000801,Nelfinavir,Acute Myocardial Infarction,NO_KEYWORD_MATCH,1,1,True,False,,True,True
+721724__500000301,Nortriptyline,Acute Liver Injury,NO_KEYWORD_MATCH,25,25,True,False,,True,True
+1436678__500000301,Tamoxifen,Acute Liver Injury,NO_KEYWORD_MATCH,14,14,True,False,,True,True
+1154077__500000801,rizatriptan,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,24,24,True,False,,True,True

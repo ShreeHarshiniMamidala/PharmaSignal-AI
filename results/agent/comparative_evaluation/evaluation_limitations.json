@@ -1,0 +1,18 @@
+{
+  "limitations": [
+    "The live Gemini evaluation contains one purposively selected control.",
+    "The live case predates the hardened unified publication gate.",
+    "Verification measures consistency with stored evidence, not clinical correctness.",
+    "Deterministic minimum reports also achieve conciseness without an LLM.",
+    "Gemini's incremental usefulness relative to minimum selection has not been independently assessed.",
+    "Report character count is not a direct measure of reviewer workload or usefulness.",
+    "Workflow timings originate from different experiments and are descriptive.",
+    "Rendering latency is not equivalent to end-to-end workflow latency.",
+    "Regulatory keyword matches are candidate evidence, not clinically validated findings.",
+    "Regulatory labels include retrospective evidence dated after the evaluation period.",
+    "Review routing is a conservative policy, not a validated clinical risk classification.",
+    "No analyst correction-rate or reviewer time-saving study has been performed.",
+    "Historical provider call counts are distinct from calls made by this experiment.",
+    "The system remains a research prototype requiring qualified human review."
+  ]
+}

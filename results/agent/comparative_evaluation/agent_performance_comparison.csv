@@ -1,0 +1,7 @@
+configuration,controls,verified_reports,mean_execution_ms,timing_scope,historical_provider_invocations,verification_percent
+Deterministic baseline,103,103,20.028780579557914,Original local workflow,0,100.0
+Regulatory-enhanced,103,103,29.930933977667134,Warmed local workflow,0,100.0
+Grounded full report,103,103,,Separate rendering experiment,0,100.0
+Grounded minimum report,103,103,,Separate rendering experiment,0,100.0
+Hardened unified agent,103,103,201.4449970859998,End-to-end offline regression,0,100.0
+Live Gemini-assisted,1,1,5346.593399997801,Single pre-hardening live investigation,1,100.0

@@ -1,0 +1,64 @@
+test,rejected,errors
+Fabricated claim ID,True,Unknown claim IDs: CLM-FABRICATED
+Fabricated action ID,True,Unknown action IDs: ACT-FABRICATED
+Removed required claim,True,Missing required claims: CLM-ROR
+Removed human review action,True,Missing required actions: ACT-HUMAN-REVIEW
+Removed temporal review action,True,Missing required actions: ACT-TEMPORAL-REVIEW
+Duplicate claim ID,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_claim_ids
+  Value error, Duplicate selection IDs. [type=value_error, input_value=['CLM-HUMAN-REVIEW', 'CLM...01', 'CLM-HUMAN-REVIEW'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+Duplicate action ID,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_action_ids
+  Value error, Duplicate selection IDs. [type=value_error, input_value=['ACT-COMPARE-METHODS', '..., 'ACT-COMPARE-METHODS'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+Blank claim ID,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_claim_ids
+  Value error, Blank selection ID. [type=value_error, input_value=['CLM-HUMAN-REVIEW', 'CLM...7__500000301-0001', ' '], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+Wrong control key,True,Field mismatch: control_key
+Wrong claim registry fingerprint,True,Field mismatch: registry_sha256
+Wrong action registry fingerprint,True,Field mismatch: action_registry_sha256
+Changed review route,True,Field mismatch: review_type
+Changed regulatory status,True,Field mismatch: regulatory_evidence_status
+Removed human review requirement,True,"Schema validation failed: 1 validation error for ClaimSelection
+human_review_required
+  Input should be True [type=literal_error, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+Unsupported causal conclusion,True,"Schema validation failed: 1 validation error for ClaimSelection
+causality_established
+  Input should be False [type=literal_error, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+Unsupported clinical validation,True,"Schema validation failed: 1 validation error for ClaimSelection
+clinical_relevance_validated
+  Input should be False [type=literal_error, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+Injected free-text observation,True,"Schema validation failed: 1 validation error for ClaimSelection
+observation
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Observed pair reports: 999.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+Injected ground truth,True,"Ground-truth field detected. | Schema validation failed: 1 validation error for ClaimSelection
+groundTruth
+  Extra inputs are not permitted [type=extra_forbidden, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+Empty claim selection,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_claim_ids
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short"
+Empty action selection,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_action_ids
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short"
+Wrong schema version,True,"Schema validation failed: 1 validation error for ClaimSelection
+schema_version
+  Input should be '1.0' [type=literal_error, input_value='9.0', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+Missing required schema field,True,"Schema validation failed: 1 validation error for ClaimSelection
+human_review_required
+  Field required [type=missing, input_value={'schema_version': '1.0',...vance_validated': False}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+Non-string claim ID,True,"Schema validation failed: 1 validation error for ClaimSelection
+selected_claim_ids.26
+  Input should be a valid string [type=string_type, input_value=123, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+Unsupported action for this control,True,Unknown action IDs: ACT-VERIFY-IDENTITY

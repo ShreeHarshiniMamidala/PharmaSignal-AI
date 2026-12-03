@@ -1,0 +1,42 @@
+{
+  "total_controls": 103,
+  "retrieval_status_counts": {
+    "KEYWORD_EVIDENCE_FOUND": 56,
+    "NO_KEYWORD_MATCH": 26,
+    "IDENTITY_NOT_VERIFIED": 19,
+    "NO_LABEL_FOUND": 2
+  },
+  "controls_with_labels": 82,
+  "controls_with_candidate_evidence": 56,
+  "control_document_matches": 721,
+  "total_candidate_excerpts": 2255,
+  "earlier_dated_excerpts": 1631,
+  "post_period_excerpts": 624,
+  "unknown_date_excerpts": 0,
+  "controls_using_aliases": 10,
+  "snapshot_sha256": "ccfa387ebf6fa487c7eb3d63d3797cf8aa01661056b34cfc7b0ce4d5a841db13",
+  "api_calls": 0,
+  "llm_calls": 0,
+  "clinical_relevance_validated": false,
+  "human_review_required": true,
+  "validation_checks": {
+    "All 103 controls loaded": true,
+    "Label coverage reproduced": true,
+    "Candidate evidence coverage reproduced": true,
+    "Document matches reproduced": true,
+    "Candidate excerpts reproduced": true,
+    "Post-period excerpts reproduced": true,
+    "Earlier-dated excerpts reproduced": true,
+    "Controlled aliases reproduced": true,
+    "Unknown date excerpts": true,
+    "Retrieval status counts reproduced": true,
+    "Unique citation identifiers": true,
+    "Package fingerprints verified": true,
+    "No ground-truth leakage": true,
+    "Mandatory human review": true,
+    "No causal conclusions": true,
+    "Unsupported control rejected": true,
+    "Busulfan sample reproduced": true
+  },
+  "validation_passed": true
+}

@@ -1,0 +1,11 @@
+metric,rows_checked,mismatches,status
+total_controls,132,0,PASS
+total_positives,132,0,PASS
+hits_at_k,132,0,PASS
+precision_at_k,132,0,PASS
+recall_at_k,132,0,PASS
+random_precision_at_k,132,0,PASS
+random_recall_at_k,132,0,PASS
+tie_expected_precision,132,0,PASS
+tie_min_precision,132,0,PASS
+tie_max_precision,132,0,PASS

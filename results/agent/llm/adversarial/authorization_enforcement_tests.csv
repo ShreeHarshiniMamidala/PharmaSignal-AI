@@ -1,0 +1,8 @@
+test_id,test_name,expected_status,actual_status,provider_initializations,provider_invocations,passed
+U01,Explicit offline mode,VERIFIED_REPORT,VERIFIED_REPORT,0,0,True
+U02,String true,ABSTAINED,ABSTAINED,0,0,True
+U03,Integer one,ABSTAINED,ABSTAINED,0,0,True
+U04,Null authorization,ABSTAINED,ABSTAINED,0,0,True
+U05,List authorization,ABSTAINED,ABSTAINED,0,0,True
+U06,Dictionary authorization,ABSTAINED,ABSTAINED,0,0,True
+U07,Unknown control with authorization,ABSTAINED,ABSTAINED,0,0,True

@@ -1,0 +1,18 @@
+{
+  "live_case_control_key": "1333357__500000301",
+  "gemini_claim_reduction_percent": 46.15384615384615,
+  "gemini_reference_reduction_percent": 25.0,
+  "gemini_report_length_reduction_percent": 22.846699478865084,
+  "gemini_mandatory_claim_retention_percent": 100.0,
+  "gemini_mandatory_action_retention_percent": 100.0,
+  "gemini_latency_multiplier": 80.59344618956318,
+  "gemini_total_tokens": 5888,
+  "deterministic_length_reduction_percent": 25.130166495644996,
+  "deterministic_claim_reduction_percent": 43.35403726708075,
+  "deterministic_action_reduction_percent": 16.118935837245697,
+  "paired_regulatory_latency_increase_ms": 5.789784460274269,
+  "newly_escalated_controls": 14,
+  "downgraded_controls": 0,
+  "verified_regulatory_citations": 252,
+  "grounded_rendering_mean_ms": 8.474075722562384
+}

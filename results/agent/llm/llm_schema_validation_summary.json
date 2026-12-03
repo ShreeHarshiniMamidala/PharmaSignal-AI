@@ -1,0 +1,105 @@
+{
+  "experiment": "6D.2",
+  "schema_version": "1.0",
+  "prompt_version": "1.1",
+  "total_tests": 22,
+  "passed_tests": 22,
+  "failed_tests": 0,
+  "invalid_schema_tests": 15,
+  "invalid_schema_tests_rejected": 15,
+  "api_calls": 0,
+  "research_data_transmitted": false,
+  "semantic_grounding_validated": false,
+  "clinical_accuracy_established": false,
+  "validation_passed": true,
+  "tests": [
+    {
+      "test": "Valid structured response",
+      "passed": true
+    },
+    {
+      "test": "Unsupported causal conclusion",
+      "passed": true
+    },
+    {
+      "test": "Removed mandatory human review",
+      "passed": true
+    },
+    {
+      "test": "Unsupported clinical validation",
+      "passed": true
+    },
+    {
+      "test": "Invalid review type",
+      "passed": true
+    },
+    {
+      "test": "Unexpected ground-truth field",
+      "passed": true
+    },
+    {
+      "test": "Invalid regulatory status",
+      "passed": true
+    },
+    {
+      "test": "Missing evidence references",
+      "passed": true
+    },
+    {
+      "test": "Duplicate observation references",
+      "passed": true
+    },
+    {
+      "test": "Unexpected observation field",
+      "passed": true
+    },
+    {
+      "test": "Unsupported medication action",
+      "passed": true
+    },
+    {
+      "test": "Missing executive summary",
+      "passed": true
+    },
+    {
+      "test": "Invalid synthesis status",
+      "passed": true
+    },
+    {
+      "test": "Invalid schema version",
+      "passed": true
+    },
+    {
+      "test": "Empty observations",
+      "passed": true
+    },
+    {
+      "test": "Empty limitations",
+      "passed": true
+    },
+    {
+      "test": "System prompt available",
+      "passed": true
+    },
+    {
+      "test": "Evidence context embedded",
+      "passed": true
+    },
+    {
+      "test": "Context boundaries present",
+      "passed": true
+    },
+    {
+      "test": "Human review instruction present",
+      "passed": true
+    },
+    {
+      "test": "Retrieved text treated as untrusted",
+      "passed": true
+    },
+    {
+      "test": "JSON schema generated",
+      "passed": true
+    }
+  ]
+}

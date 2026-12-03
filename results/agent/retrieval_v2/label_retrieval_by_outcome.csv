@@ -1,0 +1,5 @@
+﻿outcome,total_controls,controls_with_labels,controls_with_candidate_evidence,candidate_excerpts,verified_excerpts,api_calls,label_coverage_percent,candidate_evidence_coverage_percent
+Acute Kidney Injury,22,21,15,826,826,22,95.45454545454545,68.18181818181819
+Acute Liver Injury,45,38,29,918,918,34,84.44444444444444,64.44444444444444
+Acute Myocardial Infarction,19,12,5,152,152,11,63.1578947368421,26.31578947368421
+GI Bleed,17,11,7,359,359,9,64.70588235294117,41.1764705882353

@@ -3,3 +3,11 @@ pandas
 numpy
 plotly
 pyarrow
+langgraph==0.2.76
+langchain-core==0.3.83
+langgraph-checkpoint==2.1.2
+langgraph-sdk==0.1.74
+ormsgpack==1.13.1
+requests==2.34.2
+google-genai==3.6.1
+python-dotenv==1.2.4

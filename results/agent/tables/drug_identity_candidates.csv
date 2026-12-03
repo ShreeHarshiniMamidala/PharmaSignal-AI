@@ -1,0 +1,195 @@
+﻿original_drug,candidate_name,metadata_field,exact_normalized_match,approval_status
+Amlodipine,AMLODIPINE BESYLATE,brand_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE 10 mg,brand_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE 2.5 mg,brand_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE 5 mg,brand_name,False,PENDING_REVIEW
+Amlodipine,Amlodipine Besylate,brand_name,False,PENDING_REVIEW
+Amlodipine,Amlodipine Besylate and Benazepril Hydrochloride,brand_name,False,PENDING_REVIEW
+Amlodipine,Amlodipine and Atorvastatin,brand_name,False,PENDING_REVIEW
+Amlodipine,Amlodipine and Benazepril Hydrochloride,brand_name,False,PENDING_REVIEW
+Amlodipine,Amlodipine and Olmesartan Medoxomil,brand_name,False,PENDING_REVIEW
+Amlodipine,Caduet,brand_name,False,PENDING_REVIEW
+Amlodipine,Telmisartan and Amlodipine,brand_name,False,PENDING_REVIEW
+Amlodipine,amlodipine besylate and olmesartan medoxomil,brand_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE AND ATORVASTATIN,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE AND BENAZEPRIL HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE AND OLMESARTAN MEDOXOMIL,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE AND BENAZEPRIL HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE AND OLMESARTAN MEDOXOMIL,generic_name,False,PENDING_REVIEW
+Amlodipine,TELMISARTAN AND AMLODIPINE,generic_name,False,PENDING_REVIEW
+Amlodipine,AMLODIPINE BESYLATE,substance_name,False,PENDING_REVIEW
+Amlodipine,ATORVASTATIN CALCIUM TRIHYDRATE,substance_name,False,PENDING_REVIEW
+Amlodipine,BENAZEPRIL HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+Amlodipine,OLMESARTAN MEDOXOMIL,substance_name,False,PENDING_REVIEW
+Amlodipine,TELMISARTAN,substance_name,False,PENDING_REVIEW
+Caspofungin,CANCIDAS,brand_name,False,PENDING_REVIEW
+Caspofungin,CASPOFUNGIN ACETATE,brand_name,False,PENDING_REVIEW
+Caspofungin,Caspofungin Acetate,brand_name,False,PENDING_REVIEW
+Caspofungin,CASPOFUNGIN ACETATE,generic_name,False,PENDING_REVIEW
+Caspofungin,CASPOFUNGIN ACETATE,substance_name,False,PENDING_REVIEW
+Clindamycin,CLEOCIN PHOSPHATE,brand_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN HYDROCHLORIDE,brand_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PALMITATE HYDROCHLORIDE (Pediatric),brand_name,False,PENDING_REVIEW
+Clindamycin,Cleocin Phosphate,brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin Hydrochloride,brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin Palmitate Hydrochloride (Pediatric),brand_name,False,PENDING_REVIEW
+Clindamycin,"Clindamycin Phoaphate Topical USP, 1%",brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin Phosphate,brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin Phosphate and Benzoyl Peroxide,brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin hydrochloride,brand_name,False,PENDING_REVIEW
+Clindamycin,Clindamycin phosphate,brand_name,False,PENDING_REVIEW
+Clindamycin,XACIATO,brand_name,False,PENDING_REVIEW
+Clindamycin,clindamycin and benzoyl peroxide,brand_name,False,PENDING_REVIEW
+Clindamycin,clindamycin phosphate and benzoyl peroxide,brand_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN AND BENZOYL PEROXIDE,generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN AND BENZOYL PEROXIDE GEL,generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PALMITATE HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC),generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PHOSPHATE,generic_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PHOSPHATE AND BENZOYL PEROXIDE,generic_name,False,PENDING_REVIEW
+Clindamycin,"CLINDAMYCIN PHOSPHATE TOPICAL USP, 1%",generic_name,False,PENDING_REVIEW
+Clindamycin,"CLINDAMYCIN PHOSPHATE USP, 1%",generic_name,False,PENDING_REVIEW
+Clindamycin,"CLINDAMYCIN, BENZOYL PEROXIDE",generic_name,False,PENDING_REVIEW
+Clindamycin,BENZOYL PEROXIDE,substance_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PALMITATE HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+Clindamycin,CLINDAMYCIN PHOSPHATE,substance_name,False,PENDING_REVIEW
+Dicyclomine,DICYCLOMINE HYDROCHLORIDE,brand_name,False,PENDING_REVIEW
+Dicyclomine,Dicyclomine,brand_name,True,PENDING_REVIEW
+Dicyclomine,Dicyclomine Hydrochloride,brand_name,False,PENDING_REVIEW
+Dicyclomine,Dicyclomine hydrochloride,brand_name,False,PENDING_REVIEW
+Dicyclomine,DICYCLOMINE HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Dicyclomine,DICYCLOMINE HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+Diltiazem,Cardizem CD,brand_name,False,PENDING_REVIEW
+Diltiazem,Cartia XT,brand_name,False,PENDING_REVIEW
+Diltiazem,DILTIAZEM HYDROCHLORIDE,brand_name,False,PENDING_REVIEW
+Diltiazem,Diltiazem Hydrochloride,brand_name,False,PENDING_REVIEW
+Diltiazem,Diltiazem Hydrochloride Extended-Release,brand_name,False,PENDING_REVIEW
+Diltiazem,TIADYLT ER,brand_name,False,PENDING_REVIEW
+Diltiazem,diltiazem hydrochloride,brand_name,False,PENDING_REVIEW
+Diltiazem,DILTIAZEM HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Diltiazem,DILTIAZEM HCL,substance_name,False,PENDING_REVIEW
+Diltiazem,DILTIAZEM HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+Ketorolac,KETOROLAC TROMETHAMINE,brand_name,False,PENDING_REVIEW
+Ketorolac,Ketorolac Tromethamine,brand_name,False,PENDING_REVIEW
+Ketorolac,Omidria,brand_name,False,PENDING_REVIEW
+Ketorolac,ketorolac tromethamine,brand_name,False,PENDING_REVIEW
+Ketorolac,KETOROLAC TROMETHAMINE,generic_name,False,PENDING_REVIEW
+Ketorolac,PHENYLEPHRINE AND KETOROLAC,generic_name,False,PENDING_REVIEW
+Ketorolac,KETOROLAC,substance_name,True,PENDING_REVIEW
+Ketorolac,KETOROLAC TROMETHAMINE,substance_name,False,PENDING_REVIEW
+Ketorolac,PHENYLEPHRINE,substance_name,False,PENDING_REVIEW
+Nelfinavir,VIRACEPT,brand_name,False,PENDING_REVIEW
+Nelfinavir,NELFINAVIR MESYLATE,generic_name,False,PENDING_REVIEW
+Nelfinavir,NELFINAVIR MESYLATE,substance_name,False,PENDING_REVIEW
+Nortriptyline,NORTRIPTYLINE HYDROCHLORIDE,brand_name,False,PENDING_REVIEW
+Nortriptyline,Nortriptyline HCL,brand_name,False,PENDING_REVIEW
+Nortriptyline,Nortriptyline Hydrochloride,brand_name,False,PENDING_REVIEW
+Nortriptyline,NORTRIPTYLINE HCL,generic_name,False,PENDING_REVIEW
+Nortriptyline,NORTRIPTYLINE HYDROCHLORIDE,generic_name,False,PENDING_REVIEW
+Nortriptyline,NORTRIPTYLINE HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Anticoagulant Citrate Phosphate Dextrose (CPD) Blood-Pack Units in PL 146 Plastic,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",CPDA-1,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Equate Ready-to-Use Enema Laxative,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",InterSol,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Ionosol MB and Dextrose,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Leader Ready to Use Saline Laxative,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Leukotrap WB System,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",MB CAPS,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Me NaPhos MB Hyo 1,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",NATUREPLEX Enema,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Quality Choice Laxative,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Relief,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM PHOSPHATES,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Sterile Cord Blood Collection Unit (MSC128D),brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Sunmark Saline Single Laxative,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",TERUFLEX BLOOD with Diversion Blood Sampling Arm 70 mL CPDA-1,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",TERUFLEX Blood Anticoagulant Citrate Phosphate Dextrose Adenine (CPDA-1) for Collection of 450mL of Blood,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",TERUFLEX Blood with Diversion Blood Sampling Arm Anticoagulant CPD with OPTISOL Red Cell Preservative for Collection of 450mL of Blood,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",URELLE,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",Uro-MP,brand_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",(SALINE),generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","ANHYDROUS CITRIC ACID, TRISODIUM CITRATE DIHYDRATE, SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE, DEXTROSE MONOHYDRATE, AND ADENINE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",ANTICOAGULANT CITRATE PHOSPHATE DEXTROSE (CPD),generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",ANTICOAGULANT CITRATE PHOSPHATE DEXTROSE ADENINE,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",ANTICOAGULANT CITRATE PHOSPHATE DEXTROSE SOLUTION,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",CPDA-1 BLOOD BAG COLLECTION SYSTEM,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","DEXTROSE MONOHYDRATE, SODIUM LACTATE, POTASSIUM CHLORIDE, MAGNESIUM CHLORIDE, POTASSIUM PHOSPHATE, MONOBASIC, AND SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","DEXTROSE MONOHYDRATE, TRISODIUM CITRATE DIHYDRATE, ANHYDROUS CITRIC ACID, SODIUM PHOSPHATE, MONOBASIC, UNSPECIFIED FORM, SODIUM CHLORIDE, MANNITOL, AND ADENINE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","HYOSCYAMINE SULFATE, METHENAMINE, METHYLENE BLUE, PHENYL SALICYLATE, AND SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","METHENAMINE, SODIUM PHOSPHATE, MONOBASIC, ANHYDROUS, PHENYL SALICYLATE, METHYLENE BLUE AND HYOSCYAMINE SULFATE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","METHENAMINE, SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE, PHENYL SALICYLATE, METHYLENE BLUE, AND HYOSCYAMINE SULFATE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",PLATELET ADDITIVE 3,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, DIBASIC AND SODIUM PHOSPHATE, MONOBASIC, UNSPECIFIED FORM",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, DIBASIC, UNSPECIFIED FORM AND SODIUM PHOSPHATE, MONOBASIC, UNSPECIFIED FORM",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC AND SODIUM PHOSPHATE, DIBASIC, HEPTAHYDRATE",generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM PHOSPHATES,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",URINARY ANTISEPTIC ANTISPASMODIC,generic_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",ADENINE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",ANHYDROUS CITRIC ACID,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",CITRIC ACID MONOHYDRATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",DEXTROSE MONOHYDRATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",HYOSCYAMINE SULFATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",HYOSCYAMINE SULFATE ANHYDROUS,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",MAGNESIUM CHLORIDE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",METHENAMINE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",METHYLENE BLUE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",METHYLENE BLUE ANHYDROUS,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",MONOBASIC POTASSIUM PHOSPHATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",PHENYL SALICYLATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",POTASSIUM CHLORIDE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM ACETATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM CHLORIDE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM CITRATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",SODIUM LACTATE,substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, DIBASIC, HEPTAHYDRATE",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, DIBASIC, UNSPECIFIED FORM",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC",substance_name,True,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC, ANHYDROUS",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC, DIHYDRATE",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic","SODIUM PHOSPHATE, MONOBASIC, UNSPECIFIED FORM",substance_name,False,PENDING_REVIEW
+"Sodium Phosphate, Monobasic",TRISODIUM CITRATE DIHYDRATE,substance_name,False,PENDING_REVIEW
+Tamoxifen,SOLTAMOX,brand_name,False,PENDING_REVIEW
+Tamoxifen,Tamoxifen Citrate,brand_name,False,PENDING_REVIEW
+Tamoxifen,TAMOXIFEN CITRATE,generic_name,False,PENDING_REVIEW
+Tamoxifen,TAMOXIFEN CITRATE,substance_name,False,PENDING_REVIEW
+Valproate,Divalproex Sodium,brand_name,False,PENDING_REVIEW
+Valproate,Valproate Sodium,brand_name,False,PENDING_REVIEW
+Valproate,DIVALPROEX SODIUM,generic_name,False,PENDING_REVIEW
+Valproate,VALPROATE SODIUM,generic_name,False,PENDING_REVIEW
+Valproate,VALPROATE SODIUM,substance_name,False,PENDING_REVIEW
+fluticasone,ADVAIR DISKUS,brand_name,False,PENDING_REVIEW
+fluticasone,Azelastine Hydrochloride and Fluticasone Propionate,brand_name,False,PENDING_REVIEW
+fluticasone,CHILDRENS FLUTICASONE PROPIONATE,brand_name,False,PENDING_REVIEW
+fluticasone,FLONASE SENSIMIST ALLERGY RELIEF,brand_name,False,PENDING_REVIEW
+fluticasone,FLOVENT DISKUS,brand_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE PROPIONATE,brand_name,False,PENDING_REVIEW
+fluticasone,Fluticasone Propionate,brand_name,False,PENDING_REVIEW
+fluticasone,Fluticasone Propionate and Salmeterol,brand_name,False,PENDING_REVIEW
+fluticasone,Fluticasone Propionate and Salmeterol DISKUS,brand_name,False,PENDING_REVIEW
+fluticasone,Fluticasone propionate and Salmeterol,brand_name,False,PENDING_REVIEW
+fluticasone,RUGBY FLUTICASONE PROPIONATE NASAL,brand_name,False,PENDING_REVIEW
+fluticasone,fluticasone propionate and salmeterol,brand_name,False,PENDING_REVIEW
+fluticasone,leader fluticasone propionate,brand_name,False,PENDING_REVIEW
+fluticasone,AZELASTINE HYDROCHLORIDE AND FLUTICASONE PROPIONATE,generic_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE FUROATE,generic_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE PROPIONATE,generic_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE PROPIONATE AND SALMETEROL,generic_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE PROPIONATE NASAL,generic_name,False,PENDING_REVIEW
+fluticasone,AZELASTINE HYDROCHLORIDE,substance_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE FUROATE,substance_name,False,PENDING_REVIEW
+fluticasone,FLUTICASONE PROPIONATE,substance_name,False,PENDING_REVIEW
+fluticasone,SALMETEROL XINAFOATE,substance_name,False,PENDING_REVIEW
+rizatriptan,MAXALT,brand_name,False,PENDING_REVIEW
+rizatriptan,MAXALT-MLT,brand_name,False,PENDING_REVIEW
+rizatriptan,Rizatriptan,brand_name,True,PENDING_REVIEW
+rizatriptan,Rizatriptan Benzoate,brand_name,False,PENDING_REVIEW
+rizatriptan,Rizatriptan Benzoate ODT,brand_name,False,PENDING_REVIEW
+rizatriptan,rizatriptan benzoate,brand_name,False,PENDING_REVIEW
+rizatriptan,RIZATRIPTAN,generic_name,True,PENDING_REVIEW
+rizatriptan,RIZATRIPTAN BENZOATE,generic_name,False,PENDING_REVIEW
+rizatriptan,RIZATRIPTAN BENZOATE ODT,generic_name,False,PENDING_REVIEW
+rizatriptan,RIZATRIPTAN BENZOATE,substance_name,False,PENDING_REVIEW

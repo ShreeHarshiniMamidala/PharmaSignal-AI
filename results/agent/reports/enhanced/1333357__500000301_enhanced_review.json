@@ -1,0 +1,3805 @@
+{
+  "control_key": "1333357__500000301",
+  "valid_request": true,
+  "error": "",
+  "evidence": {
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "evaluation_period": "2026 Q1",
+    "model_evidence": [
+      {
+        "method": "Logistic Regression",
+        "model_score": 0.09699697984904837,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      },
+      {
+        "method": "Random Forest",
+        "model_score": 0.424,
+        "predicted_label": 0,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      },
+      {
+        "method": "Gradient Boosting",
+        "model_score": 0.6014605100930588,
+        "predicted_label": 1,
+        "classification_threshold": 0.5,
+        "source": "results/round2/tables/classification_control_predictions.csv"
+      }
+    ],
+    "statistical_evidence": {
+      "ror": 1.0519107551487414,
+      "prr": 1.0517745064475634,
+      "ic": 0.07274832180929701,
+      "ror_ci_lower": 0.14763161942344555,
+      "ror_ci_upper": 7.495116839596683,
+      "aggregation": "Outcome-level union of unique reports",
+      "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+      "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    },
+    "reporting_support": {
+      "observed_pair_reports": 1,
+      "expected_pair_count": 0.9508249582033822,
+      "total_reports": 369049,
+      "drug_report_count": 381,
+      "outcome_report_count": 921,
+      "minimum_support_threshold": 5,
+      "meets_minimum_support": false,
+      "low_support_warning": true,
+      "contingency_table": {
+        "a": 1,
+        "b": 380,
+        "c": 920,
+        "d": 367748
+      },
+      "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    },
+    "ranking_evidence": [
+      {
+        "method": "Logistic Regression",
+        "strategy": "ML_Existing",
+        "score": 0.0969969798490483,
+        "rank": 65,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "Random Forest",
+        "strategy": "ML_Existing",
+        "score": 0.424,
+        "rank": 69,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "Gradient Boosting",
+        "strategy": "ML_Existing",
+        "score": 0.6014605100930588,
+        "rank": 70,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "ROR",
+        "strategy": "C_Outcome_Level",
+        "score": 1.0519107551487414,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "PRR",
+        "strategy": "C_Outcome_Level",
+        "score": 1.0517745064475634,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      },
+      {
+        "method": "IC",
+        "strategy": "C_Outcome_Level",
+        "score": 0.07274832180929701,
+        "rank": 99,
+        "ranking_population": 103,
+        "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+      }
+    ],
+    "model_disagreement": {
+      "positive_model_votes": 1,
+      "negative_model_votes": 2,
+      "models_disagree": true,
+      "minimum_model_score": 0.09699697984904837,
+      "maximum_model_score": 0.6014605100930588,
+      "score_range": 0.5044635302440104,
+      "interpretation": "Model agreement does not establish clinical safety or causality."
+    },
+    "limitations": [
+      "FAERS spontaneous reports do not establish causality.",
+      "Model scores are not patient-level risk probabilities.",
+      "Negative predictions do not establish drug safety.",
+      "Low reporting support requires cautious interpretation.",
+      "Rankings are relative to 103 evaluated reference controls.",
+      "Human pharmacovigilance review is required."
+    ]
+  },
+  "review_type": "EXTENDED_REVIEW",
+  "review_reasons": [
+    "LOW_REPORTING_SUPPORT",
+    "MODEL_DISAGREEMENT",
+    "ROR_INTERVAL_INCLUDES_NULL",
+    "POST_PERIOD_REGULATORY_EVIDENCE"
+  ],
+  "investigation_actions": [
+    "Review the underlying FAERS reports.",
+    "Compare ML and statistical evidence.",
+    "Obtain human pharmacovigilance assessment.",
+    "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+    "Investigate conflicting model predictions and reporting features.",
+    "Interpret disproportionality cautiously because the ROR interval includes 1.",
+    "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+    "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+  ],
+  "report": {
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "evaluation_period": "2026 Q1",
+    "review_type": "EXTENDED_REVIEW",
+    "review_reasons": [
+      "LOW_REPORTING_SUPPORT",
+      "MODEL_DISAGREEMENT",
+      "ROR_INTERVAL_INCLUDES_NULL",
+      "POST_PERIOD_REGULATORY_EVIDENCE"
+    ],
+    "investigation_actions": [
+      "Review the underlying FAERS reports.",
+      "Compare ML and statistical evidence.",
+      "Obtain human pharmacovigilance assessment.",
+      "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+      "Investigate conflicting model predictions and reporting features.",
+      "Interpret disproportionality cautiously because the ROR interval includes 1.",
+      "Review the retrieved candidate label passages in their complete clinical and formulation-specific context.",
+      "Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels."
+    ],
+    "evidence": {
+      "control_key": "1333357__500000301",
+      "drug": "Busulfan",
+      "outcome": "Acute Liver Injury",
+      "evaluation_period": "2026 Q1",
+      "model_evidence": [
+        {
+          "method": "Logistic Regression",
+          "model_score": 0.09699697984904837,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        },
+        {
+          "method": "Random Forest",
+          "model_score": 0.424,
+          "predicted_label": 0,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        },
+        {
+          "method": "Gradient Boosting",
+          "model_score": 0.6014605100930588,
+          "predicted_label": 1,
+          "classification_threshold": 0.5,
+          "source": "results/round2/tables/classification_control_predictions.csv"
+        }
+      ],
+      "statistical_evidence": {
+        "ror": 1.0519107551487414,
+        "prr": 1.0517745064475634,
+        "ic": 0.07274832180929701,
+        "ror_ci_lower": 0.14763161942344555,
+        "ror_ci_upper": 7.495116839596683,
+        "aggregation": "Outcome-level union of unique reports",
+        "ic_definition": "Unshrunk log2 observed-to-expected ratio",
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      },
+      "reporting_support": {
+        "observed_pair_reports": 1,
+        "expected_pair_count": 0.9508249582033822,
+        "total_reports": 369049,
+        "drug_report_count": 381,
+        "outcome_report_count": 921,
+        "minimum_support_threshold": 5,
+        "meets_minimum_support": false,
+        "low_support_warning": true,
+        "contingency_table": {
+          "a": 1,
+          "b": 380,
+          "c": 920,
+          "d": 367748
+        },
+        "source": "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+      },
+      "ranking_evidence": [
+        {
+          "method": "Logistic Regression",
+          "strategy": "ML_Existing",
+          "score": 0.0969969798490483,
+          "rank": 65,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "Random Forest",
+          "strategy": "ML_Existing",
+          "score": 0.424,
+          "rank": 69,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "Gradient Boosting",
+          "strategy": "ML_Existing",
+          "score": 0.6014605100930588,
+          "rank": 70,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "ROR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0519107551487414,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "PRR",
+          "strategy": "C_Outcome_Level",
+          "score": 1.0517745064475634,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        },
+        {
+          "method": "IC",
+          "strategy": "C_Outcome_Level",
+          "score": 0.07274832180929701,
+          "rank": 99,
+          "ranking_population": 103,
+          "source": "results/round2/tables/final_aligned_ranked_controls.csv"
+        }
+      ],
+      "model_disagreement": {
+        "positive_model_votes": 1,
+        "negative_model_votes": 2,
+        "models_disagree": true,
+        "minimum_model_score": 0.09699697984904837,
+        "maximum_model_score": 0.6014605100930588,
+        "score_range": 0.5044635302440104,
+        "interpretation": "Model agreement does not establish clinical safety or causality."
+      },
+      "limitations": [
+        "FAERS spontaneous reports do not establish causality.",
+        "Model scores are not patient-level risk probabilities.",
+        "Negative predictions do not establish drug safety.",
+        "Low reporting support requires cautious interpretation.",
+        "Rankings are relative to 103 evaluated reference controls.",
+        "Human pharmacovigilance review is required."
+      ]
+    },
+    "sources": [
+      "results/agent/retrieval_v2/external_label_evidence_all.json",
+      "results/round2/tables/classification_control_predictions.csv",
+      "results/round2/tables/final_aligned_ranked_controls.csv",
+      "results/round2/tables/outcome_level_scores_2026_Q1.csv"
+    ],
+    "external_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+    "generation_method": "DETERMINISTIC_REGULATORY_ENHANCED",
+    "human_review_required": true,
+    "causality_established": false,
+    "internal_review_type": "EXTENDED_REVIEW",
+    "internal_review_reasons": [
+      "LOW_REPORTING_SUPPORT",
+      "MODEL_DISAGREEMENT",
+      "ROR_INTERVAL_INCLUDES_NULL"
+    ],
+    "regulatory_review_reasons": [
+      "POST_PERIOD_REGULATORY_EVIDENCE"
+    ],
+    "regulatory_evidence": {
+      "control_key": "1333357__500000301",
+      "drug": "Busulfan",
+      "outcome": "Acute Liver Injury",
+      "retrieval_version": 2,
+      "identity_policy_version": 2,
+      "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+      "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+      "retrieved_at": "2026-11-26T07:04:52.710321+00:00",
+      "source": "openFDA Drug Label API",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+      "documents_examined": 9,
+      "candidate_excerpt_count": 32,
+      "alias_document_count": 0,
+      "label_available": true,
+      "candidate_evidence_available": true,
+      "earlier_dated_excerpt_count": 29,
+      "post_period_excerpt_count": 3,
+      "unknown_date_excerpt_count": 0,
+      "temporal_cutoff": "2026-03-31",
+      "documents": [
+        {
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Eugia US LLC"
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+          "effective_time": "20260729",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Sagent Pharmaceuticals"
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "temporal_status": "AFTER_EVALUATION_PERIOD"
+        },
+        {
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "MYLERAN"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Waylis Therapeutics LLC"
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+          "effective_time": "20210614",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Meitheal Pharmaceuticals Inc."
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+          "effective_time": "20200923",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Amneal Pharmaceuticals LLC"
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+          "effective_time": "20210809",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "BUSULFAN"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Hospira, Inc."
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+          "effective_time": "20220518",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Pharmascience Inc."
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+          "effective_time": "20210614",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Meitheal Pharmaceuticals Inc."
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        },
+        {
+          "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+          "effective_time": "20240105",
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "generic_names": [
+            "BUSULFAN"
+          ],
+          "brand_names": [
+            "Busulfan"
+          ],
+          "substance_names": [
+            "BUSULFAN"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_policy_version": 2,
+          "manufacturer_names": [
+            "Accord Healthcare, Inc"
+          ],
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF"
+        }
+      ],
+      "all_excerpts": [
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+          "start_offset": 6,
+          "end_offset": 468,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "citation_id": "REG-1333357__500000301-0001",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death ≤100d =4.1% (3/73) No Report Acute ≥ Grade 2 =35% Chronic = 41% (30/73) 1 death fr",
+          "start_offset": 5845,
+          "end_offset": 6307,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "citation_id": "REG-1333357__500000301-0002",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5006,
+          "end_offset": 5468,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "citation_id": "REG-1333357__500000301-0003",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+          "start_offset": 8,
+          "end_offset": 470,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+          "effective_time": "20260729",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "citation_id": "REG-1333357__500000301-0004",
+          "temporal_status": "AFTER_EVALUATION_PERIOD",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death ≤ 100d = 4.1% (3/73) No Report Acute ≥ Grade 2 = 35% Chronic = 41% (30/73) 1 death",
+          "start_offset": 5916,
+          "end_offset": 6378,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+          "effective_time": "20260729",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "citation_id": "REG-1333357__500000301-0005",
+          "temporal_status": "AFTER_EVALUATION_PERIOD",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "20 had not recovered to an ANC > 0.5 x 10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5195,
+          "end_offset": 5657,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+          "effective_time": "20260729",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+          "citation_id": "REG-1333357__500000301-0006",
+          "temporal_status": "AFTER_EVALUATION_PERIOD",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "hepatotoxicity",
+          "excerpt": "and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has ",
+          "start_offset": 4621,
+          "end_offset": 5075,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0007",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors",
+          "start_offset": 3952,
+          "end_offset": 4414,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0008",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": " has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with ",
+          "start_offset": 4226,
+          "end_offset": 4688,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0009",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul",
+          "start_offset": 4668,
+          "end_offset": 5130,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0010",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "urinol. Hepatic Effects Esophageal varices have been reported in patients receiving continuous busulfan and thioguanine therapy for treatment of chronic myelogenous leukemia (see PRECAUTIONS: Drug Interactions). Hepatic veno-occlusive disease has been observed in patients receiving busulfan (see WARNINGS). Miscellaneous Other reported adverse reactions include: urticaria, erythema multiforme, erythema nodosum, alopecia, porphyria cutanea tarda, excessive dry",
+          "start_offset": 2889,
+          "end_offset": 3351,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0011",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "f reporting, or potential causal connection to busulfan. Blood and Lymphatic: Aplastic anemia. Eye: Cataracts, corneal thinning, lens changes. Hepatobiliary Tract and Pancreas: Centrilobular sinusoidal fibrosis, hepatic veno-occlusive disease, hepatocellular atrophy, hepatocellular necrosis, hyperbilirubinemia (see WARNINGS). Non-site Specific: Infection, mucositis, sepsis. Respiratory: Pneumonia. Skin: Rash. An increased local cutaneous reaction has been ob",
+          "start_offset": 4085,
+          "end_offset": 4547,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0012",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "hepatotoxicity",
+          "excerpt": " of which showed evidence of nodular regenerative hyperplasia. Duration of combination therapy prior to the appearance of esophageal varices ranged from 6 to 45 months. With the present analysis of the data, no cases of hepatotoxicity have appeared in the busulfan-alone arm of the study. Long-term continuous therapy with thioguanine and busulfan should be used with caution. Busulfan-induced pulmonary toxicity may be additive to the effects produced b",
+          "start_offset": 3861,
+          "end_offset": 4315,
+          "section": "precautions",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0013",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "hepatotoxicity",
+          "excerpt": " of which showed evidence of nodular regenerative hyperplasia. Duration of combination therapy prior to the appearance of esophageal varices ranged from 6 to 45 months. With the present analysis of the data, no cases of hepatotoxicity have appeared in the busulfan-alone arm of the study. Long-term continuous therapy with thioguanine and busulfan should be used with caution. Busulfan-induced pulmonary toxicity may be additive to the effects produced b",
+          "start_offset": 432,
+          "end_offset": 886,
+          "section": "drug_interactions",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0014",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+          "start_offset": 8,
+          "end_offset": 470,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "citation_id": "REG-1333357__500000301-0015",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+          "start_offset": 5866,
+          "end_offset": 6328,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "citation_id": "REG-1333357__500000301-0016",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 4999,
+          "end_offset": 5461,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+          "citation_id": "REG-1333357__500000301-0017",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 ) ] Seizures [see Warnings and Precautions ( 5.2 ) ] Hepatic Veno-Occlusive Disease (HVOD) [ see Warnings and Precautions ( 5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4) ] Cardiac Tamponade [see Warnings and Precautions ( 5.5 ) ] Bronchopulmonary Dysplasia [see Warnings and Precauti",
+          "start_offset": 10,
+          "end_offset": 472,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+          "effective_time": "20200923",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "citation_id": "REG-1333357__500000301-0018",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "Pulmonary Hemorrhagic Cystitis Seizure No Report Deaths =4.9% Acute ≥ Grade 2 GVHD =22% (13/58 at risk) Chronic GVHD =31% (14/45 at risk) No Report No Report No Report 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease",
+          "start_offset": 6707,
+          "end_offset": 6998,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+          "effective_time": "20200923",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "citation_id": "REG-1333357__500000301-0019",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5007,
+          "end_offset": 5469,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+          "effective_time": "20200923",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+          "citation_id": "REG-1333357__500000301-0020",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+          "start_offset": 6,
+          "end_offset": 468,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+          "effective_time": "20210809",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "citation_id": "REG-1333357__500000301-0021",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "ndomized, controlled trials utilizing a high dose oral busulfan­-containing conditioning regimen that were identified in a literature review. Clift CML Chronic Phase TRM TRM = Transplantation Related Mortality VOD VOD = Veno-Occlusive Disease of the liver GVHD GVHD = Graft versus Host Disease Pulmonary Hemorrhagic Cystitis Seizure Death ≤100d=4.1% (3/73) No Report Acute≥Grade 2=35% Chronic=41% (30/73) 1 death from Idiopathic Interstitial Pneumonitis And 1 de",
+          "start_offset": 5916,
+          "end_offset": 6378,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+          "effective_time": "20210809",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "citation_id": "REG-1333357__500000301-0022",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5×10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5162,
+          "end_offset": 5624,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+          "effective_time": "20210809",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+          "citation_id": "REG-1333357__500000301-0023",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+          "start_offset": 6,
+          "end_offset": 468,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+          "effective_time": "20220518",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "citation_id": "REG-1333357__500000301-0024",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "VOD GVHD Pulmonary Hemorrhagic Cystitis Seizure No Report Deaths =4.9% Acute≥Grade 2 GVHD=22% (13/58 at risk) Chronic GVHD =31% (14/45 at risk) No Report No Report No Report TRM = Transplantation Related Mortality VOD = Veno-Occlusive Disease of the liver GVHD = Graft versus Host Disease",
+          "start_offset": 6750,
+          "end_offset": 7038,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+          "effective_time": "20220518",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "citation_id": "REG-1333357__500000301-0025",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5173,
+          "end_offset": 5635,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+          "effective_time": "20220518",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+          "citation_id": "REG-1333357__500000301-0026",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+          "start_offset": 8,
+          "end_offset": 470,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "citation_id": "REG-1333357__500000301-0027",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+          "start_offset": 5866,
+          "end_offset": 6328,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "citation_id": "REG-1333357__500000301-0028",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 4999,
+          "end_offset": 5461,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+          "effective_time": "20210614",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+          "citation_id": "REG-1333357__500000301-0029",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3 ) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precautions ",
+          "start_offset": 6,
+          "end_offset": 468,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+          "effective_time": "20240105",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "citation_id": "REG-1333357__500000301-0030",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Seizure Cystitis Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+          "start_offset": 5884,
+          "end_offset": 6346,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+          "effective_time": "20240105",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "citation_id": "REG-1333357__500000301-0031",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+          "start_offset": 5165,
+          "end_offset": 5627,
+          "section": "use_in_specific_populations",
+          "section_index": 0,
+          "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+          "effective_time": "20240105",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+          "citation_id": "REG-1333357__500000301-0032",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      ],
+      "display_excerpts": [
+        {
+          "matched_keyword": "hepatotoxicity",
+          "excerpt": "and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has ",
+          "start_offset": 4621,
+          "end_offset": 5075,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0007",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors",
+          "start_offset": 3952,
+          "end_offset": 4414,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0008",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": " has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with ",
+          "start_offset": 4226,
+          "end_offset": 4688,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0009",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul",
+          "start_offset": 4668,
+          "end_offset": 5130,
+          "section": "warnings",
+          "section_index": 0,
+          "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+          "effective_time": "20250108",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+          "citation_id": "REG-1333357__500000301-0010",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "ORAL"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        },
+        {
+          "matched_keyword": "veno-occlusive disease",
+          "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+          "start_offset": 6,
+          "end_offset": 468,
+          "section": "adverse_reactions",
+          "section_index": 0,
+          "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "effective_time": "20240627",
+          "source": "openFDA Drug Label API",
+          "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+          "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+          "citation_id": "REG-1333357__500000301-0001",
+          "temporal_status": "ON_OR_BEFORE_CUTOFF",
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "identity_matches": [
+            {
+              "field": "generic_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            },
+            {
+              "field": "substance_name",
+              "name": "BUSULFAN",
+              "match_type": "EXACT_INGREDIENT",
+              "original_drug": "Busulfan",
+              "identity_policy_version": 2
+            }
+          ],
+          "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+        }
+      ],
+      "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment.",
+      "retrieval_error": null,
+      "snapshot_sha256": "ccfa387ebf6fa487c7eb3d63d3797cf8aa01661056b34cfc7b0ce4d5a841db13",
+      "snapshot_source": "results/agent/retrieval_v2/external_label_evidence_all.json",
+      "clinical_relevance_validated": false,
+      "causality_established": false,
+      "human_review_required": true,
+      "limitations": [
+        "Keyword matches are candidate evidence, not clinical conclusions.",
+        "Missing evidence does not establish drug safety.",
+        "Ingredient identity matching does not establish formulation or route equivalence.",
+        "Label effective dates do not independently establish historical availability.",
+        "Post-period evidence must not be used to revise historical model performance.",
+        "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+        "The snapshot is not refreshed during an investigation.",
+        "Human pharmacovigilance review is mandatory."
+      ],
+      "package_sha256": "9851fa7af5e0642ce29c843bbfaeb665fd48e56c731e6d07b5ceae52012f2ef6"
+    },
+    "regulatory_citation_ids": [
+      "REG-1333357__500000301-0007",
+      "REG-1333357__500000301-0008",
+      "REG-1333357__500000301-0009",
+      "REG-1333357__500000301-0010",
+      "REG-1333357__500000301-0001"
+    ],
+    "clinical_relevance_validated": false
+  },
+  "report_markdown": "# PharmaSignal AI - Safety Review\n\n**Drug:** Busulfan\n**Outcome:** Acute Liver Injury\n**Period:** 2026 Q1\n**Control:** 1333357__500000301\n**Review type:** EXTENDED_REVIEW\n\n## Machine Learning Evidence\n\n| Model | Score | Prediction |\n|---|---:|---|\n| Logistic Regression | 0.0970 | Negative |\n| Random Forest | 0.4240 | Negative |\n| Gradient Boosting | 0.6015 | Positive |\n\n## Statistical Evidence\n\n- ROR: 1.0519\n- PRR: 1.0518\n- IC: 0.0727\n- ROR 95% confidence interval: 0.1476 to 7.4951\n- Aggregation: Outcome-level union of unique reports\n- IC definition: Unshrunk log2 observed-to-expected ratio\n\n## Reporting Support\n\n- Observed reports: 1\n- Expected reports: 0.9508\n- Total reports: 369049\n- Minimum support: 5\n- Low support: True\n\n## Signal Rankings\n\n| Method | Rank | Population |\n|---|---:|---:|\n| Logistic Regression | 65 | 103 |\n| Random Forest | 69 | 103 |\n| Gradient Boosting | 70 | 103 |\n| ROR | 99 | 103 |\n| PRR | 99 | 103 |\n| IC | 99 | 103 |\n\n## Model Agreement\n\n- Positive model votes: 1/3\n- Negative model votes: 2/3\n- Models disagree: True\n\n## Investigation Reasons\n\n- Low Reporting Support\n- Model Disagreement\n- Ror Interval Includes Null\n- Post Period Regulatory Evidence\n\n## Recommended Investigation Actions\n\n- Review the underlying FAERS reports.\n- Compare ML and statistical evidence.\n- Obtain human pharmacovigilance assessment.\n- Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.\n- Investigate conflicting model predictions and reporting features.\n- Interpret disproportionality cautiously because the ROR interval includes 1.\n- Review the retrieved candidate label passages in their complete clinical and formulation-specific context.\n- Separate post-period regulatory evidence from historical model evaluation. Do not revise historical performance using later labels.\n\n## Regulatory Evidence\n\n**Retrieval version:** V2\n**Retrieval mode:** VALIDATED_OFFLINE_SNAPSHOT\n**Retrieval status:** KEYWORD_EVIDENCE_FOUND\n**Retrieved at:** 2026-11-26T07:04:52.710321+00:00\n**Documents examined:** 9\n**Candidate excerpts:** 32\n**Earlier-dated excerpts:** 29\n**Post-period excerpts:** 3\n**Unknown-date excerpts:** 0\n**Documents using controlled aliases:** 0\n\nCandidate label passages were retrieved. Clinical relevance requires human assessment.\n\n### Selected Candidate Label Passages\n\nThese passages are selected by deterministic display rules. Their clinical relevance has not been independently validated.\n\n#### REG-1333357__500000301-0007\n\n**Label section:** warnings\n**Matched keyword:** hepatotoxicity\n**Effective date:** 20250108\n**Temporal status:** ON_OR_BEFORE_CUTOFF\n**Administration route:** ORAL\n**Document ID:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n> and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has \n\n[DailyMed reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c)\n\n[openFDA source query](https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10)\n\n#### REG-1333357__500000301-0008\n\n**Label section:** warnings\n**Matched keyword:** veno-occlusive disease\n**Effective date:** 20250108\n**Temporal status:** ON_OR_BEFORE_CUTOFF\n**Administration route:** ORAL\n**Document ID:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n> g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors\n\n[DailyMed reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c)\n\n[openFDA source query](https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10)\n\n#### REG-1333357__500000301-0009\n\n**Label section:** warnings\n**Matched keyword:** veno-occlusive disease\n**Effective date:** 20250108\n**Temporal status:** ON_OR_BEFORE_CUTOFF\n**Administration route:** ORAL\n**Document ID:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n>  has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with \n\n[DailyMed reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c)\n\n[openFDA source query](https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10)\n\n#### REG-1333357__500000301-0010\n\n**Label section:** warnings\n**Matched keyword:** veno-occlusive disease\n**Effective date:** 20250108\n**Temporal status:** ON_OR_BEFORE_CUTOFF\n**Administration route:** ORAL\n**Document ID:** da6a0ae8-6165-4e4f-b759-600cd940d252\n\n> t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul\n\n[DailyMed reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c)\n\n[openFDA source query](https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10)\n\n#### REG-1333357__500000301-0001\n\n**Label section:** adverse_reactions\n**Matched keyword:** veno-occlusive disease\n**Effective date:** 20240627\n**Temporal status:** ON_OR_BEFORE_CUTOFF\n**Administration route:** INTRAVENOUS\n**Document ID:** 06883ac0-4b2a-4f26-89bf-512d37b9ba7f\n\n> RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (\n\n[DailyMed reference](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f)\n\n[openFDA source query](https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10)\n\n### Regulatory Evidence Limitations\n\n- Keyword matches are candidate evidence, not clinical conclusions.\n- Missing evidence does not establish drug safety.\n- Ingredient identity matching does not establish formulation or route equivalence.\n- Label effective dates do not independently establish historical availability.\n- Post-period evidence must not be used to revise historical model performance.\n- Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.\n- The snapshot is not refreshed during an investigation.\n- Human pharmacovigilance review is mandatory.\n\n**Snapshot fingerprint:**\n\n`ccfa387ebf6fa487c7eb3d63d3797cf8aa01661056b34cfc7b0ce4d5a841db13`\n\n## Limitations\n\n- FAERS spontaneous reports do not establish causality.\n- Model scores are not patient-level risk probabilities.\n- Negative predictions do not establish drug safety.\n- Low reporting support requires cautious interpretation.\n- Rankings are relative to 103 evaluated reference controls.\n- Human pharmacovigilance review is required.\n\n## Evidence Sources\n\n- `results/agent/retrieval_v2/external_label_evidence_all.json`\n- `results/round2/tables/classification_control_predictions.csv`\n- `results/round2/tables/final_aligned_ranked_controls.csv`\n- `results/round2/tables/outcome_level_scores_2026_Q1.csv`\n\n## Final Review Status\n\n**Human review required.**\n\nThis report supports signal investigation. It does not establish or exclude a causal drug-outcome relationship.",
+  "verification_passed": true,
+  "verification_errors": [],
+  "execution_trace": [
+    "validate_request",
+    "retrieve_evidence",
+    "retrieve_regulatory_evidence",
+    "assess_combined_evidence",
+    "enhanced_extended_review",
+    "generate_enhanced_report",
+    "verify_enhanced_report"
+  ],
+  "status": "HUMAN_REVIEW_REQUIRED",
+  "regulatory_evidence": {
+    "control_key": "1333357__500000301",
+    "drug": "Busulfan",
+    "outcome": "Acute Liver Injury",
+    "retrieval_version": 2,
+    "identity_policy_version": 2,
+    "retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+    "retrieval_status": "KEYWORD_EVIDENCE_FOUND",
+    "retrieved_at": "2026-11-26T07:04:52.710321+00:00",
+    "source": "openFDA Drug Label API",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+    "documents_examined": 9,
+    "candidate_excerpt_count": 32,
+    "alias_document_count": 0,
+    "label_available": true,
+    "candidate_evidence_available": true,
+    "earlier_dated_excerpt_count": 29,
+    "post_period_excerpt_count": 3,
+    "unknown_date_excerpt_count": 0,
+    "temporal_cutoff": "2026-03-31",
+    "documents": [
+      {
+        "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "effective_time": "20240627",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Eugia US LLC"
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+        "effective_time": "20260729",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Sagent Pharmaceuticals"
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "temporal_status": "AFTER_EVALUATION_PERIOD"
+      },
+      {
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "MYLERAN"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "ORAL"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Waylis Therapeutics LLC"
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+        "effective_time": "20210614",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+        "effective_time": "20200923",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Amneal Pharmaceuticals LLC"
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+        "effective_time": "20210809",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "BUSULFAN"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Hospira, Inc."
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+        "effective_time": "20220518",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Pharmascience Inc."
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+        "effective_time": "20210614",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      },
+      {
+        "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+        "effective_time": "20240105",
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "generic_names": [
+          "BUSULFAN"
+        ],
+        "brand_names": [
+          "Busulfan"
+        ],
+        "substance_names": [
+          "BUSULFAN"
+        ],
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_policy_version": 2,
+        "manufacturer_names": [
+          "Accord Healthcare, Inc"
+        ],
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF"
+      }
+    ],
+    "all_excerpts": [
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+        "start_offset": 6,
+        "end_offset": 468,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "effective_time": "20240627",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "citation_id": "REG-1333357__500000301-0001",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death ≤100d =4.1% (3/73) No Report Acute ≥ Grade 2 =35% Chronic = 41% (30/73) 1 death fr",
+        "start_offset": 5845,
+        "end_offset": 6307,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "effective_time": "20240627",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "citation_id": "REG-1333357__500000301-0002",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5006,
+        "end_offset": 5468,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "effective_time": "20240627",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "citation_id": "REG-1333357__500000301-0003",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+        "start_offset": 8,
+        "end_offset": 470,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+        "effective_time": "20260729",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "citation_id": "REG-1333357__500000301-0004",
+        "temporal_status": "AFTER_EVALUATION_PERIOD",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death ≤ 100d = 4.1% (3/73) No Report Acute ≥ Grade 2 = 35% Chronic = 41% (30/73) 1 death",
+        "start_offset": 5916,
+        "end_offset": 6378,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+        "effective_time": "20260729",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "citation_id": "REG-1333357__500000301-0005",
+        "temporal_status": "AFTER_EVALUATION_PERIOD",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "20 had not recovered to an ANC > 0.5 x 10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5195,
+        "end_offset": 5657,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "document_id": "a0e8a92a-a9df-4164-9295-900c44639b5f",
+        "effective_time": "20260729",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203",
+        "citation_id": "REG-1333357__500000301-0006",
+        "temporal_status": "AFTER_EVALUATION_PERIOD",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has ",
+        "start_offset": 4621,
+        "end_offset": 5075,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0007",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors",
+        "start_offset": 3952,
+        "end_offset": 4414,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0008",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": " has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with ",
+        "start_offset": 4226,
+        "end_offset": 4688,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0009",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul",
+        "start_offset": 4668,
+        "end_offset": 5130,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0010",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "urinol. Hepatic Effects Esophageal varices have been reported in patients receiving continuous busulfan and thioguanine therapy for treatment of chronic myelogenous leukemia (see PRECAUTIONS: Drug Interactions). Hepatic veno-occlusive disease has been observed in patients receiving busulfan (see WARNINGS). Miscellaneous Other reported adverse reactions include: urticaria, erythema multiforme, erythema nodosum, alopecia, porphyria cutanea tarda, excessive dry",
+        "start_offset": 2889,
+        "end_offset": 3351,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0011",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "f reporting, or potential causal connection to busulfan. Blood and Lymphatic: Aplastic anemia. Eye: Cataracts, corneal thinning, lens changes. Hepatobiliary Tract and Pancreas: Centrilobular sinusoidal fibrosis, hepatic veno-occlusive disease, hepatocellular atrophy, hepatocellular necrosis, hyperbilirubinemia (see WARNINGS). Non-site Specific: Infection, mucositis, sepsis. Respiratory: Pneumonia. Skin: Rash. An increased local cutaneous reaction has been ob",
+        "start_offset": 4085,
+        "end_offset": 4547,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0012",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": " of which showed evidence of nodular regenerative hyperplasia. Duration of combination therapy prior to the appearance of esophageal varices ranged from 6 to 45 months. With the present analysis of the data, no cases of hepatotoxicity have appeared in the busulfan-alone arm of the study. Long-term continuous therapy with thioguanine and busulfan should be used with caution. Busulfan-induced pulmonary toxicity may be additive to the effects produced b",
+        "start_offset": 3861,
+        "end_offset": 4315,
+        "section": "precautions",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0013",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": " of which showed evidence of nodular regenerative hyperplasia. Duration of combination therapy prior to the appearance of esophageal varices ranged from 6 to 45 months. With the present analysis of the data, no cases of hepatotoxicity have appeared in the busulfan-alone arm of the study. Long-term continuous therapy with thioguanine and busulfan should be used with caution. Busulfan-induced pulmonary toxicity may be additive to the effects produced b",
+        "start_offset": 432,
+        "end_offset": 886,
+        "section": "drug_interactions",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0014",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+        "start_offset": 8,
+        "end_offset": 470,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "citation_id": "REG-1333357__500000301-0015",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+        "start_offset": 5866,
+        "end_offset": 6328,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "citation_id": "REG-1333357__500000301-0016",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 4999,
+        "end_offset": 5461,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "document_id": "ebe3b619-0e7a-42fc-bb7b-f219b900597b",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e68ab21-19bd-4b7e-b8d0-bf284d5af183",
+        "citation_id": "REG-1333357__500000301-0017",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 ) ] Seizures [see Warnings and Precautions ( 5.2 ) ] Hepatic Veno-Occlusive Disease (HVOD) [ see Warnings and Precautions ( 5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4) ] Cardiac Tamponade [see Warnings and Precautions ( 5.5 ) ] Bronchopulmonary Dysplasia [see Warnings and Precauti",
+        "start_offset": 10,
+        "end_offset": 472,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+        "effective_time": "20200923",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "citation_id": "REG-1333357__500000301-0018",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "Pulmonary Hemorrhagic Cystitis Seizure No Report Deaths =4.9% Acute ≥ Grade 2 GVHD =22% (13/58 at risk) Chronic GVHD =31% (14/45 at risk) No Report No Report No Report 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease",
+        "start_offset": 6707,
+        "end_offset": 6998,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+        "effective_time": "20200923",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "citation_id": "REG-1333357__500000301-0019",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5007,
+        "end_offset": 5469,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "document_id": "973e7d91-192a-4dea-9056-4f98c37cdc6f",
+        "effective_time": "20200923",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9448da-37ad-4609-9aef-eedf8be0f69c",
+        "citation_id": "REG-1333357__500000301-0020",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+        "start_offset": 6,
+        "end_offset": 468,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+        "effective_time": "20210809",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "citation_id": "REG-1333357__500000301-0021",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "ndomized, controlled trials utilizing a high dose oral busulfan­-containing conditioning regimen that were identified in a literature review. Clift CML Chronic Phase TRM TRM = Transplantation Related Mortality VOD VOD = Veno-Occlusive Disease of the liver GVHD GVHD = Graft versus Host Disease Pulmonary Hemorrhagic Cystitis Seizure Death ≤100d=4.1% (3/73) No Report Acute≥Grade 2=35% Chronic=41% (30/73) 1 death from Idiopathic Interstitial Pneumonitis And 1 de",
+        "start_offset": 5916,
+        "end_offset": 6378,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+        "effective_time": "20210809",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "citation_id": "REG-1333357__500000301-0022",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5×10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5162,
+        "end_offset": 5624,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "document_id": "1e2080b5-8c77-4eb1-95bf-4cbd86c27995",
+        "effective_time": "20210809",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9c7f0dc-988d-466e-8031-400ec4f60f21",
+        "citation_id": "REG-1333357__500000301-0023",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+        "start_offset": 6,
+        "end_offset": 468,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+        "effective_time": "20220518",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "citation_id": "REG-1333357__500000301-0024",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "VOD GVHD Pulmonary Hemorrhagic Cystitis Seizure No Report Deaths =4.9% Acute≥Grade 2 GVHD=22% (13/58 at risk) Chronic GVHD =31% (14/45 at risk) No Report No Report No Report TRM = Transplantation Related Mortality VOD = Veno-Occlusive Disease of the liver GVHD = Graft versus Host Disease",
+        "start_offset": 6750,
+        "end_offset": 7038,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+        "effective_time": "20220518",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "citation_id": "REG-1333357__500000301-0025",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5173,
+        "end_offset": 5635,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "document_id": "df501797-3c7e-5ae2-e053-2995a90a99e8",
+        "effective_time": "20220518",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0fe44f9-7747-4909-b927-3b24aa6e7e09",
+        "citation_id": "REG-1333357__500000301-0026",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "E REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions ( 5.1 )] Seizures [see Warnings and Precautions ( 5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions ( 5.3 )] Embryo-fetal Toxicity [see Warnings and Precautions ( 5.4 )] Cardiac Tamponade [see Warnings and Precautions ( 5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precaution",
+        "start_offset": 8,
+        "end_offset": 470,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "citation_id": "REG-1333357__500000301-0027",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Cystitis Seizure Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+        "start_offset": 5866,
+        "end_offset": 6328,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "citation_id": "REG-1333357__500000301-0028",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 4999,
+        "end_offset": 5461,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "document_id": "598cecaa-f38c-451c-a3c8-55d90401b742",
+        "effective_time": "20210614",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc384f16-4e25-458e-874c-553f81c6d8c9",
+        "citation_id": "REG-1333357__500000301-0029",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2 )] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3 ) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5 )] Bronchopulmonary Dysplasia [see Warnings and Precautions ",
+        "start_offset": 6,
+        "end_offset": 468,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+        "effective_time": "20240105",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "citation_id": "REG-1333357__500000301-0030",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "safety analyses from the randomized, controlled trials utilizing a high dose oral busulfan-containing conditioning regimen that were identified in a literature review. 1. TRM = Transplantation Related Mortality 2. VOD = Veno-Occlusive Disease of the liver 3. GVHD = Graft versus Host Disease Clift CML Chronic Phase TRM 1 VOD 2 GVHD 3 Pulmonary Hemorrhagic Seizure Cystitis Death No Report Acute≥Grade 2 1 death from No Report No Report ≤100d =35% Idiopathic =4.",
+        "start_offset": 5884,
+        "end_offset": 6346,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+        "effective_time": "20240105",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "citation_id": "REG-1333357__500000301-0031",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "y +20 had not recovered to an ANC >0.5x10 9 /L. Four (17%) patients died during the study. Two patients died within 28 days of transplant; one with pneumonia and capillary leak syndrome, and the other with pneumonia and veno-occlusive disease. Two patients died prior to day 100; one due to progressive disease and one due to multi-organ failure. Adverse reactions were reported in all 24 patients during the study period (BMT day -10 through BMT day +28) or pos",
+        "start_offset": 5165,
+        "end_offset": 5627,
+        "section": "use_in_specific_populations",
+        "section_index": 0,
+        "set_id": "fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "document_id": "0e2ef789-efb4-8395-e063-6294a90a9145",
+        "effective_time": "20240105",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe0ddd44-ef02-4827-b164-7fcbb45bcc1b",
+        "citation_id": "REG-1333357__500000301-0032",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    ],
+    "display_excerpts": [
+      {
+        "matched_keyword": "hepatotoxicity",
+        "excerpt": "and Drug Interactions). A clear cause-and-effect relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has ",
+        "start_offset": 4621,
+        "end_offset": 5075,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0007",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "g failure to achieve puberty in females. Busulfan interferes with spermatogenesis in experimental animals, and there have been clinical reports of sterility, azoospermia, and testicular atrophy in male patients. Hepatic veno-occlusive disease, which may be life threatening, has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors",
+        "start_offset": 3952,
+        "end_offset": 4414,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0008",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": " has been reported in patients receiving busulfan, usually in combination with cyclophosphamide or other chemotherapeutic agents prior to bone marrow transplantation. Possible risk factors for the development of hepatic veno-occlusive disease include: total busulfan dose exceeding 16 mg/kg based on ideal body weight, and concurrent use of multiple alkylating agents (see CLINICAL PHARMACOLOGY and Drug Interactions). A clear cause-and-effect relationship with ",
+        "start_offset": 4226,
+        "end_offset": 4688,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0009",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "t relationship with busulfan has not been demonstrated. Periodic measurement of serum transaminases, alkaline phosphatase, and bilirubin is indicated for early detection of hepatotoxicity. A reduced incidence of hepatic veno-occlusive disease and other regimen-related toxicities have been observed in patients treated with high-dose MYLERAN and cyclophosphamide when the first dose of cyclophosphamide has been delayed for >24 hours after the last dose of busul",
+        "start_offset": 4668,
+        "end_offset": 5130,
+        "section": "warnings",
+        "section_index": 0,
+        "set_id": "2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "document_id": "da6a0ae8-6165-4e4f-b759-600cd940d252",
+        "effective_time": "20250108",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c",
+        "citation_id": "REG-1333357__500000301-0010",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "ORAL"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      },
+      {
+        "matched_keyword": "veno-occlusive disease",
+        "excerpt": "RSE REACTIONS The following adverse reactions are discussed in more detail in other sections of the labeling: Myelosuppression [see Warnings and Precautions (5.1) ] Seizures [see Warnings and Precautions (5.2) ] Hepatic Veno-Occlusive Disease (HVOD) [see Warnings and Precautions (5.3) ] Embryo-fetal Toxicity [see Warnings and Precautions (5.4) ] Cardiac Tamponade [see Warnings and Precautions (5.5) ] Bronchopulmonary Dysplasia [see Warnings and Precautions (",
+        "start_offset": 6,
+        "end_offset": 468,
+        "section": "adverse_reactions",
+        "section_index": 0,
+        "set_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "document_id": "06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "effective_time": "20240627",
+        "source": "openFDA Drug Label API",
+        "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BUSULFAN%22+OR+openfda.substance_name%3A%22BUSULFAN%22&limit=10",
+        "daily_med_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f",
+        "citation_id": "REG-1333357__500000301-0001",
+        "temporal_status": "ON_OR_BEFORE_CUTOFF",
+        "routes": [
+          "INTRAVENOUS"
+        ],
+        "identity_matches": [
+          {
+            "field": "generic_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          },
+          {
+            "field": "substance_name",
+            "name": "BUSULFAN",
+            "match_type": "EXACT_INGREDIENT",
+            "original_drug": "Busulfan",
+            "identity_policy_version": 2
+          }
+        ],
+        "clinical_relevance_review": "NOT_MANUALLY_ASSESSED"
+      }
+    ],
+    "interpretation": "Candidate label passages were retrieved. Clinical relevance requires human assessment.",
+    "retrieval_error": null,
+    "snapshot_sha256": "ccfa387ebf6fa487c7eb3d63d3797cf8aa01661056b34cfc7b0ce4d5a841db13",
+    "snapshot_source": "results/agent/retrieval_v2/external_label_evidence_all.json",
+    "clinical_relevance_validated": false,
+    "causality_established": false,
+    "human_review_required": true,
+    "limitations": [
+      "Keyword matches are candidate evidence, not clinical conclusions.",
+      "Missing evidence does not establish drug safety.",
+      "Ingredient identity matching does not establish formulation or route equivalence.",
+      "Label effective dates do not independently establish historical availability.",
+      "Post-period evidence must not be used to revise historical model performance.",
+      "Displayed excerpts are selected by deterministic rules, not clinical relevance scoring.",
+      "The snapshot is not refreshed during an investigation.",
+      "Human pharmacovigilance review is mandatory."
+    ],
+    "package_sha256": "9851fa7af5e0642ce29c843bbfaeb665fd48e56c731e6d07b5ceae52012f2ef6"
+  },
+  "external_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "regulatory_review_reasons": [
+    "POST_PERIOD_REGULATORY_EVIDENCE"
+  ],
+  "internal_review_type": "EXTENDED_REVIEW",
+  "internal_review_reasons": [
+    "LOW_REPORTING_SUPPORT",
+    "MODEL_DISAGREEMENT",
+    "ROR_INTERVAL_INCLUDES_NULL"
+  ],
+  "regulatory_retrieval_mode": "VALIDATED_OFFLINE_SNAPSHOT",
+  "regulatory_citation_ids": [
+    "REG-1333357__500000301-0007",
+    "REG-1333357__500000301-0008",
+    "REG-1333357__500000301-0009",
+    "REG-1333357__500000301-0010",
+    "REG-1333357__500000301-0001"
+  ]
+}

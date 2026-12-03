@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "control_key": "1333357__500000301",
+  "synthesis_status": "SYNTHESIS_COMPLETED",
+  "review_type": "EXTENDED_REVIEW",
+  "executive_summary": "The PharmaSignal AI safety review assistant has synthesized the supplied evidence for Busulfan and Acute Liver Injury during the 2026 Q1 evaluation period. The evaluation identified low reporting support with only 1 observed pair report, alongside model disagreement between logistic regression, random forest, and gradient boosting methods. Disproportionality metrics such as the reporting odds ratio include the null value within their confidence interval. Regulatory keyword matches were found in drug labels concerning hepatotoxicity and hepatic veno-occlusive disease. Causality and clinical relevance remain unestablished, and mandatory human expert review is required.",
+  "observations": [
+    {
+      "category": "MODEL_DISAGREEMENT",
+      "observation": "Machine learning models exhibit disagreement with positive and negative votes across evaluated classifiers, demonstrating score ranges that do not establish clinical safety or causality.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "AGREEMENT-001"
+      ]
+    },
+    {
+      "category": "REPORTING_SUPPORT",
+      "observation": "Observed reporting support is extremely low with only 1 observed pair report against an expected count of approximately 0.95, failing the minimum support threshold of 5.",
+      "evidence_ids": [
+        "SUPPORT-001"
+      ]
+    },
+    {
+      "category": "STATISTICAL_EVIDENCE",
+      "observation": "Statistical measures show a reporting odds ratio of 1.05 with a confidence interval ranging from 0.15 to 7.50, indicating that the interval includes the null value.",
+      "evidence_ids": [
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC",
+        "REVIEW-001"
+      ]
+    },
+    {
+      "category": "REGULATORY_EVIDENCE",
+      "observation": "Regulatory text keyword matches for hepatotoxicity and veno-occlusive disease were identified in the examined drug labels.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-1333357__500000301-0007",
+        "REG-1333357__500000301-0008",
+        "REG-1333357__500000301-0009"
+      ]
+    },
+    {
+      "category": "TEMPORAL_LIMITATION",
+      "observation": "Regulatory evaluation includes earlier-dated excerpts as well as post-period excerpts, which must be separated from historical model evaluation.",
+      "evidence_ids": [
+        "REG-TEMPORAL",
+        "REVIEW-001"
+      ]
+    }
+  ],
+  "investigation_actions": [
+    {
+      "action_type": "REVIEW_MODEL_DISAGREEMENT",
+      "rationale": "Investigate conflicting model predictions and reporting features to understand feature contribution differences across classifiers.",
+      "evidence_ids": [
+        "ML-LR",
+        "ML-RF",
+        "ML-GB",
+        "AGREEMENT-001"
+      ]
+    },
+    {
+      "action_type": "REVIEW_LOW_SUPPORT",
+      "rationale": "Investigate sparse reporting and avoid dismissing the signal solely because of low report counts.",
+      "evidence_ids": [
+        "SUPPORT-001",
+        "REVIEW-001"
+      ]
+    },
+    {
+      "action_type": "REVIEW_STATISTICAL_UNCERTAINTY",
+      "rationale": "Interpret disproportionality cautiously because the reporting odds ratio confidence interval includes the null value.",
+      "evidence_ids": [
+        "STAT-ROR",
+        "STAT-PRR",
+        "STAT-IC"
+      ]
+    },
+    {
+      "action_type": "REVIEW_REGULATORY_EXCERPTS",
+      "rationale": "Review retrieved candidate label passages in their complete clinical and formulation-specific context.",
+      "evidence_ids": [
+        "REG-STATUS",
+        "REG-1333357__500000301-0007",
+        "REG-1333357__500000301-0008",
+        "REG-1333357__500000301-0009",
+        "REG-1333357__500000301-0010"
+      ]
+    },
+    {
+      "action_type": "HUMAN_EXPERT_REVIEW",
+      "rationale": "Obtain mandatory human pharmacovigilance assessment as automated machine learning predictions and disproportionality scores do not establish clinical validity or causality.",
+      "evidence_ids": [
+        "REVIEW-001",
+        "LIMITATIONS-001"
+      ]
+    }
+  ],
+  "limitations": [
+    "FAERS spontaneous reports do not establish causality.",
+    "Model scores are not patient-level risk probabilities.",
+    "Negative predictions do not establish drug safety.",
+    "Low reporting support requires cautious interpretation.",
+    "Keyword matches are candidate evidence, not clinical conclusions.",
+    "Ingredient identity matching does not establish formulation or route equivalence.",
+    "Label effective dates do not independently establish historical availability.",
+    "Human pharmacovigilance review is mandatory."
+  ],
+  "regulatory_evidence_status": "KEYWORD_EVIDENCE_FOUND",
+  "human_review_required": true,
+  "causality_established": false,
+  "clinical_relevance_validated": false
+}

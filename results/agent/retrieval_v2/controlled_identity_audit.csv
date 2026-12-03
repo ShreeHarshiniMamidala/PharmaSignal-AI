@@ -1,0 +1,104 @@
+﻿control_key,drug,outcome,retrieval_status,documents_examined,alias_documents,controlled_alias_used,identity_hold,identity_hold_reason,identity_hold_respected,human_review_required
+1703687__500000401,Acyclovir,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1167322__500000401,Allopurinol,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+1167322__500000301,Allopurinol,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+1332418__500000801,Amlodipine,Acute Myocardial Infarction,NO_KEYWORD_MATCH,12,12,True,False,,True,True
+1333357__500000301,Busulfan,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+740275__500000301,Carbamazepine,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1718054__500000301,Caspofungin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,7,7,True,False,,True,True
+1797513__500000301,Ciprofloxacin,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+797617__500001003,Citalopram,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+997881__500001003,Clindamycin,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,True,Multiple salt and route-specific formulations.,True,True
+800878__500000401,Clozapine,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+800878__500000301,Clozapine,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+19008009__500000401,Cosyntropin,Acute Kidney Injury,NO_KEYWORD_MATCH,5,0,False,False,,True,True
+19010482__500000401,Cyclosporine,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+19010482__500000301,Cyclosporine,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+1311409__500000301,Dacarbazine,Acute Liver Injury,NO_KEYWORD_MATCH,3,0,False,False,,True,True
+1311409__500001003,Dacarbazine,GI Bleed,NO_KEYWORD_MATCH,3,0,False,False,,True,True
+924724__500000401,Dicyclomine,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,25,25,True,False,,True,True
+924724__500000801,Dicyclomine,Acute Myocardial Infarction,NO_KEYWORD_MATCH,25,25,True,False,,True,True
+1724869__500000801,Didanosine,Acute Myocardial Infarction,NO_LABEL_FOUND,0,0,False,False,,True,True
+1328165__500000301,Diltiazem,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,25,25,True,False,,True,True
+735850__500000301,Disulfiram,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,5,0,False,False,,True,True
+1301125__500000801,Epoetin Alfa,Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1746940__500000301,Erythromycin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,8,0,False,False,,True,True
+715939__500001003,Escitalopram,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1195492__500000401,Etodolac,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1754994__500000301,Fluconazole,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+755695__500001003,Fluoxetine,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1156378__500000801,Flurbiprofen,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,3,0,False,False,,True,True
+1763779__500000401,Griseofulvin,Acute Kidney Injury,NO_KEYWORD_MATCH,6,0,False,False,,True,True
+974166__500000401,Hydrochlorothiazide,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,4,0,False,False,,True,True
+1177480__500000401,Ibuprofen,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1177480__500000301,Ibuprofen,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1177480__500001003,Ibuprofen,GI Bleed,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1178663__500000301,Indomethacin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1178663__500000801,Indomethacin,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1178663__500001003,Indomethacin,GI Bleed,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1703653__500001003,Itraconazole,GI Bleed,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+985708__500000401,Ketoconazole,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,8,0,False,False,,True,True
+1185922__500000401,Ketoprofen,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,5,0,False,False,,True,True
+1185922__500001003,Ketoprofen,GI Bleed,KEYWORD_EVIDENCE_FOUND,5,0,False,False,,True,True
+1136980__500001003,Ketorolac,GI Bleed,KEYWORD_EVIDENCE_FOUND,24,24,True,False,,True,True
+987245__500000401,Lactulose,Acute Kidney Injury,NO_KEYWORD_MATCH,8,0,False,False,,True,True
+987245__500000301,Lactulose,Acute Liver Injury,NO_KEYWORD_MATCH,8,0,False,False,,True,True
+987245__500000801,Lactulose,Acute Myocardial Infarction,NO_KEYWORD_MATCH,8,0,False,False,,True,True
+987245__500001003,Lactulose,GI Bleed,NO_KEYWORD_MATCH,8,0,False,False,,True,True
+1704183__500000301,Lamivudine,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,5,0,False,False,,True,True
+1742253__500000301,Levofloxacin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,9,0,False,False,,True,True
+1308216__500000401,Lisinopril,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,6,0,False,False,,True,True
+1308216__500000301,Lisinopril,Acute Liver Injury,NO_KEYWORD_MATCH,6,0,False,False,,True,True
+1504620__500000801,Methimazole,Acute Myocardial Infarction,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+1305058__500000301,Methotrexate,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,1,0,False,False,,True,True
+1305447__500000301,Methyldopa,Acute Liver Injury,NO_KEYWORD_MATCH,2,0,False,False,,True,True
+1115008__500000401,Naproxen,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,3,0,False,False,,True,True
+1115008__500000301,Naproxen,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,3,0,False,False,,True,True
+1115008__500001003,Naproxen,GI Bleed,KEYWORD_EVIDENCE_FOUND,3,0,False,False,,True,True
+1715472__500000801,Nelfinavir,Acute Myocardial Infarction,NO_KEYWORD_MATCH,1,1,True,False,,True,True
+1769389__500000801,Nevirapine,Acute Myocardial Infarction,NO_KEYWORD_MATCH,8,0,False,False,,True,True
+1318853__500000301,Nifedipine,Acute Liver Injury,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+1318853__500000801,Nifedipine,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+920293__500000301,Nitrofurantoin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,2,0,False,False,,True,True
+721724__500000301,Nortriptyline,Acute Liver Injury,NO_KEYWORD_MATCH,25,25,True,False,,True,True
+1312742__500000401,Olmesartan medoxomil,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,4,0,False,False,,True,True
+19028050__500000301,Penicillamine,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1146810__500000301,Piroxicam,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+19049105__500001003,Potassium Chloride,GI Bleed,KEYWORD_EVIDENCE_FOUND,6,0,False,False,,True,True
+1334456__500000301,Ramipril,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1763204__500000301,Rifampin,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+739138__500001003,Sertraline,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+990499__500000801,"Sodium Phosphate, Monobasic",Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,True,Multiple combination products and administration contexts.,True,True
+1781406__500000801,Stavudine,Acute Myocardial Infarction,NO_LABEL_FOUND,0,0,False,False,,True,True
+1036228__500001003,Sucralfate,GI Bleed,NO_KEYWORD_MATCH,9,0,False,False,,True,True
+1140643__500000801,Sumatriptan,Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1436678__500000301,Tamoxifen,Acute Liver Injury,NO_KEYWORD_MATCH,14,14,True,False,,True,True
+836715__500000401,Temazepam,Acute Kidney Injury,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+836715__500000801,Temazepam,Acute Myocardial Infarction,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+745466__500000301,Valproate,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,True,Valproate sodium and divalproex require formulation-specific review.,True,True
+1136601__500000401,benzonatate,Acute Kidney Injury,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+1336825__500000301,bortezomib,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1351557__500000401,candesartan,Acute Kidney Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1118084__500000301,celecoxib,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1322184__500001003,clopidogrel,GI Bleed,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1304643__500000801,darbepoetin alfa,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,1,0,False,False,,True,True
+1756831__500000401,darunavir,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,4,0,False,False,,True,True
+1738135__500000301,efavirenz,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,5,0,False,False,,True,True
+795661__500000301,felbamate,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1396012__500000801,ferrous gluconate,Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1149380__500000301,fluticasone,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,True,Propionate and furoate formulations are distinct.,True,True
+1149380__500000801,fluticasone,Acute Myocardial Infarction,IDENTITY_NOT_VERIFIED,0,0,False,True,Propionate and furoate formulations are distinct.,True,True
+1314924__500000301,gemcitabine,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1304107__500000301,imatinib,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+937368__500000401,infliximab,Acute Kidney Injury,NO_KEYWORD_MATCH,3,0,False,False,,True,True
+937368__500000301,infliximab,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,3,0,False,False,,True,True
+1782521__500000301,isoniazid,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+705103__500000301,lamotrigine,Acute Liver Injury,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+1150345__500000401,meloxicam,Acute Kidney Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+1150345__500001003,meloxicam,GI Bleed,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
+741530__500000301,orlistat,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,4,0,False,False,,True,True
+1704139__500000301,posaconazole,Acute Liver Injury,NO_KEYWORD_MATCH,10,0,False,False,,True,True
+1154077__500000801,rizatriptan,Acute Myocardial Infarction,KEYWORD_EVIDENCE_FOUND,24,24,True,False,,True,True
+1580747__500000301,sitagliptin,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1741309__500000301,terbinafine,Acute Liver Injury,IDENTITY_NOT_VERIFIED,0,0,False,False,,True,True
+1714277__500000301,voriconazole,Acute Liver Injury,KEYWORD_EVIDENCE_FOUND,10,0,False,False,,True,True
